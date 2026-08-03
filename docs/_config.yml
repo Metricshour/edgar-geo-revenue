@@ -10,3 +10,12 @@ baseurl: /edgar-geo-revenue
 # no build step of ours. Without it the site has no sitemap.xml at all.
 plugins:
   - jekyll-sitemap
+
+# Search Console ownership for the URL-prefix property
+# https://metricshour-netizen.github.io/edgar-geo-revenue/. Read by jekyll-seo-tag (bundled
+# with the primer theme, confirmed emitting v2.8.0 on the live page), which renders it as
+# <meta name="google-site-verification">. Set here rather than hand-written into a layout so
+# the remote theme keeps owning <head> and there is nothing to re-apply on a theme bump.
+# Not a secret: verification tokens are published in the page source by design.
+# The github.io apex cannot be DNS-verified by us, so the meta tag is the available method.
+google_site_verification: xnVtiNIfCJLx-U66PxJSBAxuFIMi9bj9qSAmI0dvjQs
