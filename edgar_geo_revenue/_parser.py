@@ -12,6 +12,7 @@ therefore deliberately absent.
 """
 
 import logging
+import os
 import re
 import time
 from typing import Optional
@@ -21,19 +22,54 @@ from bs4 import BeautifulSoup
 
 log = logging.getLogger(__name__)
 
-# The SEC requires a User-Agent identifying the requester, and rate-limits to ~10 req/s.
-# Set this to your own contact before use — requests without a real contact get blocked.
-USER_AGENT = "edgar-geo-revenue (set USER_AGENT to your contact address)"
+
+class UserAgentNotSet(RuntimeError):
+    """Raised when SEC would be called without a real contact address.
+
+    This is a hard error rather than a None return because `fetch_geo_revenue` documents
+    None as the legitimate "company disclosed no breakdown" outcome. Letting an
+    unconfigured User-Agent fall through would make a blocked request indistinguishable
+    from a genuine non-disclosure, which is the worst possible failure mode for a library
+    whose whole job is telling those two cases apart.
+    """
+
+
+# SEC's fair-access policy requires a User-Agent that identifies the requester with a real
+# contact address, and rate-limits to ~10 req/s. Requests carrying a generic or placeholder
+# agent are answered with HTTP 403, so there is no usable default here — the caller must
+# supply one, via set_user_agent() or the EDGAR_GEO_USER_AGENT environment variable.
+# See https://www.sec.gov/os/webmaster-faq#developers
+_UA_ENV_VARS = ('EDGAR_GEO_USER_AGENT', 'EDGAR_GEO_REVENUE_USER_AGENT')
+
+USER_AGENT: Optional[str] = next(
+    (os.environ[v] for v in _UA_ENV_VARS if os.environ.get(v, '').strip()), None
+)
 
 
 def set_user_agent(value: str) -> None:
-    """Set the User-Agent sent to SEC. Required: use a real contact address."""
-    global USER_AGENT, HEADERS
-    USER_AGENT = value
-    HEADERS = {"User-Agent": value, "Accept-Encoding": "gzip, deflate"}
+    """Set the User-Agent sent to SEC. Must be a real contact, e.g. "Name you@example.com"."""
+    global USER_AGENT
+    if not value or not value.strip():
+        raise ValueError('User-Agent must be a non-empty contact string')
+    USER_AGENT = value.strip()
 
 
-HEADERS = {"User-Agent": USER_AGENT, "Accept-Encoding": "gzip, deflate"}
+def _headers() -> dict[str, str]:
+    """Build request headers, refusing to call SEC without a contact address.
+
+    Built per-request rather than cached in a module constant so that set_user_agent()
+    takes effect immediately. The previous module-level HEADERS dict was re-exported by
+    __init__, so callers held a stale copy that set_user_agent() could never update.
+    """
+    if not USER_AGENT:
+        raise UserAgentNotSet(
+            'SEC requires a User-Agent with a real contact address and returns HTTP 403 '
+            'without one. Set it before calling:\n'
+            '    import edgar_geo_revenue as egr\n'
+            '    egr.set_user_agent("Your Name your@email.com")\n'
+            'or export EDGAR_GEO_USER_AGENT="Your Name your@email.com"'
+        )
+    return {'User-Agent': USER_AGENT, 'Accept-Encoding': 'gzip, deflate'}
 
 
 SEC_TICKERS_URL  = "https://www.sec.gov/files/company_tickers.json"
@@ -213,15 +249,48 @@ REGION_SPLITS: dict[str, list[tuple[str, float]]] = {
 
 # ── HTTP helpers ──────────────────────────────────────────────────────────────
 
+# SEC permits ~10 requests/second. Pacing lives here rather than in each caller so that
+# EVERY request is covered: the R-file scan loop used to sleep between its own iterations,
+# which left the CIK-map and submissions fetches unpaced and put the scan exactly AT the
+# ceiling rather than under it. 0.11s is ~9 req/s across the whole library.
+_MIN_REQUEST_INTERVAL = 0.11
+_last_request_at = 0.0
+
+
+def _throttle() -> None:
+    global _last_request_at
+    wait = _MIN_REQUEST_INTERVAL - (time.monotonic() - _last_request_at)
+    if wait > 0:
+        time.sleep(wait)
+    _last_request_at = time.monotonic()
+
+
 def _get(url: str, timeout: int = 20) -> Optional[requests.Response]:
     try:
-        r = requests.get(url, headers=HEADERS, timeout=timeout)
+        headers = _headers()   # raises before throttling if the contact is unset
+        _throttle()
+        r = requests.get(url, headers=headers, timeout=timeout)
         if r.status_code == 404:
+            return None
+        # 403 means SEC rejected the agent or is throttling, NOT that the filing is absent.
+        # Logged at warning, because at debug it was invisible and every call just returned
+        # an empty result that read exactly like "this company discloses no geography".
+        if r.status_code == 403:
+            log.warning(
+                'SEC returned 403 for %s. The User-Agent must carry a real contact address '
+                '(currently %r) and requests are limited to ~10/s. See '
+                'https://www.sec.gov/os/webmaster-faq#developers', url, USER_AGENT
+            )
             return None
         r.raise_for_status()
         return r
+    except UserAgentNotSet:
+        raise
     except Exception as e:
-        log.debug("GET %s failed: %s", url, e)
+        # Stays at debug: the R-file scan deliberately probes URLs that may not exist and
+        # tolerates transient 503s, so these are expected control flow, not faults. Only the
+        # 403 above is promoted, because that one means nothing will EVER succeed.
+        log.debug('GET %s failed: %s', url, e)
         return None
 
 
@@ -561,8 +630,7 @@ def _find_geo_r_file(cik: str, accn: str, max_r: int = 200) -> Optional[str]:
             _consecutive_misses += 1
             if _consecutive_misses >= _MAX_CONSECUTIVE_MISSES:
                 break
-            time.sleep(0.1)
-            continue
+            continue   # pacing is handled centrally in _get
         _consecutive_misses = 0
         if _r_file_has_geo(r.text):
             table = _find_geo_table(r.text)
@@ -580,7 +648,6 @@ def _find_geo_r_file(cik: str, accn: str, max_r: int = 200) -> Optional[str]:
                     # (if incomplete-coverage) multi-country breakdown, e.g. ABT 2026-07-17.
                     clean = seg_count >= 2 and 90.0 <= pct_sum <= 110.0
                     candidates.append((clean, seg_count, result["total_revenue_usd"], r.text))
-        time.sleep(0.1)
 
     if not candidates:
         return None

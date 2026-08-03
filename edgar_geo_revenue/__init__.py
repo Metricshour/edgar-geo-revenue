@@ -1,15 +1,21 @@
 """edgar-geo-revenue — geographic revenue breakdowns from SEC EDGAR 10-K filings.
 
     >>> import edgar_geo_revenue as egr
-    >>> egr.set_user_agent("Your Name your@email.com")   # SEC requires a real contact
+    >>> egr.set_user_agent("Your Name your@email.com")   # required: SEC 403s without it
     >>> egr.fetch_geo_revenue("ASML")
-    {'fiscal_year': 2025, 'total_revenue_usd': 3.02e10, 'countries': [...], ...}
+    {'fiscal_year': 2025, 'total_revenue_usd': 3.02e10,
+     'segments': [('NL', 12.4), ...], 'region_segments': [...], 'pct_coverage': 100.0}
+
+The User-Agent can also come from the EDGAR_GEO_USER_AGENT environment variable. It has
+no default: SEC's fair-access policy rejects placeholder agents with HTTP 403, so calling
+without one raises UserAgentNotSet rather than returning an empty result that would be
+indistinguishable from a company genuinely disclosing no geographic breakdown.
 """
 
 from ._parser import (
-    HEADERS,
     REGION_SPLITS,
     SEG_MAP,
+    UserAgentNotSet,
     set_user_agent,
 )
 from ._parser import (
@@ -24,7 +30,7 @@ from ._parser import (
     _resolve_seg as resolve_segment_label,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "fetch_geo_revenue",
@@ -37,9 +43,9 @@ __all__ = [
     "build_result",
     "resolve_segment_label",
     "set_user_agent",
+    "UserAgentNotSet",
     "SEG_MAP",
     "REGION_SPLITS",
-    "HEADERS",
     "__version__",
 ]
 

@@ -2,6 +2,37 @@
 title: edgar-geo-revenue
 ---
 
+<!-- Schema.org SoftwareSourceCode + SoftwareApplication, so search engines can render
+     version, license and download in a rich result rather than inferring them from prose.
+     Kept inline here because the Pages theme is remote and has no head include to override.
+     softwareVersion must be bumped alongside pyproject.toml on each release. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["SoftwareSourceCode", "SoftwareApplication"],
+  "name": "edgar-geo-revenue",
+  "description": "Extract geographic revenue breakdowns from SEC EDGAR 10-K filings, resolved to ISO country codes. Encodes the table-selection and label-resolution rules that survived a production audit of 463 SEC filers.",
+  "url": "https://metricshour-netizen.github.io/edgar-geo-revenue/",
+  "codeRepository": "https://github.com/metricshour-netizen/edgar-geo-revenue",
+  "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
+  "installUrl": "https://pypi.org/project/edgar-geo-revenue/",
+  "softwareVersion": "0.1.1",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "OS Independent",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.10+",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": {
+    "@type": "Organization",
+    "name": "MetricsHour",
+    "url": "https://metricshour.com"
+  },
+  "keywords": "SEC EDGAR, geographic revenue, 10-K, XBRL, revenue by country, financial data extraction, Python"
+}
+</script>
+
 # edgar-geo-revenue
 
 Extract **geographic revenue breakdowns** from SEC EDGAR 10-K filings — the revenue-by-country
@@ -68,6 +99,34 @@ variant.
 | `pct_coverage` | Share of total revenue the rows account for |
 
 `None` means no geographic disclosure was found — a normal result, not an error.
+
+## SEC EDGAR fair-access compliance
+
+This library fetches only public filings from SEC EDGAR, and it is built to stay inside the
+[SEC's fair-access policy for automated tools](https://www.sec.gov/os/webmaster-faq#developers):
+
+- **A real contact address is required, with no default.** SEC asks that automated requests
+  identify the requester. There is no fallback User-Agent, and calling without one raises
+  `UserAgentNotSet` rather than issuing an anonymous request:
+
+  ```python
+  egr.set_user_agent("Your Name your@email.com")
+  # or: export EDGAR_GEO_USER_AGENT="Your Name your@email.com"
+  ```
+
+- **Requests are throttled below SEC's limit.** SEC permits about 10 requests per second.
+  Pacing is enforced centrally in the HTTP layer at ~9 req/s, so every request the library
+  makes is covered rather than only the ones inside the filing scan.
+- **Only public endpoints are used** — `company_tickers.json`, the submissions API, and
+  filing archive R-files. No authenticated, bulk, or paywalled endpoint is touched.
+- **Nothing is redistributed.** The library returns what the filer disclosed; it ships no
+  cached copy of EDGAR content.
+- **A 403 is reported, never swallowed.** If SEC rejects or throttles a request it is logged
+  at warning level, so a blocked request is never mistaken for a company that discloses no
+  geographic breakdown.
+
+Filing content is public domain as a US government work. This library is MIT licensed and is
+not affiliated with or endorsed by the SEC.
 
 ---
 
