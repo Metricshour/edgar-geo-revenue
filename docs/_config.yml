@@ -1,3 +1,12 @@
 title: edgar-geo-revenue
 description: Extract geographic revenue breakdowns from SEC EDGAR 10-K filings
 theme: jekyll-theme-primer
+
+# Explicit url/baseurl so the sitemap and canonical tags emit absolute, correct URLs.
+url: https://metricshour-netizen.github.io
+baseurl: /edgar-geo-revenue
+
+# jekyll-sitemap is on the GitHub Pages allowed-plugins list, so it runs server side with
+# no build step of ours. Without it the site has no sitemap.xml at all.
+plugins:
+  - jekyll-sitemap
