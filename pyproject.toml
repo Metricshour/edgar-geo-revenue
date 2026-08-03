@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgar-geo-revenue"
+version = "0.1.0"
+description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K filings"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "MetricsHour", email = "info@metricshour.com" }]
+keywords = ["sec", "edgar", "10-K", "geographic revenue", "xbrl", "fundamentals", "filings"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = ["requests>=2.28", "beautifulsoup4>=4.11"]
+
+[project.urls]
+Homepage = "https://metricshour.com"
+Repository = "https://github.com/metricshour-netizen/edgar-geo-revenue"
+Documentation = "https://metricshour-netizen.github.io/edgar-geo-revenue/"
+
+[tool.setuptools.packages.find]
+include = ["edgar_geo_revenue*"]
