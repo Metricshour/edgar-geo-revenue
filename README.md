@@ -104,12 +104,23 @@ The SEC requires a `User-Agent` with a real contact address and rate-limits to r
 requests per second. Call `set_user_agent()` before use; requests without a genuine contact
 get blocked. The library sleeps between filing fetches.
 
+## Contribute
+
+Wrong geographic numbers are worse than missing ones. High-value reports:
+
+- **False positives** — wrong table (assets / deposits / pensions as revenue)
+- **Missed notes** — filer discloses geo revenue, tool returns `None`
+- **Label gaps** — place strings that should resolve and do not
+- **Bad rejects / accepts** — partition logic too strict or too loose
+
+Open an [issue](https://github.com/metricshour-netizen/edgar-geo-revenue/issues) with ticker +
+expected vs actual, or a [PR](https://github.com/metricshour-netizen/edgar-geo-revenue/pulls)
+with a regression case. Docs site: [metricshour-netizen.github.io/edgar-geo-revenue](https://metricshour-netizen.github.io/edgar-geo-revenue/).
+
 ## Where this comes from
 
-This is the extraction layer from [MetricsHour](https://metricshour.com), which publishes
-geographic revenue exposure for listed companies alongside macro and trade data. If you want
-the parsed dataset with country pages and screening rather than the parser, that is what the
-site does: [metricshour.com/screener](https://metricshour.com/screener).
+Extraction layer from [MetricsHour](https://metricshour.com). For the parsed dataset with
+screening rather than running the parser: [metricshour.com/screener](https://metricshour.com/screener).
 
 ## Licence
 
