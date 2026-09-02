@@ -94,7 +94,7 @@ ordinary growth.
 
 ```bash
 pip install requests beautifulsoup4
-git clone https://github.com/metricshour-netizen/edgar-geo-revenue.git
+git clone https://github.com/Metricshour/edgar-geo-revenue.git
 cd edgar-geo-revenue && pip install -e .
 ```
 
@@ -113,9 +113,9 @@ Wrong geographic numbers are worse than missing ones. High-value reports:
 - **Label gaps** — place strings that should resolve and do not
 - **Bad rejects / accepts** — partition logic too strict or too loose
 
-Open an [issue](https://github.com/metricshour-netizen/edgar-geo-revenue/issues) with ticker +
-expected vs actual, or a [PR](https://github.com/metricshour-netizen/edgar-geo-revenue/pulls)
-with a regression case. Docs site: [metricshour-netizen.github.io/edgar-geo-revenue](https://metricshour-netizen.github.io/edgar-geo-revenue/).
+Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker +
+expected vs actual, or a [PR](https://github.com/Metricshour/edgar-geo-revenue/pulls)
+with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](https://metricshour.github.io/edgar-geo-revenue/).
 
 ## Where this comes from
 

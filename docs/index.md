@@ -12,8 +12,8 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K filin
   "name": "edgar-geo-revenue",
   "alternateName": "EDGAR geographic revenue extractor",
   "description": "Python tool that extracts geographic revenue breakdowns from SEC EDGAR 10-K filings and resolves them to ISO country codes. Encodes table-selection and label-resolution rules from a production audit of 463 SEC filers.",
-  "url": "https://metricshour-netizen.github.io/edgar-geo-revenue/",
-  "codeRepository": "https://github.com/metricshour-netizen/edgar-geo-revenue",
+  "url": "https://metricshour.github.io/edgar-geo-revenue/",
+  "codeRepository": "https://github.com/Metricshour/edgar-geo-revenue",
   "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
   "installUrl": "https://pypi.org/project/edgar-geo-revenue/",
   "softwareVersion": "0.1.1",
@@ -51,10 +51,10 @@ egr.fetch_geo_revenue("AAPL")
 #  'region_segments': [['INTL', 48.06]], 'pct_coverage': 100.0}
 ```
 
-**[Install & code →](https://github.com/metricshour-netizen/edgar-geo-revenue)** ·
+**[Install & code →](https://github.com/Metricshour/edgar-geo-revenue)** ·
 **[PyPI](https://pypi.org/project/edgar-geo-revenue/)** ·
-**[File an issue](https://github.com/metricshour-netizen/edgar-geo-revenue/issues/new)** ·
-**[Open a PR](https://github.com/metricshour-netizen/edgar-geo-revenue/pulls)**
+**[File an issue](https://github.com/Metricshour/edgar-geo-revenue/issues/new)** ·
+**[Open a PR](https://github.com/Metricshour/edgar-geo-revenue/pulls)**
 
 ---
 
@@ -80,7 +80,7 @@ that is a valid result, not a tool failure.
 ```bash
 pip install edgar-geo-revenue
 # or from source:
-git clone https://github.com/metricshour-netizen/edgar-geo-revenue.git
+git clone https://github.com/Metricshour/edgar-geo-revenue.git
 cd edgar-geo-revenue && pip install -e .
 ```
 
@@ -92,7 +92,7 @@ egr.set_user_agent("YourApp your@email.com")
 result = egr.fetch_geo_revenue("MSFT")
 ```
 
-See [`examples/`](https://github.com/metricshour-netizen/edgar-geo-revenue/tree/main/examples) for a multi-ticker walkthrough.
+See [`examples/`](https://github.com/Metricshour/edgar-geo-revenue/tree/main/examples) for a multi-ticker walkthrough.
 
 ### What you get back
 
@@ -153,15 +153,15 @@ Wrong geographic numbers are worse than missing ones. Help keep the tool honest.
 
 **How to ship a fix**
 
-1. Open an [issue](https://github.com/metricshour-netizen/edgar-geo-revenue/issues) with ticker,
+1. Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker,
    filing period, and what you expected vs what you got  
 2. Prefer a minimal failing example over a vague report  
 3. PRs that add a regression case alongside the fix land fastest  
 
-**[Browse issues](https://github.com/metricshour-netizen/edgar-geo-revenue/issues)** ·
-**[New issue](https://github.com/metricshour-netizen/edgar-geo-revenue/issues/new)** ·
-**[Pull requests](https://github.com/metricshour-netizen/edgar-geo-revenue/pulls)** ·
-**[Source](https://github.com/metricshour-netizen/edgar-geo-revenue)**
+**[Browse issues](https://github.com/Metricshour/edgar-geo-revenue/issues)** ·
+**[New issue](https://github.com/Metricshour/edgar-geo-revenue/issues/new)** ·
+**[Pull requests](https://github.com/Metricshour/edgar-geo-revenue/pulls)** ·
+**[Source](https://github.com/Metricshour/edgar-geo-revenue)**
 
 ---
 

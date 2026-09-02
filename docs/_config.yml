@@ -3,7 +3,7 @@ description: Python tool that extracts revenue-by-country from SEC EDGAR 10-K fi
 theme: jekyll-theme-primer
 
 # Explicit url/baseurl so the sitemap and canonical tags emit absolute, correct URLs.
-url: https://metricshour-netizen.github.io
+url: https://metricshour.github.io
 baseurl: /edgar-geo-revenue
 
 # jekyll-sitemap is on the GitHub Pages allowed-plugins list, so it runs server side with
@@ -12,7 +12,7 @@ plugins:
   - jekyll-sitemap
 
 # Search Console ownership for the URL-prefix property
-# https://metricshour-netizen.github.io/edgar-geo-revenue/. Read by jekyll-seo-tag (bundled
+# https://metricshour.github.io/edgar-geo-revenue/. Read by jekyll-seo-tag (bundled
 # with the primer theme, confirmed emitting v2.8.0 on the live page), which renders it as
 # <meta name="google-site-verification">. Set here rather than hand-written into a layout so
 # the remote theme keeps owning <head> and there is nothing to re-apply on a theme bump.
