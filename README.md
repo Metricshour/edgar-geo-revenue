@@ -1,5 +1,9 @@
 # edgar-geo-revenue
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22279717.svg)](https://doi.org/10.5281/zenodo.22279717)
+[![PyPI](https://img.shields.io/pypi/v/edgar-geo-revenue.svg)](https://pypi.org/project/edgar-geo-revenue/)
+[![Docker Hub](https://img.shields.io/docker/v/metricshur/edgar-geo-revenue?label=docker&logo=docker)](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+
 Extract **geographic revenue breakdowns** from SEC EDGAR 10-K filings. Give it a ticker, get
 back the revenue-by-country split the company actually disclosed.
 
@@ -92,11 +96,33 @@ ordinary growth.
 
 ## Install
 
+**PyPI**
+
 ```bash
-pip install requests beautifulsoup4
+pip install edgar-geo-revenue
+```
+
+**From source**
+
+```bash
 git clone https://github.com/Metricshour/edgar-geo-revenue.git
 cd edgar-geo-revenue && pip install -e .
 ```
+
+**Docker**
+
+```bash
+docker pull metricshur/edgar-geo-revenue
+docker run --rm -it metricshur/edgar-geo-revenue
+```
+
+Image: [hub.docker.com/r/metricshur/edgar-geo-revenue](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+
+## Listed on
+
+Curated lists (add a row **only after** the listing PR merges):
+
+- [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — Market Data & Data Sources
 
 ## SEC rate limits
 
