@@ -30,7 +30,7 @@ from ._parser import (
     _resolve_seg as resolve_segment_label,
 )
 
-__version__ = "0.1.1"
+__version__ = "0.1.3"
 
 __all__ = [
     "fetch_geo_revenue",

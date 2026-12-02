@@ -113,14 +113,14 @@ print(result)
 ### Output:
 ```json
 {
-  "fiscal_year": 2025,
-  "total_revenue_usd": 416161000000,
+  "fiscal_year": 2026,
+  "total_revenue_usd": 478834000000,
   "segments": [
-    ["US", 36.47],
-    ["CN", 15.47]
+    ["US", 35.03],
+    ["CN", 17.2]
   ],
   "region_segments": [
-    ["INTL", 48.06]
+    ["INTL", 47.76]
   ],
   "pct_coverage": 100.0
 }

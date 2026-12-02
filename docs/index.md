@@ -27,7 +27,7 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K filin
   "author": {
     "@type": "Organization",
     "name": "MetricsHour",
-    "url": "https://metricshour.com"
+    "url": "https://metricshour.com/"
   },
   "keywords": "SEC EDGAR, geographic revenue, 10-K, XBRL, revenue by country, financial data extraction, Python"
 }
@@ -46,9 +46,9 @@ import edgar_geo_revenue as egr
 
 egr.set_user_agent("Your Name your@email.com")   # SEC requires a real contact
 egr.fetch_geo_revenue("AAPL")
-# {'fiscal_year': 2025, 'total_revenue_usd': 416161000000,
-#  'segments': [['US', 36.47], ['CN', 15.47]],
-#  'region_segments': [['INTL', 48.06]], 'pct_coverage': 100.0}
+# {'fiscal_year': 2026, 'total_revenue_usd': 478834000000,
+#  'segments': [('US', 35.03), ('CN', 17.2)],
+#  'region_segments': [('INTL', 47.76)], 'pct_coverage': 100.0}
 ```
 
 **[Install & code →](https://github.com/Metricshour/edgar-geo-revenue)** ·
@@ -167,6 +167,4 @@ Wrong geographic numbers are worse than missing ones. Help keep the tool honest.
 
 ## Live data (optional)
 
-This extractor is the layer behind [MetricsHour](https://metricshour.com). If you want the
-parsed universe with screening rather than running the parser yourself, use
-[metricshour.com/screener](https://metricshour.com/screener).
+This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).

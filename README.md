@@ -13,10 +13,10 @@ import edgar_geo_revenue as egr
 egr.set_user_agent("Your Name your@email.com")   # SEC requires a real contact
 
 egr.fetch_geo_revenue("AAPL")
-# {'fiscal_year': 2025,
-#  'total_revenue_usd': 416161000000,
-#  'segments': [['US', 36.47], ['CN', 15.47]],
-#  'region_segments': [['INTL', 48.06]],
+# {'fiscal_year': 2026,
+#  'total_revenue_usd': 478834000000,
+#  'segments': [('US', 35.03), ('CN', 17.2)],
+#  'region_segments': [('INTL', 47.76)],
 #  'pct_coverage': 100.0}
 ```
 
@@ -145,8 +145,9 @@ with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](htt
 
 ## Where this comes from
 
-Extraction layer from [MetricsHour](https://metricshour.com). For the parsed dataset with
-screening rather than running the parser: [metricshour.com/screener](https://metricshour.com/screener).
+Extraction layer from [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).
+
+Also available on: [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo](https://doi.org/10.5281/zenodo.22279717) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Licence
 
