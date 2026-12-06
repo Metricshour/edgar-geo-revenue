@@ -1,0 +1,23 @@
+site_name: edgar-geo-revenue
+site_url: https://edgar-geo-revenue.readthedocs.io/
+repo_url: https://github.com/Metricshour/edgar-geo-revenue
+repo_name: Metricshour/edgar-geo-revenue
+site_description: Extract geographic revenue breakdowns from SEC EDGAR 10-K filings. The extraction layer behind MetricsHour.
+site_author: MetricsHour
+
+# Docs live in rtd-docs/, not docs/: docs/ is the Jekyll GitHub Pages site
+# (metricshour.github.io/edgar-geo-revenue) and must not be touched.
+docs_dir: rtd-docs
+
+theme:
+  name: readthedocs
+
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - API reference: api.md
+  - Design notes: design.md
+
+markdown_extensions:
+  - tables
+  - fenced_code
