@@ -167,4 +167,4 @@ Wrong geographic numbers are worse than missing ones. Help keep the tool honest.
 
 ## Live data (optional)
 
-This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).
+This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/). To screen 353 stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/).
