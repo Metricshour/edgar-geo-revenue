@@ -1,0 +1,354 @@
+ticker,name,fiscal_year,form,accession,filed_at,total_revenue,currency,labels,permalink,csv
+A,Agilent Technologies Inc.,2025,10-K,0001090872-25-000087,2025-12-22,6948000000.0,USD,3,/research/geo/a/fy2025/,/research/geo/a/fy2025/csv/
+AA,Alcoa Corporation,2025,10-K,0001193125-26-077167,2026-02-26,12831000000.0,USD,6,/research/geo/aa/fy2025/,/research/geo/aa/fy2025/csv/
+AAPL,Apple Inc.,2026,10-K,0000320193-26-000026,2026-11-03,478834000000.0,USD,3,/research/geo/aapl/fy2026/,/research/geo/aapl/fy2026/csv/
+ABBV,AbbVie Inc.,2025,10-K,0001551152-26-000008,2026-02-20,61160000000.0,USD,12,/research/geo/abbv/fy2025/,/research/geo/abbv/fy2025/csv/
+ABNB,Airbnb Inc.,2025,10-K,0001559720-26-000004,2026-02-12,12241000000.0,USD,4,/research/geo/abnb/fy2025/,/research/geo/abnb/fy2025/csv/
+ABT,Abbott Laboratories,2025,10-K,0001628280-26-010185,2026-02-20,44328000000.0,USD,8,/research/geo/abt/fy2025/,/research/geo/abt/fy2025/csv/
+ACN,Accenture plc,2026,10-K,0001467373-26-000049,2026-10-16,74183445000.0,USD,3,/research/geo/acn/fy2026/,/research/geo/acn/fy2026/csv/
+ADBE,Adobe Inc.,2025,10-K,0000796343-26-000003,2026-01-15,23769000000.0,USD,4,/research/geo/adbe/fy2025/,/research/geo/adbe/fy2025/csv/
+ADI,Analog Devices,2026,10-K,0000006281-26-000089,2026-11-24,15179047000.0,USD,6,/research/geo/adi/fy2026/,/research/geo/adi/fy2026/csv/
+ADM,Archer-Daniels-Midland,2025,10-K,0000007084-26-000011,2026-02-17,80269000000.0,USD,8,/research/geo/adm/fy2025/,/research/geo/adm/fy2025/csv/
+ADP,Automatic Data Processing,2026,10-K,0000008670-26-000030,2026-08-05,21947400000.0,USD,4,/research/geo/adp/fy2026/,/research/geo/adp/fy2026/csv/
+ADSK,Autodesk,2026,10-K,0000769397-26-000015,2026-03-03,7206000000.0,USD,4,/research/geo/adsk/fy2026/,/research/geo/adsk/fy2026/csv/
+AES,AES Corporation,2025,10-K,0000874761-26-000063,2026-03-02,12233000000.0,USD,10,/research/geo/aes/fy2025/,/research/geo/aes/fy2025/csv/
+AIG,American International Group,2025,10-K,0000005272-26-000023,2026-02-12,26775000000.0,USD,2,/research/geo/aig/fy2025/,/research/geo/aig/fy2025/csv/
+AIZ,Assurant Inc.,2025,10-K,0001267238-26-000010,2026-02-19,12814300000.0,USD,2,/research/geo/aiz/fy2025/,/research/geo/aiz/fy2025/csv/
+AJG,Arthur J. Gallagher & Co.,2025,10-K,0001628280-26-008662,2026-02-17,13942000000.0,USD,6,/research/geo/ajg/fy2025/,/research/geo/ajg/fy2025/csv/
+AKAM,Akamai Technologies Inc.,2025,10-K,0001086222-26-000022,2026-02-20,4208175000.0,USD,2,/research/geo/akam/fy2025/,/research/geo/akam/fy2025/csv/
+ALAB,Astera Labs,2025,10-K,0001736297-26-000010,2026-02-20,852525000.0,USD,5,/research/geo/alab/fy2025/,/research/geo/alab/fy2025/csv/
+ALB,Albemarle Corporation,2025,10-K,0000915913-26-000018,2026-02-11,5142733000.0,USD,5,/research/geo/alb/fy2025/,/research/geo/alb/fy2025/csv/
+ALGN,Align Technology Inc.,2025,10-K,0001097149-26-000014,2026-02-27,4035000000.0,USD,3,/research/geo/algn/fy2025/,/research/geo/algn/fy2025/csv/
+ALLE,Allegion,2025,10-K,0001579241-26-000007,2026-02-17,4067300000.0,USD,2,/research/geo/alle/fy2025/,/research/geo/alle/fy2025/csv/
+AMAT,Applied Materials Inc.,2025,10-K,0001628280-25-056742,2025-12-12,28368000000.0,USD,7,/research/geo/amat/fy2025/,/research/geo/amat/fy2025/csv/
+AMCR,Amcor plc,2026,10-K,0001748790-26-000022,2026-08-14,23506000000.0,USD,4,/research/geo/amcr/fy2026/,/research/geo/amcr/fy2026/csv/
+AMD,Advanced Micro Devices,2025,10-K,0000002488-26-000018,2026-02-04,34639000000.0,USD,5,/research/geo/amd/fy2025/,/research/geo/amd/fy2025/csv/
+AME,AMETEK Inc.,2025,10-K,0001037868-26-000016,2026-02-17,7401116000.0,USD,5,/research/geo/ame/fy2025/,/research/geo/ame/fy2025/csv/
+AMG,Affiliated Managers Group,2025,10-K,0001628280-26-008665,2026-02-17,2074400000.0,USD,3,/research/geo/amg/fy2025/,/research/geo/amg/fy2025/csv/
+AMGN,Amgen Inc.,2025,10-K,0000318154-26-000010,2026-02-13,36751000000.0,USD,2,/research/geo/amgn/fy2025/,/research/geo/amgn/fy2025/csv/
+AMT,American Tower Corporation,2025,10-K,0001053507-26-000035,2026-02-24,10644600000.0,USD,22,/research/geo/amt/fy2025/,/research/geo/amt/fy2025/csv/
+AMZN,Amazon.com Inc.,2025,10-K,0001018724-26-000004,2026-02-06,716924000000.0,USD,5,/research/geo/amzn/fy2025/,/research/geo/amzn/fy2025/csv/
+ANET,Arista Networks,2025,10-K,0001596532-26-000013,2026-02-17,9005700000.0,USD,3,/research/geo/anet/fy2025/,/research/geo/anet/fy2025/csv/
+AON,Aon plc,2025,10-K,0001628280-26-008116,2026-02-13,17181000000.0,USD,6,/research/geo/aon/fy2025/,/research/geo/aon/fy2025/csv/
+AOS,A. O. Smith,2025,10-K,0000091142-26-000008,2026-02-10,3830200000.0,USD,4,/research/geo/aos/fy2025/,/research/geo/aos/fy2025/csv/
+APD,Air Products and Chemicals,2026,10-K,0000002969-26-000050,2026-11-19,12990900000.0,USD,3,/research/geo/apd/fy2026/,/research/geo/apd/fy2026/csv/
+APH,Amphenol Corporation,2025,10-K,0001104659-26-013549,2026-02-11,23094700000.0,USD,3,/research/geo/aph/fy2025/,/research/geo/aph/fy2025/csv/
+APP,AppLovin Corporation,2025,10-K,0001751008-26-000010,2026-02-19,5480717000.0,USD,2,/research/geo/app/fy2025/,/research/geo/app/fy2025/csv/
+APTV,Aptiv PLC,2025,10-K,0001521332-26-000009,2026-02-06,20398000000.0,USD,5,/research/geo/aptv/fy2025/,/research/geo/aptv/fy2025/csv/
+ARM,Arm Holdings plc,2026,20-F,0001973239-26-000097,2026-05-26,4920000000.0,USD,6,/research/geo/arm/fy2026/,/research/geo/arm/fy2026/csv/
+ASML,ASML Holding N.V.,2025,20-F,0001628280-26-011378,2026-02-25,38413645756.24466,EUR,7,/research/geo/asml/fy2025/,/research/geo/asml/fy2025/csv/
+AVGO,Broadcom Inc.,2025,10-K,0001730168-25-000121,2025-12-18,63887000000.0,USD,5,/research/geo/avgo/fy2025/,/research/geo/avgo/fy2025/csv/
+AVY,Avery Dennison Corporation,2025,10-K,0000008818-26-000015,2026-02-25,8855500000.0,USD,5,/research/geo/avy/fy2025/,/research/geo/avy/fy2025/csv/
+AXON,Axon Enterprise,2025,10-K,0001628280-26-011360,2026-02-25,2779536000.0,USD,2,/research/geo/axon/fy2025/,/research/geo/axon/fy2025/csv/
+AXP,American Express Company,2025,10-K,0000004962-26-000080,2026-02-06,72229000000.0,USD,4,/research/geo/axp/fy2025/,/research/geo/axp/fy2025/csv/
+AZN,AstraZeneca plc,2025,20-F,0001104659-26-019130,2026-02-24,58739000000.0,USD,14,/research/geo/azn/fy2025/,/research/geo/azn/fy2025/csv/
+AZO,AutoZone Inc.,2026,10-K,0001104659-26-118791,2026-10-26,20338555000.0,USD,2,/research/geo/azo/fy2026/,/research/geo/azo/fy2026/csv/
+BA,Boeing Company,2025,10-K,0001628280-26-004357,2026-01-30,89463000000.0,USD,8,/research/geo/ba/fy2025/,/research/geo/ba/fy2025/csv/
+BAC,Bank of America Corp.,2025,10-K,0000070858-26-000157,2026-02-25,113097000000.0,USD,4,/research/geo/bac/fy2025/,/research/geo/bac/fy2025/csv/
+BALL,Ball Corporation,2025,10-K,0001104659-26-017410,2026-02-19,13161000000.0,USD,3,/research/geo/ball/fy2025/,/research/geo/ball/fy2025/csv/
+BAX,Baxter International Inc.,2025,10-K,0001628280-26-007733,2026-02-12,11244000000.0,USD,3,/research/geo/bax/fy2025/,/research/geo/bax/fy2025/csv/
+BBY,Best Buy Co. Inc.,2026,10-K,0000764478-26-000009,2026-03-18,41691000000.0,USD,2,/research/geo/bby/fy2026/,/research/geo/bby/fy2026/csv/
+BDX,Becton Dickinson & Company,2026,10-K,0000010795-26-000039,2026-11-24,19457000000.0,USD,4,/research/geo/bdx/fy2026/,/research/geo/bdx/fy2026/csv/
+BEN,Franklin Resources Inc.,2026,10-K,0000038777-26-000289,2026-11-09,9415300000.0,USD,5,/research/geo/ben/fy2026/,/research/geo/ben/fy2026/csv/
+BF-B,Brown–Forman,2026,10-K,0000014693-26-000024,2026-06-12,3928000000.0,USD,7,/research/geo/bf-b/fy2026/,/research/geo/bf-b/fy2026/csv/
+BG,Bunge Global SA,2025,10-K,0001628280-26-009842,2026-02-19,70329000000.0,USD,4,/research/geo/bg/fy2025/,/research/geo/bg/fy2025/csv/
+BHP,BHP Group Limited,2026,20-F,0001193125-26-354647,2026-08-18,58760000000.0,USD,9,/research/geo/bhp/fy2026/,/research/geo/bhp/fy2026/csv/
+BKNG,Booking Holdings Inc.,2025,10-K,0001075531-26-000009,2026-02-18,26917000000.0,USD,2,/research/geo/bkng/fy2025/,/research/geo/bkng/fy2025/csv/
+BKR,Baker Hughes Company,2025,10-K,0001701605-26-000007,2026-02-05,27733000000.0,USD,2,/research/geo/bkr/fy2025/,/research/geo/bkr/fy2025/csv/
+BLK,BlackRock Inc.,2025,10-K,0001193125-26-071966,2026-02-25,24216000000.0,USD,3,/research/geo/blk/fy2025/,/research/geo/blk/fy2025/csv/
+BMY,Bristol-Myers Squibb,2025,10-K,0000014272-26-000004,2026-02-11,48194000000.0,USD,3,/research/geo/bmy/fy2025/,/research/geo/bmy/fy2025/csv/
+BNY,The Bank of New York Mellon Corporation,2025,10-K,0001390777-26-000033,2026-02-25,20080000000.0,USD,4,/research/geo/bny/fy2025/,/research/geo/bny/fy2025/csv/
+BR,Broadridge Financial Solns,2026,10-K,0001628280-26-052243,2026-08-04,7476800000.0,USD,4,/research/geo/br/fy2026/,/research/geo/br/fy2026/csv/
+BRO,Brown & Brown,2025,10-K,0001193125-26-046984,2026-02-12,5902000000.0,USD,3,/research/geo/bro/fy2025/,/research/geo/bro/fy2025/csv/
+BSX,Boston Scientific Corp.,2025,10-K,0000885725-26-000010,2026-02-17,20074000000.0,USD,4,/research/geo/bsx/fy2025/,/research/geo/bsx/fy2025/csv/
+BWA,BorgWarner Inc.,2025,10-K,0000908255-26-000011,2026-02-11,14316000000.0,USD,9,/research/geo/bwa/fy2025/,/research/geo/bwa/fy2025/csv/
+CAH,Cardinal Health Inc.,2026,10-K,0000721371-26-000038,2026-08-11,254248000000.0,USD,2,/research/geo/cah/fy2026/,/research/geo/cah/fy2026/csv/
+CARR,Carrier Global Corporation,2025,10-K,0001783180-26-000008,2026-02-05,21747000000.0,USD,4,/research/geo/carr/fy2025/,/research/geo/carr/fy2025/csv/
+CAT,Caterpillar Inc.,2025,10-K,0000018230-26-000008,2026-02-13,67589000000.0,USD,4,/research/geo/cat/fy2025/,/research/geo/cat/fy2025/csv/
+CBRE,CBRE Group,2025,10-K,0001138118-26-000005,2026-02-12,40550000000.0,USD,3,/research/geo/cbre/fy2025/,/research/geo/cbre/fy2025/csv/
+CCEP,Coca-Cola Europacific Partners,2025,20-F,0001650107-26-000029,2026-03-13,24553015594.84005,EUR,14,/research/geo/ccep/fy2025/,/research/geo/ccep/fy2025/csv/
+CCL,Carnival Corporation,2025,10-K,0000815097-26-000007,2026-01-27,26622000000.0,USD,4,/research/geo/ccl/fy2025/,/research/geo/ccl/fy2025/csv/
+CDNS,Cadence Design Systems,2025,10-K,0000813672-26-000016,2026-02-19,5296759000.0,USD,6,/research/geo/cdns/fy2025/,/research/geo/cdns/fy2025/csv/
+CDW,CDW Corporation,2025,10-K,0001402057-26-000011,2026-02-20,22424100000.0,USD,2,/research/geo/cdw/fy2025/,/research/geo/cdw/fy2025/csv/
+CE,Celanese Corporation,2025,10-K,0001306830-26-000031,2026-02-24,9544000000.0,USD,12,/research/geo/ce/fy2025/,/research/geo/ce/fy2025/csv/
+CF,CF Industries Holdings,2025,10-K,0001324404-26-000007,2026-02-25,7084000000.0,USD,5,/research/geo/cf/fy2025/,/research/geo/cf/fy2025/csv/
+CHRW,C.H. Robinson Worldwide,2025,10-K,0001043277-26-000009,2026-02-13,16232763000.0,USD,2,/research/geo/chrw/fy2025/,/research/geo/chrw/fy2025/csv/
+CIEN,Ciena,2025,10-K,0001628280-25-056698,2025-12-12,4769507000.0,USD,3,/research/geo/cien/fy2025/,/research/geo/cien/fy2025/csv/
+CLF,Cleveland-Cliffs Inc.,2025,10-K,0000764065-26-000025,2026-02-09,18610000000.0,USD,3,/research/geo/clf/fy2025/,/research/geo/clf/fy2025/csv/
+CLX,Clorox Company,2026,10-K,0000021076-26-000034,2026-08-07,6720000000.0,USD,2,/research/geo/clx/fy2026/,/research/geo/clx/fy2026/csv/
+CMCSA,Comcast Corporation,2025,10-K,0001628280-26-004994,2026-02-03,123707000000.0,USD,3,/research/geo/cmcsa/fy2025/,/research/geo/cmcsa/fy2025/csv/
+CMI,Cummins,2025,10-K,0000026172-26-000009,2026-02-10,33670000000.0,USD,4,/research/geo/cmi/fy2025/,/research/geo/cmi/fy2025/csv/
+COHR,Coherent Corp.,2026,10-K,0000820318-26-000020,2026-08-14,7118181000.0,USD,5,/research/geo/cohr/fy2026/,/research/geo/cohr/fy2026/csv/
+COIN,Coinbase,2025,10-K,0001679788-26-000015,2026-02-12,7181325000.0,USD,2,/research/geo/coin/fy2025/,/research/geo/coin/fy2025/csv/
+COLD,Americold Realty Trust,2025,10-K,0001628280-26-012274,2026-02-26,2540906000.0,USD,4,/research/geo/cold/fy2025/,/research/geo/cold/fy2025/csv/
+COO,Cooper Companies (The),2025,10-K,0001628280-25-055615,2025-12-05,4092400000.0,USD,3,/research/geo/coo/fy2025/,/research/geo/coo/fy2025/csv/
+COP,ConocoPhillips,2025,10-K,0001163165-26-000009,2026-02-17,58944000000.0,USD,2,/research/geo/cop/fy2025/,/research/geo/cop/fy2025/csv/
+COST,Costco Wholesale,2026,10-K,0000909832-26-000093,2026-10-07,303154000000.0,USD,3,/research/geo/cost/fy2026/,/research/geo/cost/fy2026/csv/
+CPAY,Corpay,2025,10-K,0001175454-26-000018,2026-02-27,4528403000.0,USD,4,/research/geo/cpay/fy2025/,/research/geo/cpay/fy2025/csv/
+CPRI,Capri Holdings Limited,2026,10-K,0001530721-26-000047,2026-05-27,3474000000.0,USD,3,/research/geo/cpri/fy2026/,/research/geo/cpri/fy2026/csv/
+CRH,CRH plc,2025,10-K,0001628280-26-009043,2026-02-18,37447000000.0,USD,4,/research/geo/crh/fy2025/,/research/geo/crh/fy2025/csv/
+CRL,Charles River Laboratories,2025,10-K,0001100682-26-000022,2026-02-18,4015382000.0,USD,5,/research/geo/crl/fy2025/,/research/geo/crl/fy2025/csv/
+CRM,Salesforce Inc.,2026,10-K,0001108524-26-000060,2026-03-02,41525000000.0,USD,3,/research/geo/crm/fy2026/,/research/geo/crm/fy2026/csv/
+CRWD,CrowdStrike Holdings Inc.,2026,10-K,0001535527-26-000010,2026-03-05,4812005000.0,USD,4,/research/geo/crwd/fy2026/,/research/geo/crwd/fy2026/csv/
+CRWV,CoreWeave,2025,10-K,0001769628-26-000104,2026-03-02,5131000000.0,USD,2,/research/geo/crwv/fy2025/,/research/geo/crwv/fy2025/csv/
+CSCO,Cisco Systems Inc.,2026,10-K,0000858877-26-000132,2026-09-02,63325000000.0,USD,3,/research/geo/csco/fy2026/,/research/geo/csco/fy2026/csv/
+CTSH,Cognizant Technology Solns,2025,10-K,0001058290-26-000008,2026-02-12,21108000000.0,USD,4,/research/geo/ctsh/fy2025/,/research/geo/ctsh/fy2025/csv/
+CVX,Chevron Corporation,2025,10-K,0000093410-26-000078,2026-02-24,184432000000.0,USD,2,/research/geo/cvx/fy2025/,/research/geo/cvx/fy2025/csv/
+DD,DuPont de Nemours Inc.,2025,10-K,0001666700-26-000013,2026-02-17,6849000000.0,USD,5,/research/geo/dd/fy2025/,/research/geo/dd/fy2025/csv/
+DDOG,Datadog Inc.,2025,10-K,0001628280-26-008819,2026-02-18,3427158000.0,USD,2,/research/geo/ddog/fy2025/,/research/geo/ddog/fy2025/csv/
+DE,Deere & Company,2025,10-K,0001104659-25-122321,2025-12-18,45684000000.0,USD,6,/research/geo/de/fy2025/,/research/geo/de/fy2025/csv/
+DECK,Deckers Outdoor Corporation,2026,10-K,0001628280-26-037664,2026-05-22,5472296000.0,USD,2,/research/geo/deck/fy2026/,/research/geo/deck/fy2026/csv/
+DELL,Dell Technologies Inc.,2026,10-K,0001571996-26-000008,2026-03-16,113538000000.0,USD,2,/research/geo/dell/fy2026/,/research/geo/dell/fy2026/csv/
+DHR,Danaher Corporation,2025,10-K,0000313616-26-000062,2026-02-24,24568000000.0,USD,4,/research/geo/dhr/fy2025/,/research/geo/dhr/fy2025/csv/
+DIS,The Walt Disney Company,2026,10-K,0001744489-26-000066,2026-11-17,102344000000.0,USD,3,/research/geo/dis/fy2026/,/research/geo/dis/fy2026/csv/
+DLR,Digital Realty Trust Inc.,2025,10-K,0001104659-26-015365,2026-02-13,6112692000.0,USD,2,/research/geo/dlr/fy2025/,/research/geo/dlr/fy2025/csv/
+DOV,Dover Corporation,2025,10-K,0000029905-26-000009,2026-02-13,8092571000.0,USD,5,/research/geo/dov/fy2025/,/research/geo/dov/fy2025/csv/
+DOW,Dow Inc.,2025,10-K,0001751788-26-000018,2026-02-03,39968000000.0,USD,4,/research/geo/dow/fy2025/,/research/geo/dow/fy2025/csv/
+DXCM,DexCom Inc.,2025,10-K,0001093557-26-000027,2026-02-12,4662000000.0,USD,2,/research/geo/dxcm/fy2025/,/research/geo/dxcm/fy2025/csv/
+EBAY,eBay Inc.,2025,10-K,0001065088-26-000027,2026-02-19,11100000000.0,USD,5,/research/geo/ebay/fy2025/,/research/geo/ebay/fy2025/csv/
+ECHO,EchoStar,2025,10-K,0001104659-26-021817,2026-03-02,15004989000.0,USD,2,/research/geo/echo/fy2025/,/research/geo/echo/fy2025/csv/
+ECL,Ecolab Inc.,2025,10-K,0001104659-26-018357,2026-02-23,16081200000.0,USD,7,/research/geo/ecl/fy2025/,/research/geo/ecl/fy2025/csv/
+EFX,Equifax,2025,10-K,0000033185-26-000010,2026-02-19,6074500000.0,USD,5,/research/geo/efx/fy2025/,/research/geo/efx/fy2025/csv/
+EL,Estée Lauder Companies,2026,10-K,0001001250-26-000041,2026-08-19,15049000000.0,USD,3,/research/geo/el/fy2026/,/research/geo/el/fy2026/csv/
+EMN,Eastman Chemical Company,2025,10-K,0000915389-26-000013,2026-02-13,8752000000.0,USD,3,/research/geo/emn/fy2025/,/research/geo/emn/fy2025/csv/
+EPAM,EPAM Systems Inc.,2025,10-K,0001352010-26-000015,2026-02-26,5457056000.0,USD,6,/research/geo/epam/fy2025/,/research/geo/epam/fy2025/csv/
+EQIX,Equinix Inc.,2025,10-K,0001101239-26-000032,2026-02-11,9217000000.0,USD,3,/research/geo/eqix/fy2025/,/research/geo/eqix/fy2025/csv/
+ETN,Eaton Corporation plc,2025,10-K,0001551182-26-000007,2026-02-26,27448000000.0,USD,5,/research/geo/etn/fy2025/,/research/geo/etn/fy2025/csv/
+ETSY,Etsy Inc.,2025,10-K,0001370637-26-000019,2026-02-19,2883501000.0,USD,3,/research/geo/etsy/fy2025/,/research/geo/etsy/fy2025/csv/
+EW,Edwards Lifesciences,2025,10-K,0001099800-26-000009,2026-02-25,6067600000.0,USD,4,/research/geo/ew/fy2025/,/research/geo/ew/fy2025/csv/
+EXPD,Expeditors International,2025,10-K,0001193125-26-071569,2026-02-25,11069009000.0,USD,7,/research/geo/expd/fy2025/,/research/geo/expd/fy2025/csv/
+EXPE,Expedia Group Inc.,2025,10-K,0001324424-26-000008,2026-02-13,14733000000.0,USD,2,/research/geo/expe/fy2025/,/research/geo/expe/fy2025/csv/
+F,Ford Motor Company,2025,10-K,0000037996-26-000015,2026-02-11,187267000000.0,USD,5,/research/geo/f/fy2025/,/research/geo/f/fy2025/csv/
+FAST,Fastenal Company,2025,10-K,0000815556-26-000009,2026-02-05,8200500000.0,USD,3,/research/geo/fast/fy2025/,/research/geo/fast/fy2025/csv/
+FCX,Freeport-McMoRan Inc.,2025,10-K,0000831259-26-000012,2026-02-13,25915000000.0,USD,15,/research/geo/fcx/fy2025/,/research/geo/fcx/fy2025/csv/
+FDS,FactSet Research Systems,2026,10-K,0001628280-26-066391,2026-10-20,2476256000.0,USD,3,/research/geo/fds/fy2026/,/research/geo/fds/fy2026/csv/
+FDX,FedEx Corporation,2026,10-K,0001048911-26-000105,2026-07-20,94720000000.0,USD,2,/research/geo/fdx/fy2026/,/research/geo/fdx/fy2026/csv/
+FDXF,FedEx Freight,2026,10-K,0001628280-26-053359,2026-08-05,8795000000.0,USD,2,/research/geo/fdxf/fy2026/,/research/geo/fdxf/fy2026/csv/
+FER,Ferrovial,2025,20-F,0001628280-26-011789,2026-02-25,11309118278.14579,EUR,6,/research/geo/fer/fy2025/,/research/geo/fer/fy2025/csv/
+FERG,Ferguson Enterprises,2025,10-K,0002011641-25-000027,2025-09-26,30762000000.0,USD,2,/research/geo/ferg/fy2025/,/research/geo/ferg/fy2025/csv/
+FFIV,F5 Inc.,2025,10-K,0001048695-25-000157,2025-11-25,3088072000.0,USD,4,/research/geo/ffiv/fy2025/,/research/geo/ffiv/fy2025/csv/
+FICO,Fair Isaac,2026,10-K,0000814547-26-000042,2026-11-06,2534873000.0,USD,3,/research/geo/fico/fy2026/,/research/geo/fico/fy2026/csv/
+FIS,Fidelity National Info Svcs,2025,10-K,0001136893-26-000013,2026-02-24,10677000000.0,USD,2,/research/geo/fis/fy2025/,/research/geo/fis/fy2025/csv/
+FMC,FMC Corporation,2025,10-K,0000037785-26-000041,2026-02-27,3467400000.0,USD,4,/research/geo/fmc/fy2025/,/research/geo/fmc/fy2025/csv/
+FOUR,Shift4 Payments Inc.,2025,10-K,0001794669-26-000010,2026-02-27,4180000000.0,USD,2,/research/geo/four/fy2025/,/research/geo/four/fy2025/csv/
+FSLR,First Solar,2025,10-K,0001274494-26-000021,2026-02-24,5219376000.0,USD,4,/research/geo/fslr/fy2025/,/research/geo/fslr/fy2025/csv/
+FTNT,Fortinet Inc.,2025,10-K,0001262039-26-000007,2026-02-25,6799600000.0,USD,4,/research/geo/ftnt/fy2025/,/research/geo/ftnt/fy2025/csv/
+FTV,Fortive,2025,10-K,0001659166-26-000007,2026-02-25,4159100000.0,USD,4,/research/geo/ftv/fy2025/,/research/geo/ftv/fy2025/csv/
+GD,General Dynamics Corp.,2025,10-K,0000040533-26-000006,2026-01-30,52550000000.0,USD,6,/research/geo/gd/fy2025/,/research/geo/gd/fy2025/csv/
+GDDY,GoDaddy Inc.,2025,10-K,0001609711-26-000010,2026-02-25,4951100000.0,USD,2,/research/geo/gddy/fy2025/,/research/geo/gddy/fy2025/csv/
+GE,GE Aerospace,2025,10-K,0000040545-26-000008,2026-01-29,45855000000.0,USD,5,/research/geo/ge/fy2025/,/research/geo/ge/fy2025/csv/
+GEHC,GE HealthCare,2025,10-K,0001932393-26-000007,2026-02-04,20625000000.0,USD,3,/research/geo/gehc/fy2025/,/research/geo/gehc/fy2025/csv/
+GEN,Gen Digital,2026,10-K,0000849399-26-000017,2026-05-21,5000000000.0,USD,3,/research/geo/gen/fy2026/,/research/geo/gen/fy2026/csv/
+GEV,GE Vernova,2025,10-K,0001996810-26-000015,2026-01-29,38068000000.0,USD,5,/research/geo/gev/fy2025/,/research/geo/gev/fy2025/csv/
+GILD,Gilead Sciences Inc.,2025,10-K,0000882095-26-000006,2026-02-24,29443000000.0,USD,3,/research/geo/gild/fy2025/,/research/geo/gild/fy2025/csv/
+GIS,General Mills Inc.,2026,10-K,0001628280-26-046466,2026-07-01,18424600000.0,USD,2,/research/geo/gis/fy2026/,/research/geo/gis/fy2026/csv/
+GOOG,Alphabet Inc. (Class C),2025,10-K,0001652044-26-000018,2026-02-05,402836000000.0,USD,4,/research/geo/goog/fy2025/,/research/geo/goog/fy2025/csv/
+GOOGL,Alphabet Inc.,2025,10-K,0001652044-26-000018,2026-02-05,402836000000.0,USD,4,/research/geo/googl/fy2025/,/research/geo/googl/fy2025/csv/
+GPC,Genuine Parts Company,2025,10-K,0000040987-26-000003,2026-02-20,24300141000.0,USD,5,/research/geo/gpc/fy2025/,/research/geo/gpc/fy2025/csv/
+GPN,Global Payments Inc.,2025,10-K,0001123360-26-000008,2026-02-20,7705878000.0,USD,3,/research/geo/gpn/fy2025/,/research/geo/gpn/fy2025/csv/
+GS,Goldman Sachs Group,2025,10-K,0000886982-26-000091,2026-02-25,58283000000.0,USD,3,/research/geo/gs/fy2025/,/research/geo/gs/fy2025/csv/
+GSK,GSK plc,2025,20-F,0001131399-26-000004,2026-03-06,43993293806.07605,GBP,4,/research/geo/gsk/fy2025/,/research/geo/gsk/fy2025/csv/
+GWW,W.W. Grainger Inc.,2025,10-K,0000277135-26-000011,2026-02-19,17942000000.0,USD,4,/research/geo/gww/fy2025/,/research/geo/gww/fy2025/csv/
+GXO,GXO Logistics Inc.,2025,10-K,0001852244-26-000007,2026-02-25,13178000000.0,USD,7,/research/geo/gxo/fy2025/,/research/geo/gxo/fy2025/csv/
+HAL,Halliburton Company,2025,10-K,0000045012-26-000015,2026-02-06,22184000000.0,USD,4,/research/geo/hal/fy2025/,/research/geo/hal/fy2025/csv/
+HAS,Hasbro Inc.,2025,10-K,0000046080-26-000011,2026-02-25,4701300000.0,USD,2,/research/geo/has/fy2025/,/research/geo/has/fy2025/csv/
+HD,The Home Depot Inc.,2026,10-K,0001628280-26-019436,2026-03-18,164683000000.0,USD,2,/research/geo/hd/fy2026/,/research/geo/hd/fy2026/csv/
+HLT,Hilton Worldwide Holdings,2025,10-K,0001585689-26-000007,2026-02-11,12039000000.0,USD,2,/research/geo/hlt/fy2025/,/research/geo/hlt/fy2025/csv/
+HON,Honeywell International,2025,10-K,0000773840-26-000013,2026-02-17,37442000000.0,USD,3,/research/geo/hon/fy2025/,/research/geo/hon/fy2025/csv/
+HPE,Hewlett Packard Enterprise,2025,10-K,0001645590-25-000130,2025-12-18,34296000000.0,USD,4,/research/geo/hpe/fy2025/,/research/geo/hpe/fy2025/csv/
+HPQ,HP Inc.,2025,10-K,0000047217-25-000071,2025-12-10,55295000000.0,USD,3,/research/geo/hpq/fy2025/,/research/geo/hpq/fy2025/csv/
+HRL,Hormel Foods Corporation,2025,10-K,0000048465-25-000059,2025-12-05,12106160000.0,USD,2,/research/geo/hrl/fy2025/,/research/geo/hrl/fy2025/csv/
+HSIC,Henry Schein Inc.,2025,10-K,0001000228-26-000013,2026-02-24,13184000000.0,USD,2,/research/geo/hsic/fy2025/,/research/geo/hsic/fy2025/csv/
+HST,Host Hotels & Resorts,2025,10-K,0001070750-26-000054,2026-02-25,6114000000.0,USD,3,/research/geo/hst/fy2025/,/research/geo/hst/fy2025/csv/
+HSY,Hershey Company (The),2025,10-K,0001628280-26-008586,2026-02-17,11692576000.0,USD,2,/research/geo/hsy/fy2025/,/research/geo/hsy/fy2025/csv/
+HUBB,Hubbell Incorporated,2025,10-K,0001628280-26-007500,2026-02-12,5844600000.0,USD,2,/research/geo/hubb/fy2025/,/research/geo/hubb/fy2025/csv/
+HUBS,HubSpot Inc.,2025,10-K,0001193125-26-046646,2026-02-11,3131266000.0,USD,3,/research/geo/hubs/fy2025/,/research/geo/hubs/fy2025/csv/
+HWM,Howmet Aerospace,2025,10-K,0000004281-26-000012,2026-02-12,8252000000.0,USD,11,/research/geo/hwm/fy2025/,/research/geo/hwm/fy2025/csv/
+IBM,IBM Corporation,2025,10-K,0000051143-26-000010,2026-02-24,67535000000.0,USD,3,/research/geo/ibm/fy2025/,/research/geo/ibm/fy2025/csv/
+IDXX,IDEXX Laboratories,2025,10-K,0000874716-26-000038,2026-02-20,4303702000.0,USD,15,/research/geo/idxx/fy2025/,/research/geo/idxx/fy2025/csv/
+IEX,IDEX Corporation,2025,10-K,0000832101-26-000003,2026-02-19,3457500000.0,USD,5,/research/geo/iex/fy2025/,/research/geo/iex/fy2025/csv/
+IFF,Intl Flavors & Fragrances,2025,10-K,0000051253-26-000006,2026-02-27,10890000000.0,USD,4,/research/geo/iff/fy2025/,/research/geo/iff/fy2025/csv/
+ILMN,Illumina Inc.,2025,10-K,0001110803-26-000024,2026-02-12,4343000000.0,USD,4,/research/geo/ilmn/fy2025/,/research/geo/ilmn/fy2025/csv/
+INCY,Incyte Corporation,2025,10-K,0000879169-26-000010,2026-02-10,5141242000.0,USD,3,/research/geo/incy/fy2025/,/research/geo/incy/fy2025/csv/
+INFY,Infosys Limited,2026,20-F,0001193125-26-270520,2026-06-15,20158000000.0,USD,4,/research/geo/infy/fy2026/,/research/geo/infy/fy2026/csv/
+INTC,Intel Corporation,2025,10-K,0000050863-26-000011,2026-01-23,52853000000.0,USD,5,/research/geo/intc/fy2025/,/research/geo/intc/fy2025/csv/
+IP,International Paper Company,2025,10-K,0000051434-26-000055,2026-02-27,23634000000.0,USD,4,/research/geo/ip/fy2025/,/research/geo/ip/fy2025/csv/
+IQV,IQVIA Holdings Inc.,2025,10-K,0001628280-26-008322,2026-02-17,16310000000.0,USD,3,/research/geo/iqv/fy2025/,/research/geo/iqv/fy2025/csv/
+IR,Ingersoll Rand Inc.,2025,10-K,0001628280-26-008617,2026-02-17,7650900000.0,USD,5,/research/geo/ir/fy2025/,/research/geo/ir/fy2025/csv/
+IRM,Iron Mountain Inc.,2025,10-K,0001020569-26-000013,2026-02-12,6901737000.0,USD,4,/research/geo/irm/fy2025/,/research/geo/irm/fy2025/csv/
+IT,Gartner Inc.,2025,10-K,0000749251-26-000112,2026-02-12,6497226000.0,USD,3,/research/geo/it/fy2025/,/research/geo/it/fy2025/csv/
+ITW,Illinois Tool Works Inc.,2025,10-K,0000049826-26-000008,2026-02-13,16044000000.0,USD,5,/research/geo/itw/fy2025/,/research/geo/itw/fy2025/csv/
+IVZ,Invesco Ltd.,2025,10-K,0000914208-26-000079,2026-02-24,6377100000.0,USD,3,/research/geo/ivz/fy2025/,/research/geo/ivz/fy2025/csv/
+J,Jacobs Solutions,2026,10-K,0001628280-26-075495,2026-11-23,15776851000.0,USD,7,/research/geo/j/fy2026/,/research/geo/j/fy2026/csv/
+JBL,Jabil,2026,10-K,0001628280-26-067038,2026-10-23,35954000000.0,USD,5,/research/geo/jbl/fy2026/,/research/geo/jbl/fy2026/csv/
+JCI,Johnson Controls,2026,10-K,0000833444-26-000108,2026-11-12,25666000000.0,USD,2,/research/geo/jci/fy2026/,/research/geo/jci/fy2026/csv/
+JNJ,Johnson & Johnson,2025,10-K,0000200406-26-000016,2026-02-11,94193000000.0,USD,2,/research/geo/jnj/fy2025/,/research/geo/jnj/fy2025/csv/
+JPM,JPMorgan Chase & Co.,2025,10-K,0001628280-26-008131,2026-02-13,182447000000.0,USD,4,/research/geo/jpm/fy2025/,/research/geo/jpm/fy2025/csv/
+KDP,Keurig Dr Pepper Inc.,2025,10-K,0001418135-26-000016,2026-02-24,16603000000.0,USD,2,/research/geo/kdp/fy2025/,/research/geo/kdp/fy2025/csv/
+KEYS,Keysight Technologies,2025,10-K,0001601046-25-000127,2025-12-17,5375000000.0,USD,3,/research/geo/keys/fy2025/,/research/geo/keys/fy2025/csv/
+KHC,Kraft Heinz,2025,10-K,0001637459-26-000009,2026-02-12,24942000000.0,USD,4,/research/geo/khc/fy2025/,/research/geo/khc/fy2025/csv/
+KLAC,KLA Corporation,2026,10-K,0000319201-26-000027,2026-08-06,13579476000.0,USD,7,/research/geo/klac/fy2026/,/research/geo/klac/fy2026/csv/
+KMI,Kinder Morgan Inc.,2025,10-K,0001506307-26-000011,2026-02-13,16937000000.0,USD,2,/research/geo/kmi/fy2025/,/research/geo/kmi/fy2025/csv/
+KO,The Coca-Cola Company,2025,10-K,0001628280-26-010047,2026-02-20,47941000000.0,USD,2,/research/geo/ko/fy2025/,/research/geo/ko/fy2025/csv/
+LDOS,Leidos Holdings Inc.,2026,10-K,0001336920-26-000030,2026-02-17,17107000000.0,USD,2,/research/geo/ldos/fy2026/,/research/geo/ldos/fy2026/csv/
+LEA,Lear Corporation,2025,10-K,0000842162-26-000011,2026-02-13,23259100000.0,USD,7,/research/geo/lea/fy2025/,/research/geo/lea/fy2025/csv/
+LII,Lennox International,2025,10-K,0001069202-26-000028,2026-02-17,5195300000.0,USD,2,/research/geo/lii/fy2025/,/research/geo/lii/fy2025/csv/
+LIN,Linde plc,2025,10-K,0001628280-26-011430,2026-02-25,33986000000.0,USD,8,/research/geo/lin/fy2025/,/research/geo/lin/fy2025/csv/
+LITE,Lumentum,2026,10-K,0001628280-26-057358,2026-08-17,3014000000.0,USD,9,/research/geo/lite/fy2026/,/research/geo/lite/fy2026/csv/
+LLY,Eli Lilly and Company,2025,10-K,0000059478-26-000013,2026-02-12,65179000000.0,USD,5,/research/geo/lly/fy2025/,/research/geo/lly/fy2025/csv/
+LMT,Lockheed Martin,2025,10-K,0001628280-26-004195,2026-01-29,75048000000.0,USD,5,/research/geo/lmt/fy2025/,/research/geo/lmt/fy2025/csv/
+LNG,Cheniere Energy Inc.,2025,10-K,0000003570-26-000005,2026-02-26,19464000000.0,USD,4,/research/geo/lng/fy2025/,/research/geo/lng/fy2025/csv/
+LOW,Lowe's Companies Inc.,2026,10-K,0000060667-26-000029,2026-03-23,86286000000.0,USD,2,/research/geo/low/fy2026/,/research/geo/low/fy2026/csv/
+LRCX,Lam Research Corporation,2026,10-K,0000707549-26-000037,2026-08-07,23232690000.0,USD,7,/research/geo/lrcx/fy2026/,/research/geo/lrcx/fy2026/csv/
+LULU,Lululemon Athletica,2026,10-K,0001397187-26-000020,2026-03-17,11102600000.0,USD,6,/research/geo/lulu/fy2026/,/research/geo/lulu/fy2026/csv/
+LUV,Southwest Airlines Co.,2025,10-K,0000092380-26-000004,2026-02-05,28063000000.0,USD,2,/research/geo/luv/fy2025/,/research/geo/luv/fy2025/csv/
+LVS,Las Vegas Sands Corp.,2025,10-K,0001300514-26-000013,2026-02-06,13017000000.0,USD,2,/research/geo/lvs/fy2025/,/research/geo/lvs/fy2025/csv/
+LYB,LyondellBasell Industries,2025,10-K,0001489393-26-000012,2026-02-20,30153000000.0,USD,10,/research/geo/lyb/fy2025/,/research/geo/lyb/fy2025/csv/
+LYV,Live Nation Entertainment,2025,10-K,0001335258-26-000009,2026-02-19,25201406000.0,USD,3,/research/geo/lyv/fy2025/,/research/geo/lyv/fy2025/csv/
+MA,Mastercard Inc.,2025,10-K,0001141391-26-000013,2026-02-11,32791000000.0,USD,2,/research/geo/ma/fy2025/,/research/geo/ma/fy2025/csv/
+MAS,Masco,2025,10-K,0000062996-26-000005,2026-02-10,7562000000.0,USD,2,/research/geo/mas/fy2025/,/research/geo/mas/fy2025/csv/
+MCO,Moody's Corporation,2025,10-K,0001628280-26-009136,2026-02-18,7718000000.0,USD,4,/research/geo/mco/fy2025/,/research/geo/mco/fy2025/csv/
+MDB,MongoDB Inc.,2026,10-K,0001628280-26-016799,2026-03-11,2463797000.0,USD,3,/research/geo/mdb/fy2026/,/research/geo/mdb/fy2026/csv/
+MDLZ,Mondelez International,2025,10-K,0001628280-26-005345,2026-02-04,38537000000.0,USD,2,/research/geo/mdlz/fy2025/,/research/geo/mdlz/fy2025/csv/
+MDT,Medtronic plc,2026,10-K,0001628280-26-044354,2026-06-18,36364000000.0,USD,3,/research/geo/mdt/fy2026/,/research/geo/mdt/fy2026/csv/
+META,Meta Platforms Inc.,2025,10-K,0001628280-26-003942,2026-01-29,200966000000.0,USD,4,/research/geo/meta/fy2025/,/research/geo/meta/fy2025/csv/
+MGM,MGM Resorts International,2025,10-K,0000789570-26-000018,2026-02-11,17537683000.0,USD,3,/research/geo/mgm/fy2025/,/research/geo/mgm/fy2025/csv/
+MKC,McCormick & Company,2025,10-K,0000063754-26-000037,2026-01-22,6840300000.0,USD,3,/research/geo/mkc/fy2025/,/research/geo/mkc/fy2025/csv/
+MMM,3M Company,2025,10-K,0000066740-26-000014,2026-02-03,24948000000.0,USD,3,/research/geo/mmm/fy2025/,/research/geo/mmm/fy2025/csv/
+MNST,Monster Beverage Corporation,2025,10-K,0001104659-26-020831,2026-02-27,8294343000.0,USD,4,/research/geo/mnst/fy2025/,/research/geo/mnst/fy2025/csv/
+MPWR,Monolithic Power Systems,2025,10-K,0001437749-26-006113,2026-02-27,2790459000.0,USD,7,/research/geo/mpwr/fy2025/,/research/geo/mpwr/fy2025/csv/
+MRK,Merck & Co. Inc.,2025,10-K,0000310158-26-000063,2026-02-24,65011000000.0,USD,7,/research/geo/mrk/fy2025/,/research/geo/mrk/fy2025/csv/
+MRNA,Moderna Inc.,2025,10-K,0001682852-26-000033,2026-02-20,1944000000.0,USD,3,/research/geo/mrna/fy2025/,/research/geo/mrna/fy2025/csv/
+MRSH,Marsh & McLennan Companies,2025,10-K,0000062709-26-000022,2026-02-09,26981000000.0,USD,3,/research/geo/mrsh/fy2025/,/research/geo/mrsh/fy2025/csv/
+MRVL,Marvell Technology Inc.,2026,10-K,0001835632-26-000011,2026-03-11,8194600000.0,USD,4,/research/geo/mrvl/fy2026/,/research/geo/mrvl/fy2026/csv/
+MS,Morgan Stanley,2025,10-K,0000895421-26-000086,2026-02-19,70645000000.0,USD,3,/research/geo/ms/fy2025/,/research/geo/ms/fy2025/csv/
+MSCI,MSCI Inc.,2025,10-K,0001408198-26-000011,2026-02-06,3134459000.0,USD,6,/research/geo/msci/fy2025/,/research/geo/msci/fy2025/csv/
+MSFT,Microsoft Corporation,2026,10-K,0001193125-26-323660,2026-07-29,331839000000.0,USD,2,/research/geo/msft/fy2026/,/research/geo/msft/fy2026/csv/
+MSI,Motorola Solutions,2025,10-K,0000068505-26-000010,2026-02-12,11682000000.0,USD,4,/research/geo/msi/fy2025/,/research/geo/msi/fy2025/csv/
+MSTR,MicroStrategy,2025,10-K,0001050446-26-000020,2026-02-19,477233000.0,USD,3,/research/geo/mstr/fy2025/,/research/geo/mstr/fy2025/csv/
+MTCH,Match Group Inc.,2025,10-K,0000891103-26-000025,2026-02-26,3487197000.0,USD,2,/research/geo/mtch/fy2025/,/research/geo/mtch/fy2025/csv/
+MU,Micron Technology Inc.,2026,10-K,0000723125-26-000023,2026-10-09,133188000000.0,USD,8,/research/geo/mu/fy2026/,/research/geo/mu/fy2026/csv/
+NBIS,Nebius Group,2025,20-F,0001104659-26-052948,2026-04-30,529800000.0,USD,3,/research/geo/nbis/fy2025/,/research/geo/nbis/fy2025/csv/
+NCLH,Norwegian Cruise Line Holdings,2025,10-K,0001104659-26-022067,2026-03-02,9827592000.0,USD,4,/research/geo/nclh/fy2025/,/research/geo/nclh/fy2025/csv/
+NDAQ,Nasdaq Inc.,2025,10-K,0001628280-26-007703,2026-02-12,8262000000.0,USD,2,/research/geo/ndaq/fy2025/,/research/geo/ndaq/fy2025/csv/
+NDSN,Nordson Corporation,2025,10-K,0000072331-25-000144,2025-12-17,2791687000.0,USD,3,/research/geo/ndsn/fy2025/,/research/geo/ndsn/fy2025/csv/
+NEM,Newmont Corporation,2025,10-K,0001164727-26-000010,2026-02-19,22669000000.0,USD,9,/research/geo/nem/fy2025/,/research/geo/nem/fy2025/csv/
+NET,Cloudflare Inc.,2025,10-K,0001477333-26-000016,2026-02-26,2167937000.0,USD,4,/research/geo/net/fy2025/,/research/geo/net/fy2025/csv/
+NFLX,Netflix Inc.,2025,10-K,0001065280-26-000034,2026-01-23,45183036000.0,USD,4,/research/geo/nflx/fy2025/,/research/geo/nflx/fy2025/csv/
+NOC,Northrop Grumman Corp.,2025,10-K,0001133421-26-000003,2026-01-27,41954000000.0,USD,4,/research/geo/noc/fy2025/,/research/geo/noc/fy2025/csv/
+NOW,ServiceNow Inc.,2025,10-K,0001373715-26-000007,2026-01-29,13278000000.0,USD,3,/research/geo/now/fy2025/,/research/geo/now/fy2025/csv/
+NTAP,NetApp Inc.,2026,10-K,0001193125-26-259683,2026-06-05,6925000000.0,USD,3,/research/geo/ntap/fy2026/,/research/geo/ntap/fy2026/csv/
+NTRS,Northern Trust Corporation,2025,10-K,0000073124-26-000016,2026-02-24,8086400000.0,USD,2,/research/geo/ntrs/fy2025/,/research/geo/ntrs/fy2025/csv/
+NVDA,NVIDIA Corporation,2026,10-K,0001045810-26-000021,2026-02-25,215938000000.0,USD,4,/research/geo/nvda/fy2026/,/research/geo/nvda/fy2026/csv/
+NVO,Novo Nordisk A/S,2025,20-F,0000353278-26-000012,2026-02-04,48564424890.00629,DKK,5,/research/geo/nvo/fy2025/,/research/geo/nvo/fy2025/csv/
+NWS,News Corp (Class B),2026,10-K,0001564708-26-000175,2026-08-07,9028000000.0,USD,3,/research/geo/nws/fy2026/,/research/geo/nws/fy2026/csv/
+NWSA,News Corp (Class A),2026,10-K,0001564708-26-000175,2026-08-07,9028000000.0,USD,3,/research/geo/nwsa/fy2026/,/research/geo/nwsa/fy2026/csv/
+NXPI,NXP Semiconductors N.V.,2025,10-K,0001413447-26-000008,2026-02-19,12269000000.0,USD,9,/research/geo/nxpi/fy2025/,/research/geo/nxpi/fy2025/csv/
+OKTA,Okta Inc.,2026,10-K,0001660134-26-000020,2026-03-05,2919000000.0,USD,2,/research/geo/okta/fy2026/,/research/geo/okta/fy2026/csv/
+OMC,Omnicom Group Inc.,2025,10-K,0000029989-26-000006,2026-02-20,17271900000.0,USD,5,/research/geo/omc/fy2025/,/research/geo/omc/fy2025/csv/
+ON,ON Semiconductor Corp.,2025,10-K,0001097864-26-000006,2026-02-09,5995400000.0,USD,5,/research/geo/on/fy2025/,/research/geo/on/fy2025/csv/
+ORCL,Oracle Corporation,2026,10-K,0001193125-26-277521,2026-06-22,67357000000.0,USD,5,/research/geo/orcl/fy2026/,/research/geo/orcl/fy2026/csv/
+OTIS,Otis Worldwide Corporation,2025,10-K,0001781335-26-000011,2026-02-05,14431000000.0,USD,3,/research/geo/otis/fy2025/,/research/geo/otis/fy2025/csv/
+P,Everpure,2026,10-K,0001474432-26-000027,2026-03-25,3662843000.0,USD,2,/research/geo/p/fy2026/,/research/geo/p/fy2026/csv/
+PANW,Palo Alto Networks Inc.,2026,10-K,0001327567-26-000023,2026-09-10,11480000000.0,USD,4,/research/geo/panw/fy2026/,/research/geo/panw/fy2026/csv/
+PCAR,Paccar,2025,10-K,0001193125-26-057025,2026-02-18,28444800000.0,USD,3,/research/geo/pcar/fy2025/,/research/geo/pcar/fy2025/csv/
+PEP,PepsiCo Inc.,2025,10-K,0000077476-26-000007,2026-02-03,93925000000.0,USD,9,/research/geo/pep/fy2025/,/research/geo/pep/fy2025/csv/
+PFE,Pfizer Inc.,2025,10-K,0000078003-26-000026,2026-02-26,62579000000.0,USD,3,/research/geo/pfe/fy2025/,/research/geo/pfe/fy2025/csv/
+PG,Procter & Gamble Co.,2026,10-K,0000080424-26-000103,2026-08-04,87032000000.0,USD,2,/research/geo/pg/fy2026/,/research/geo/pg/fy2026/csv/
+PH,Parker Hannifin Corporation,2026,10-K,0000076334-26-000105,2026-08-21,21499000000.0,USD,4,/research/geo/ph/fy2026/,/research/geo/ph/fy2026/csv/
+PLTR,Palantir Technologies,2025,10-K,0001321655-26-000011,2026-02-17,4475446000.0,USD,3,/research/geo/pltr/fy2025/,/research/geo/pltr/fy2025/csv/
+PNR,Pentair,2025,10-K,0000077360-26-000007,2026-02-24,4176000000.0,USD,4,/research/geo/pnr/fy2025/,/research/geo/pnr/fy2025/csv/
+PODD,Insulet Corporation,2025,10-K,0001145197-26-000028,2026-02-18,2708100000.0,USD,2,/research/geo/podd/fy2025/,/research/geo/podd/fy2025/csv/
+POOL,Pool Corporation,2025,10-K,0001193125-26-074833,2026-02-26,5289396000.0,USD,2,/research/geo/pool/fy2025/,/research/geo/pool/fy2025/csv/
+PPG,PPG Industries Inc.,2025,10-K,0000079879-26-000046,2026-02-19,15875000000.0,USD,4,/research/geo/ppg/fy2025/,/research/geo/ppg/fy2025/csv/
+PRU,Prudential Financial Inc.,2025,10-K,0001137774-26-000048,2026-02-12,60774000000.0,USD,3,/research/geo/pru/fy2025/,/research/geo/pru/fy2025/csv/
+PSX,Phillips 66,2025,10-K,0001534701-26-000006,2026-02-20,132376000000.0,USD,4,/research/geo/psx/fy2025/,/research/geo/psx/fy2025/csv/
+PTC,PTC Inc.,2026,10-K,0001193125-26-470217,2026-11-20,2733431000.0,USD,3,/research/geo/ptc/fy2026/,/research/geo/ptc/fy2026/csv/
+PVH,PVH Corp.,2026,10-K,0000078239-26-000021,2026-03-31,8950200000.0,USD,3,/research/geo/pvh/fy2026/,/research/geo/pvh/fy2026/csv/
+PWR,Quanta Services Inc.,2025,10-K,0001050915-26-000006,2026-02-19,28479697000.0,USD,4,/research/geo/pwr/fy2025/,/research/geo/pwr/fy2025/csv/
+PYPL,PayPal Holdings Inc.,2025,10-K,0001633917-26-000024,2026-02-03,33172000000.0,USD,2,/research/geo/pypl/fy2025/,/research/geo/pypl/fy2025/csv/
+Q,Qnity Electronics,2025,10-K,0002058873-26-000010,2026-02-26,4754000000.0,USD,7,/research/geo/q/fy2025/,/research/geo/q/fy2025/csv/
+QCOM,Qualcomm Inc.,2026,10-K,0000804328-26-000128,,43120000000.0,USD,4,/research/geo/qcom/fy2026/,/research/geo/qcom/fy2026/csv/
+QSR,Restaurant Brands Intl.,2025,10-K,0001618756-26-000017,2026-02-20,9434000000.0,USD,3,/research/geo/qsr/fy2025/,/research/geo/qsr/fy2025/csv/
+RDDT,Reddit,2025,10-K,0001713445-26-000022,2026-02-06,2202506000.0,USD,2,/research/geo/rddt/fy2025/,/research/geo/rddt/fy2025/csv/
+RIO,Rio Tinto plc,2025,20-F,0001628280-26-009531,2026-02-19,57638000000.0,USD,10,/research/geo/rio/fy2025/,/research/geo/rio/fy2025/csv/
+RJF,Raymond James Financial,2026,10-K,0000720005-26-000086,2026-11-24,15791000000.0,USD,3,/research/geo/rjf/fy2026/,/research/geo/rjf/fy2026/csv/
+RKLB,Rocket Lab,2025,10-K,0001819994-26-000013,2026-02-26,601799000.0,USD,4,/research/geo/rklb/fy2025/,/research/geo/rklb/fy2025/csv/
+RL,Ralph Lauren Corporation,2026,10-K,0001628280-26-037074,2026-05-21,8114500000.0,USD,3,/research/geo/rl/fy2026/,/research/geo/rl/fy2026/csv/
+RMD,ResMed Inc.,2026,10-K,0000943819-26-000047,2026-08-13,5653443000.0,USD,2,/research/geo/rmd/fy2026/,/research/geo/rmd/fy2026/csv/
+ROK,Rockwell Automation,2025,10-K,0001024478-25-000116,2025-11-12,8342000000.0,USD,4,/research/geo/rok/fy2025/,/research/geo/rok/fy2025/csv/
+ROL,"Rollins, Inc.",2025,10-K,0000084839-26-000008,2026-02-12,3761050000.0,USD,2,/research/geo/rol/fy2025/,/research/geo/rol/fy2025/csv/
+ROP,Roper Technologies Inc.,2025,10-K,0000882835-26-000009,2026-02-24,7902500000.0,USD,5,/research/geo/rop/fy2025/,/research/geo/rop/fy2025/csv/
+RTX,RTX Corporation,2025,10-K,0000101829-26-000006,2026-02-06,88603000000.0,USD,5,/research/geo/rtx/fy2025/,/research/geo/rtx/fy2025/csv/
+RVTY,Revvity,2025,10-K,0000031791-26-000012,2026-02-24,2856051000.0,USD,5,/research/geo/rvty/fy2025/,/research/geo/rvty/fy2025/csv/
+SAP,SAP SE,2025,20-F,0001104659-26-020058,2026-02-26,43230035591.12549,EUR,6,/research/geo/sap/fy2025/,/research/geo/sap/fy2025/csv/
+SBUX,Starbucks Corporation,2026,10-K,0000829224-26-000162,2026-11-12,37910600000.0,USD,3,/research/geo/sbux/fy2026/,/research/geo/sbux/fy2026/csv/
+SHEL,Shell plc,2025,20-F,0001628280-26-017024,2026-03-12,266886000000.0,USD,4,/research/geo/shel/fy2025/,/research/geo/shel/fy2025/csv/
+SJM,J.M. Smucker Company,2026,10-K,0000091419-26-000050,2026-06-09,9050900000.0,USD,3,/research/geo/sjm/fy2026/,/research/geo/sjm/fy2026/csv/
+SMCI,Supermicro,2026,10-K,0001375365-26-000022,2026-08-31,39063072000.0,USD,4,/research/geo/smci/fy2026/,/research/geo/smci/fy2026/csv/
+SNA,Snap-on,2026,10-K,0000091440-26-000045,2026-02-12,5156100000.0,USD,3,/research/geo/sna/fy2026/,/research/geo/sna/fy2026/csv/
+SNDK,Sandisk,2026,10-K,0001628280-26-057406,2026-08-17,20248000000.0,USD,6,/research/geo/sndk/fy2026/,/research/geo/sndk/fy2026/csv/
+SNOW,Snowflake Inc.,2026,10-K,0001640147-26-000008,2026-03-20,4683946000.0,USD,4,/research/geo/snow/fy2026/,/research/geo/snow/fy2026/csv/
+SNPS,Synopsys,2025,10-K,0000883241-25-000028,2025-12-22,7054178000.0,USD,5,/research/geo/snps/fy2025/,/research/geo/snps/fy2025/csv/
+SOLV,Solventum,2025,10-K,0001964738-26-000007,2026-02-27,8325000000.0,USD,2,/research/geo/solv/fy2025/,/research/geo/solv/fy2025/csv/
+SONY,Sony Group Corporation,2026,20-F,0001193125-26-274893,2026-06-18,78075210572.64012,JPY,6,/research/geo/sony/fy2026/,/research/geo/sony/fy2026/csv/
+SPGI,S&P Global Inc.,2025,10-K,0000064040-26-000013,2026-02-11,15336000000.0,USD,4,/research/geo/spgi/fy2025/,/research/geo/spgi/fy2025/csv/
+STE,Steris,2026,10-K,0001628280-26-039136,2026-05-29,5935900000.0,USD,3,/research/geo/ste/fy2026/,/research/geo/ste/fy2026/csv/
+STLD,Steel Dynamics Inc.,2025,10-K,0001104659-26-021395,2026-02-27,18176581000.0,USD,2,/research/geo/stld/fy2025/,/research/geo/stld/fy2025/csv/
+STT,State Street Corporation,2025,10-K,0000093751-26-000124,2026-02-19,13944000000.0,USD,2,/research/geo/stt/fy2025/,/research/geo/stt/fy2025/csv/
+STX,Seagate Technology Holdings,2026,10-K,0001137789-26-000159,2026-08-04,12195000000.0,USD,3,/research/geo/stx/fy2026/,/research/geo/stx/fy2026/csv/
+STZ,Constellation Brands Inc.,2026,10-K,0000016918-26-000011,2026-04-22,9139000000.0,USD,2,/research/geo/stz/fy2026/,/research/geo/stz/fy2026/csv/
+SW,Smurfit WestRock plc,2025,10-K,0001628280-26-012555,2026-02-27,31179000000.0,USD,7,/research/geo/sw/fy2025/,/research/geo/sw/fy2025/csv/
+SWK,Stanley Black & Decker,2026,10-K,0000093556-26-000009,2026-02-24,15130400000.0,USD,5,/research/geo/swk/fy2026/,/research/geo/swk/fy2026/csv/
+SWKS,Skyworks Solutions Inc.,2026,10-K,0000004127-26-000055,2026-11-10,3959600000.0,USD,6,/research/geo/swks/fy2026/,/research/geo/swks/fy2026/csv/
+SYK,Stryker Corporation,2025,10-K,0000310764-26-000010,2026-02-11,25116000000.0,USD,4,/research/geo/syk/fy2025/,/research/geo/syk/fy2025/csv/
+SYY,Sysco,2026,10-K,0000096021-26-000033,2026-08-21,84553000000.0,USD,6,/research/geo/syy/fy2026/,/research/geo/syy/fy2026/csv/
+T,AT&T Inc.,2025,10-K,0000732717-26-000120,2026-02-09,125648000000.0,USD,6,/research/geo/t/fy2025/,/research/geo/t/fy2025/csv/
+TDG,TransDigm Group Inc.,2026,10-K,0001260221-26-000077,2026-11-10,10557000000.0,USD,2,/research/geo/tdg/fy2026/,/research/geo/tdg/fy2026/csv/
+TDY,Teledyne Technologies,2025,10-K,0001094285-26-000017,2026-02-20,6115400000.0,USD,4,/research/geo/tdy/fy2025/,/research/geo/tdy/fy2025/csv/
+TECH,Bio-Techne,2026,10-K,0001104659-26-100322,2026-08-24,1215039000.0,USD,6,/research/geo/tech/fy2026/,/research/geo/tech/fy2026/csv/
+TEL,TE Connectivity Ltd.,2026,10-K,0001104659-26-124497,2026-11-09,19885000000.0,USD,7,/research/geo/tel/fy2026/,/research/geo/tel/fy2026/csv/
+TER,Teradyne,2025,10-K,0001193125-26-059002,2026-02-19,3190024000.0,USD,11,/research/geo/ter/fy2025/,/research/geo/ter/fy2025/csv/
+TKO,TKO Group Holdings,2025,10-K,0001193125-26-071651,2026-02-25,4735151000.0,USD,4,/research/geo/tko/fy2025/,/research/geo/tko/fy2025/csv/
+TM,Toyota Motor Corporation,2026,20-F,0001193125-26-264811,2026-06-10,317096057433.17163,JPY,3,/research/geo/tm/fy2026/,/research/geo/tm/fy2026/csv/
+TMO,Thermo Fisher Scientific,2025,10-K,0000097745-26-000018,2026-02-26,44556000000.0,USD,4,/research/geo/tmo/fy2025/,/research/geo/tmo/fy2025/csv/
+TPR,Tapestry Inc.,2026,10-K,0001116132-26-000018,2026-08-13,8004200000.0,USD,4,/research/geo/tpr/fy2026/,/research/geo/tpr/fy2026/csv/
+TRMB,Trimble Inc.,2026,10-K,0000864749-26-000015,2026-02-25,3587300000.0,USD,4,/research/geo/trmb/fy2026/,/research/geo/trmb/fy2026/csv/
+TRV,Travelers Companies Inc.,2025,10-K,0000086312-26-000065,2026-02-12,48828000000.0,USD,3,/research/geo/trv/fy2025/,/research/geo/trv/fy2025/csv/
+TSLA,Tesla Inc.,2025,10-K,0001628280-26-003952,2026-01-29,94827000000.0,USD,3,/research/geo/tsla/fy2025/,/research/geo/tsla/fy2025/csv/
+TSM,Taiwan Semiconductor Mfg.,2025,20-F,0001628280-26-025362,2026-04-16,121423471469.55692,TWD,6,/research/geo/tsm/fy2025/,/research/geo/tsm/fy2025/csv/
+TT,Trane Technologies plc,2025,10-K,0001628280-26-005731,2026-02-05,21321900000.0,USD,3,/research/geo/tt/fy2025/,/research/geo/tt/fy2025/csv/
+TTD,The Trade Desk Inc.,2025,10-K,0001671933-26-000014,2026-02-27,2896284000.0,USD,2,/research/geo/ttd/fy2025/,/research/geo/ttd/fy2025/csv/
+TTE,TotalEnergies SE,2025,20-F,0001104659-26-035876,2026-03-27,201196000000.0,USD,5,/research/geo/tte/fy2025/,/research/geo/tte/fy2025/csv/
+TTWO,Take-Two Interactive,2026,10-K,0001628280-26-037434,2026-05-22,6656400000.0,USD,2,/research/geo/ttwo/fy2026/,/research/geo/ttwo/fy2026/csv/
+TWLO,Twilio,2025,10-K,0001447669-26-000021,2026-02-24,5067220000.0,USD,2,/research/geo/twlo/fy2025/,/research/geo/twlo/fy2025/csv/
+TXT,Textron,2026,10-K,0000217346-26-000006,2026-02-11,14799000000.0,USD,4,/research/geo/txt/fy2026/,/research/geo/txt/fy2026/csv/
+UBER,Uber Technologies Inc.,2025,10-K,0001543151-26-000015,2026-02-13,52017000000.0,USD,4,/research/geo/uber/fy2025/,/research/geo/uber/fy2025/csv/
+UPS,United Parcel Service,2025,10-K,0001628280-26-008432,2026-02-17,88661000000.0,USD,2,/research/geo/ups/fy2025/,/research/geo/ups/fy2025/csv/
+URI,United Rentals Inc.,2025,10-K,0001067701-26-000007,2026-01-28,16099000000.0,USD,2,/research/geo/uri/fy2025/,/research/geo/uri/fy2025/csv/
+V,Visa Inc.,2026,10-K,0001403161-26-000134,2026-11-05,45903000000.0,USD,2,/research/geo/v/fy2026/,/research/geo/v/fy2026/csv/
+VEEV,Veeva Systems Inc.,2026,10-K,0001393052-26-000014,2026-03-20,3195311000.0,USD,4,/research/geo/veev/fy2026/,/research/geo/veev/fy2026/csv/
+VLO,Valero Energy Corporation,2025,10-K,0001628280-26-011499,2026-02-25,122687000000.0,USD,5,/research/geo/vlo/fy2025/,/research/geo/vlo/fy2025/csv/
+VLTO,Veralto,2025,10-K,0001967680-26-000011,2026-02-20,5503000000.0,USD,4,/research/geo/vlto/fy2025/,/research/geo/vlto/fy2025/csv/
+VRSK,Verisk Analytics Inc.,2025,10-K,0001437749-26-004452,2026-02-18,3072700000.0,USD,3,/research/geo/vrsk/fy2025/,/research/geo/vrsk/fy2025/csv/
+VRSN,Verisign,2025,10-K,0001014473-26-000006,2026-02-05,1656600000.0,USD,4,/research/geo/vrsn/fy2025/,/research/geo/vrsn/fy2025/csv/
+VRT,Vertiv,2025,10-K,0001674101-26-000008,2026-02-13,10229900000.0,USD,5,/research/geo/vrt/fy2025/,/research/geo/vrt/fy2025/csv/
+VRTX,Vertex Pharmaceuticals,2025,10-K,0000875320-26-000056,2026-02-13,12001300000.0,USD,3,/research/geo/vrtx/fy2025/,/research/geo/vrtx/fy2025/csv/
+VTR,Ventas Inc.,2025,10-K,0000740260-26-000006,2026-02-06,5833980000.0,USD,3,/research/geo/vtr/fy2025/,/research/geo/vtr/fy2025/csv/
+WAB,Wabtec,2025,10-K,0001628280-26-008067,2026-02-13,11167000000.0,USD,15,/research/geo/wab/fy2025/,/research/geo/wab/fy2025/csv/
+WAT,Waters Corporation,2025,10-K,0001193125-26-062604,2026-02-23,3165286000.0,USD,5,/research/geo/wat/fy2025/,/research/geo/wat/fy2025/csv/
+WDAY,Workday Inc.,2026,10-K,0001327811-26-000014,2026-03-06,9552000000.0,USD,2,/research/geo/wday/fy2026/,/research/geo/wday/fy2026/csv/
+WDC,Western Digital Corporation,2026,10-K,0001628280-26-057139,2026-08-14,12919000000.0,USD,6,/research/geo/wdc/fy2026/,/research/geo/wdc/fy2026/csv/
+WELL,Welltower Inc.,2025,10-K,0000766704-26-000010,2026-02-12,10838034000.0,USD,3,/research/geo/well/fy2025/,/research/geo/well/fy2025/csv/
+WM,Waste Management,2025,10-K,0001104659-26-012049,2026-02-09,25204000000.0,USD,3,/research/geo/wm/fy2025/,/research/geo/wm/fy2025/csv/
+WMT,Walmart Inc.,2026,10-K,0000104169-26-000055,2026-03-13,713163000000.0,USD,2,/research/geo/wmt/fy2026/,/research/geo/wmt/fy2026/csv/
+WPC,W. P. Carey Inc.,2025,10-K,0001025378-26-000036,2026-02-11,1716485000.0,USD,2,/research/geo/wpc/fy2025/,/research/geo/wpc/fy2025/csv/
+WST,West Pharmaceutical Services,2025,10-K,0000105770-26-000010,2026-02-17,3074100000.0,USD,6,/research/geo/wst/fy2025/,/research/geo/wst/fy2025/csv/
+WTW,Willis Towers Watson,2025,10-K,0001193125-26-069307,2026-02-25,9708000000.0,USD,4,/research/geo/wtw/fy2025/,/research/geo/wtw/fy2025/csv/
+WY,Weyerhaeuser Company,2025,10-K,0001193125-26-051422,2026-02-13,6905000000.0,USD,6,/research/geo/wy/fy2025/,/research/geo/wy/fy2025/csv/
+XPO,XPO Inc.,2025,10-K,0001166003-26-000016,2026-02-05,8157000000.0,USD,5,/research/geo/xpo/fy2025/,/research/geo/xpo/fy2025/csv/
+XYL,Xylem Inc.,2025,10-K,0001524472-26-000012,2026-02-25,9035000000.0,USD,4,/research/geo/xyl/fy2025/,/research/geo/xyl/fy2025/csv/
+XYZ,"Block, Inc.",2025,10-K,0001628280-26-012254,2026-02-26,24193683000.0,USD,2,/research/geo/xyz/fy2025/,/research/geo/xyz/fy2025/csv/
+ZBH,Zimmer Biomet Holdings,2025,10-K,0001193125-26-059853,2026-02-20,8231500000.0,USD,2,/research/geo/zbh/fy2025/,/research/geo/zbh/fy2025/csv/
+ZBRA,Zebra Technologies,2025,10-K,0001628280-26-007668,2026-02-12,5396000000.0,USD,4,/research/geo/zbra/fy2025/,/research/geo/zbra/fy2025/csv/
+ZTS,Zoetis Inc.,2025,10-K,0001555280-26-000011,2026-02-12,9467000000.0,USD,2,/research/geo/zts/fy2025/,/research/geo/zts/fy2025/csv/
