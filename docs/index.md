@@ -16,7 +16,7 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K filin
   "codeRepository": "https://github.com/Metricshour/edgar-geo-revenue",
   "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
   "installUrl": "https://pypi.org/project/edgar-geo-revenue/",
-  "softwareVersion": "0.1.1",
+  "softwareVersion": "0.1.3",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "OS Independent",
   "programmingLanguage": "Python",
@@ -33,12 +33,10 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K filin
 }
 </script>
 
-# edgar-geo-revenue
-
 **A Python tool for geographic revenue from SEC EDGAR.**
 
 Give it a ticker. Get the revenue-by-country split the company actually disclosed in its
-10-K — resolved to ISO country codes. No API key, no account, no database. Two dependencies:
+10-K, resolved to ISO country codes. No API key, no account, no database. Two dependencies:
 `requests` and `beautifulsoup4`.
 
 ```python
@@ -55,23 +53,6 @@ egr.fetch_geo_revenue("AAPL")
 **[PyPI](https://pypi.org/project/edgar-geo-revenue/)** ·
 **[File an issue](https://github.com/Metricshour/edgar-geo-revenue/issues/new)** ·
 **[Open a PR](https://github.com/Metricshour/edgar-geo-revenue/pulls)**
-
----
-
-## Why this tool exists
-
-Fetching a 10-K is easy. **Finding the geographic revenue note and reading it correctly is not.**
-
-| Reality in EDGAR | What breaks naive parsers |
-|---|---|
-| XBRL geo tags are incomplete | XBRL-only tools return “no data” when the HTML note clearly discloses a split |
-| Note sits in an arbitrary `R*.htm` | Stopping the scan early misses the table entirely |
-| Labels are free-form | “U.S.”, “US and Canada”, “EMEA”, “Greater China”, “Rest of world”… |
-| Neighbour tables look identical | Assets / deposits / pensions by geography share the same row labels |
-
-The selection and resolution rules here survived a production audit of **463 SEC filers**.
-**262** had a usable geographic disclosure. Much of the rest genuinely do not disclose one —
-that is a valid result, not a tool failure.
 
 ---
 
@@ -98,65 +79,58 @@ See [`examples/`](https://github.com/Metricshour/edgar-geo-revenue/tree/main/exa
 
 | Field | Meaning |
 |---|---|
-| `fiscal_year` | Fiscal year from the filing’s own period metadata |
+| `fiscal_year` | Fiscal year from the filing's own period metadata |
 | `total_revenue_usd` | Total revenue for that year, USD |
 | `segments` | `[[ISO2, percent], …]` country-level rows |
-| `region_segments` | `[[REGION, percent], …]` genuinely region-level rows |
+| `region_segments` | `[[REGION, percent], …]` region-level rows |
 | `pct_coverage` | Share of total revenue the rows account for |
 
-`None` means no geographic disclosure was found — normal, not an error.
+`None` means no geographic disclosure was found. That is normal.
 
 ---
 
-## What it deliberately refuses to do
+## Why it is not a simple scrape
 
-Each of these looked reasonable, shipped wrong numbers in production, and was removed:
+Four things break naive parsers:
 
-- **Never splits a region into per-country estimates.** “Europe: 30%” stays a region row.
-  GDP weights fabricate figures the filer never reported.
-- **Never guesses the “Total” row.** Denominator comes from the filing’s own revenue figure.
-- **Never rescales a partition that does not add up.** 109% means overlapping subtotals, not a
-  partition — rejected with a logged reason instead of forced to 100%.
-- **Never stops the R-file scan on the first miss**, which truncates search before the note.
+- XBRL geo tags are often empty even when the HTML note discloses a split, so XBRL-only tools report "no data" for companies that disclosed one.
+- The note can sit in any R-file (`R*.htm`), so stopping the scan early misses it.
+- Labels are free-form: "U.S.", "US and Canada", "EMEA", "Greater China", "Rest of world".
+- Neighbour tables (assets, deposits, pensions by geography) share the same row labels.
 
-Combined place labels resolve on the **set** of places, not the string:
-`{EUROPE, MEA}` → EMEA, `{US, CA}` → North America, across punctuation variants.
+The rules here come from a production audit of 463 SEC filers. 262 had a usable geographic disclosure. The rest mostly do not disclose one at all.
 
 ---
 
-## SEC fair-access compliance
+## What it will not do
 
-Built to stay inside the
-[SEC fair-access rules for automated tools](https://www.sec.gov/os/webmaster-faq#developers):
+- Split a region into country estimates. "Europe: 30%" stays a region row.
+- Guess the "Total" row. The denominator comes from the filing's own revenue figure.
+- Rescale a partition that does not add up. 109% means overlapping subtotals, so it is rejected with a logged reason.
+- Stop the R-file scan on the first miss.
 
-- **Real contact required** — no default User-Agent; missing contact raises `UserAgentNotSet`
-- **Throttled under SEC’s ~10 req/s** — paced centrally at ~9 req/s
-- **Public endpoints only** — tickers, submissions API, filing R-files
-- **No redistributed EDGAR bulk** — returns what the filer disclosed
-- **403s are logged, never swallowed** — a block is never mistaken for “no geo disclosure”
+Place labels resolve on the set of places, not the exact string:
+`{EUROPE, MEA}` is EMEA, `{US, CA}` is North America.
 
-Filing content is public domain as a US government work. This tool is MIT-licensed and is
-not affiliated with or endorsed by the SEC.
+---
+
+## SEC rules
+
+Set a real contact before use. The SEC requires it and blocks requests without one, and a missing contact raises `UserAgentNotSet`. Requests are paced under the SEC's roughly 10 per second limit. Filing content is public domain as a US government work. This tool is MIT-licensed and is not affiliated with or endorsed by the SEC.
 
 ---
 
 ## Contribute
 
-Wrong geographic numbers are worse than missing ones. Help keep the tool honest.
+Wrong numbers are worse than missing ones. Useful reports:
 
-**Highest-value contributions**
+1. **False positives** — assets, deposits, or pensions tables mistaken for revenue
+2. **Missed notes** — filer discloses geo revenue, tool returns `None`
+3. **Label gaps** — a place string that should resolve to a known ISO/region and does not
+4. **Bad rejects** — a valid split thrown out, or an invalid one kept
 
-1. **False positives** — assets, deposits, or pensions tables mistaken for revenue  
-2. **Missed notes** — filer discloses geo revenue, tool returns `None`  
-3. **Label gaps** — a place string that should resolve to a known ISO/region and does not  
-4. **Partition rejects** — cases where a valid split is thrown out, or an invalid one is kept  
-
-**How to ship a fix**
-
-1. Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker,
-   filing period, and what you expected vs what you got  
-2. Prefer a minimal failing example over a vague report  
-3. PRs that add a regression case alongside the fix land fastest  
+Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker,
+filing period, and what you expected vs what you got. A minimal failing example beats a vague report. PRs that add a regression case alongside the fix land fastest.
 
 **[Browse issues](https://github.com/Metricshour/edgar-geo-revenue/issues)** ·
 **[New issue](https://github.com/Metricshour/edgar-geo-revenue/issues/new)** ·
@@ -165,6 +139,6 @@ Wrong geographic numbers are worse than missing ones. Help keep the tool honest.
 
 ---
 
-## Live data (optional)
+## Live data
 
 This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/). To screen 353 stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/).
