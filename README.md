@@ -22,10 +22,9 @@ egr.fetch_geo_revenue("AAPL")
 
 No database, no API key, no account. Two dependencies: `requests` and `beautifulsoup4`.
 
-## Why this is harder than it looks
+## Why it is not a simple scrape
 
-Fetching the filing is the easy part. The problem is that "revenue by geography" has no
-standard location, table shape, or label vocabulary anywhere in EDGAR:
+Fetching the filing is the easy part. Four things break naive parsers:
 
 - **The XBRL geographic tags are incomplete.** Plenty of filers disclose a geographic split
   in the rendered financial-statement pages while tagging little or nothing usable, so an
@@ -33,16 +32,13 @@ standard location, table shape, or label vocabulary anywhere in EDGAR:
 - **The table is in an unpredictable R-file.** The rendered filing is split into `R1.htm`,
   `R2.htm` … `R200.htm`, and the geographic note can be anywhere in that range.
 - **Label vocabulary is unbounded.** "United States", "U.S.", "US and Canada", "Europe, the
-  Middle East and Africa (EMEA)", "Non-US", "Greater China", "Rest of world" — with or
+  Middle East and Africa (EMEA)", "Non-US", "Greater China", "Rest of world", with or
   without footnote markers, Oxford commas, ampersands, and parenthetical abbreviations.
 - **Neighbouring tables look almost identical.** Long-lived assets by geography, deposits by
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-This library encodes the selection and resolution rules that survived a production audit of
-**463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the
-remainder genuinely do not disclose one, which is a legitimate result rather than a parser
-failure.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure.
 
 ## What it returns
 
@@ -56,43 +52,30 @@ failure.
 
 `None` means no geographic disclosure was found. That is a normal outcome.
 
-## Design notes, including what deliberately does *not* happen
+## What it will not do
 
-These are the expensive lessons. Each one is a heuristic that looks reasonable, was tried in
-production, produced wrong numbers, and was removed.
-
-**A region-level disclosure is never split into per-country estimates.** If a filer reports
-"Europe: 30%", it is tempting to apportion that across European countries by GDP or by some
-fixed weighting. `REGION_SPLITS` exists in this codebase as a *registry of which labels are
-regions*, and its weights are never used to manufacture country rows. Doing so fabricates
-data that the filer never disclosed. Region rows are returned as region rows.
-
-**Combined place labels are keyed on the resolved set, not the label text.** "Europe, the
-Middle East and Africa" resolves to `{EUROPE, MEA}` and *is* EMEA. "U.S. and Canada" resolves
-to `{US, CA}` and *is* North America. Keying on the resolved set covers every punctuation
-variant at once, which an exact-string match cannot — and before this existed, those
-disclosures were dropped rather than stored.
-
-**There is no safe heuristic for picking the "Total" row.** Attempts to identify it
-positionally or by label produced wrong denominators. The total comes from the filing's own
-revenue figure instead.
-
-**The R-file scan must not stop at the first miss.** An early implementation broke out of the
-loop on the first failed fetch, which truncated the search well before reaching the
-geographic note in longer filings.
-
-**A partition that does not add up is rejected, not rescaled.** If resolved country
-percentages sum to 109%, the rows are overlapping subtotals rather than a partition, and
-returning them scaled to 100% would invent a split. The library refuses and logs why:
+- **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a
+  region row. Apportioning it by GDP or fixed weights would fabricate figures the filer
+  never disclosed.
+- **Guess the "Total" row.** The total comes from the filing's own revenue figure.
+- **Rescale a partition that does not add up.** If resolved percentages sum to 109%, the rows
+  are overlapping subtotals rather than a partition, so the library refuses and logs why:
 
 ```
 _build_result: rejecting — segment pct sum 109.2% (max single 29.3%)
 ```
 
-**Sanity-check the magnitude against something independent.** Every wrong-table bug found in
-production (deposits mistaken for revenue, pension assets, an equity-method JV, PP&E) was off
-by 3x or more, never subtly wrong. Wide bounds catch all of them without false-positiving on
-ordinary growth.
+- **Stop the R-file scan on the first miss.** An early version broke out of the loop on the
+  first failed fetch, which cut the search short before reaching the geographic note in
+  longer filings.
+
+Combined place labels resolve on the **set** of places, not the label text. "Europe, the
+Middle East and Africa" resolves to `{EUROPE, MEA}` and is EMEA. "U.S. and Canada" resolves
+to `{US, CA}` and is North America.
+
+Every wrong-table bug found in production (deposits mistaken for revenue, pension assets, an
+equity-method JV, PP&E) was off by 3x or more, never subtly wrong, so the magnitude is
+sanity-checked against something independent.
 
 ## Install
 
