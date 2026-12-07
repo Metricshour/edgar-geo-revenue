@@ -1,6 +1,6 @@
 # edgar-geo-revenue
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22279717.svg)](https://doi.org/10.5281/zenodo.22279717)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22279716.svg)](https://doi.org/10.5281/zenodo.22279716)
 [![PyPI](https://img.shields.io/pypi/v/edgar-geo-revenue.svg)](https://pypi.org/project/edgar-geo-revenue/)
 [![Docker Hub](https://img.shields.io/docker/v/metricshur/edgar-geo-revenue?label=docker&logo=docker)](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
@@ -130,7 +130,7 @@ with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](htt
 
 Extraction layer from [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).
 
-Also available on: [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo](https://doi.org/10.5281/zenodo.22279717) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+Also available on: [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Licence
 
