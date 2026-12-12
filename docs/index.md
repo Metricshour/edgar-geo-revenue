@@ -16,7 +16,7 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K and 2
   "codeRepository": "https://github.com/Metricshour/edgar-geo-revenue",
   "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
   "installUrl": "https://pypi.org/project/edgar-geo-revenue/",
-  "softwareVersion": "0.2.3",
+  "softwareVersion": "0.2.4",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "OS Independent",
   "programmingLanguage": "Python",

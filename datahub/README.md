@@ -7,7 +7,7 @@ share of total revenue.
 
 Built by [MetricsHour](https://metricshour.com/) with the open-source
 [edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue) parser
-(0.2.3).
+(0.2.4).
 
 ## Files
 

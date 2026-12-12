@@ -79,7 +79,9 @@ completes a partition.
 cover ≥**95%** of that consolidated total or the result is rejected as
 `coverage_low`.
 
-**0.2.3:** metadata refresh for 410 companies; published dataset now **9,917** rows after comparative backfill
+**0.2.3:** metadata refresh for 410 companies and 9,605 rows.
+
+**0.2.4:** metadata refresh for 410 companies; published dataset now **9,917** rows after comparative backfill
 (393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
 
 ## What it will not do
