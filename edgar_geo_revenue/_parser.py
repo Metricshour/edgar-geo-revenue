@@ -1382,9 +1382,11 @@ def _build_result(pairs, total_rev: float, fiscal_year: int) -> Optional[dict]:
         _note_build_reject("unit_fail")
         return None
     seg_total = sum(country_vals.values()) + sum(region_vals.values())
-    # Require at least 50% coverage — below this the breakdown is too incomplete to trust
-    if seg_total < total_rev * 0.50:
-        log.debug("_build_result: rejecting — seg_total $%.2fB < 50%% of total_rev $%.2fB",
+    # Require ≥95% of the filing's same-period consolidated total. Never rescale a
+    # partial extract to 100% by using sum(places) as the denominator; if the filing
+    # only names some countries, derive Rest of World explicitly before calling here.
+    if seg_total < total_rev * 0.95:
+        log.debug("_build_result: rejecting — seg_total $%.2fB < 95%% of total_rev $%.2fB",
                   seg_total / 1e9, total_rev / 1e9)
         _note_build_reject("coverage_low")
         return None
@@ -1431,10 +1433,8 @@ def _build_result(pairs, total_rev: float, fiscal_year: int) -> Optional[dict]:
             region_segments = []
         seg_total = (sum(p for _, p in segments) + sum(p for _, p in region_segments)) / 100 * total_rev
         pct_coverage = round(seg_total / total_rev * 100, 1)
-        # Re-apply the 50% coverage gate: the earlier one counted both partitions, so
-        # dropping the larger of a lopsided pair (country 40% + region 160%) can leave
-        # less coverage than that gate would ever have admitted on its own.
-        if seg_total < total_rev * 0.50:
+        # Re-apply the 95% coverage gate after dropping an overlapping partition.
+        if seg_total < total_rev * 0.95:
             log.warning("_build_result: rejecting — only %.1f%% coverage left after dedup",
                         pct_coverage)
             _note_build_reject("coverage_low")

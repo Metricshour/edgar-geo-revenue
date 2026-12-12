@@ -250,10 +250,16 @@ def _classify_members(members: list[tuple[str, str]]) -> tuple[str | None, str |
 
 def _collect_facts(
     root: ET.Element, contexts: dict[str, dict]
-) -> tuple[dict[int, dict[str, float]], dict[int, dict[str, float]]]:
-    """Return (geo_by_year, segment_by_year) maps of year → place → value."""
+) -> tuple[dict[int, dict[str, float]], dict[int, dict[str, float]], dict[int, float]]:
+    """Return (geo_by_year, segment_by_year, undimensioned_total_by_year).
+
+    Undimensioned totals are the filing's same-period consolidated revenue facts
+    (no geographic/segment axis). Place buckets never become the denominator —
+    summing places and treating that sum as total_rev rescales partial rows to 100%.
+    """
     geo_by_year: dict[int, dict[str, float]] = defaultdict(dict)
     seg_by_year: dict[int, dict[str, float]] = defaultdict(dict)
+    undim_by_year: dict[int, float] = {}
 
     for el in root:
         ln = local(el.tag)
@@ -269,23 +275,31 @@ def _collect_facts(
         if not cref or cref not in contexts:
             continue
         ctx = contexts[cref]
+        val = _parse_numeric(el.text)
+        if val is None:
+            continue
+        year = ctx["end_year"]
+
+        # Undimensioned duration context = consolidated total candidate.
+        if not ctx["members"]:
+            prev = undim_by_year.get(year)
+            if prev is None or abs(val) > abs(prev):
+                undim_by_year[year] = val
+            continue
+
         if not ctx["kind"] or not ctx["place_member"]:
             continue
         place = resolve_xbrl_member(ctx["place_member"])
         if place is None:
             continue
-        val = _parse_numeric(el.text)
-        if val is None:
-            continue
 
         bucket = geo_by_year if ctx["kind"] == "geo" else seg_by_year
-        year = ctx["end_year"]
         prev = bucket[year].get(place)
         # One value per place per year: keep largest absolute magnitude.
         if prev is None or abs(val) > abs(prev):
             bucket[year][place] = val
 
-    return geo_by_year, seg_by_year
+    return geo_by_year, seg_by_year, undim_by_year
 
 
 def _pick_year(by_year: dict[int, dict[str, float]], period_fy: int | None) -> int | None:
@@ -296,13 +310,27 @@ def _pick_year(by_year: dict[int, dict[str, float]], period_fy: int | None) -> i
 
 
 def _result_from_year(
-    by_year: dict[int, dict[str, float]], year: int, source: str
+    by_year: dict[int, dict[str, float]],
+    year: int,
+    source: str,
+    undim_by_year: dict[int, float] | None = None,
 ) -> tuple[dict | None, str | None]:
     from ._parser import _build_result
 
     place_vals = by_year[year]
     pairs = list(place_vals.items())
-    total_rev = sum(place_vals.values())
+    # Denominator = filing consolidated total for the same period. Never sum(places):
+    # that rescales whatever subset was extracted to 100% and hides dropped rows.
+    total_rev = None
+    if undim_by_year:
+        total_rev = undim_by_year.get(year)
+    if total_rev is None or total_rev <= 0:
+        log.debug(
+            "_result_from_year: no undimensioned consolidated total for %s year=%s",
+            source,
+            year,
+        )
+        return None, None
     result = _build_result(pairs, total_rev, year)
     if result is None:
         return None, None
@@ -333,17 +361,21 @@ def parse_geo_revenue(
             return None, None
 
         contexts = _index_contexts(root)
-        geo_by_year, seg_by_year = _collect_facts(root, contexts)
+        geo_by_year, seg_by_year, undim_by_year = _collect_facts(root, contexts)
 
         geo_year = _pick_year(geo_by_year, period_fy)
         if geo_year is not None:
-            result, source = _result_from_year(geo_by_year, geo_year, "xbrl_geo")
+            result, source = _result_from_year(
+                geo_by_year, geo_year, "xbrl_geo", undim_by_year
+            )
             if result is not None:
                 return result, source
 
         seg_year = _pick_year(seg_by_year, period_fy)
         if seg_year is not None:
-            result, source = _result_from_year(seg_by_year, seg_year, "xbrl_segment")
+            result, source = _result_from_year(
+                seg_by_year, seg_year, "xbrl_segment", undim_by_year
+            )
             if result is not None:
                 return result, source
 
