@@ -1,6 +1,6 @@
 # edgar-geo-revenue
 
-Extract **geographic revenue breakdowns** from SEC EDGAR 10-K filings. Give it a ticker, get back the revenue-by-country split the company actually disclosed.
+Extract **geographic revenue breakdowns** from SEC EDGAR 10-K and 20-F filings. Give it a ticker, get back the revenue-by-country split the company actually disclosed.
 
 ```python
 import edgar_geo_revenue as egr
@@ -19,9 +19,9 @@ No database, no API key, no account. Two dependencies: `requests` and `beautiful
 
 ## Where this comes from
 
-This is the extraction layer from [MetricsHour](https://metricshour.com/), the financial-intelligence site that parses SEC 10-K filings for geographic revenue, bilateral trade and macro data. If you want the parsed dataset with screening across hundreds of stocks rather than running the parser one ticker at a time, that is live at the [MetricsHour screener](https://metricshour.com/screener/). The screener is built on this exact parser, so the numbers you get here are the numbers behind it.
+This is the extraction layer from [MetricsHour](https://metricshour.com/), the financial-intelligence site that parses SEC 10-K and 20-F filings for geographic revenue, bilateral trade and macro data. If you want the parsed dataset with screening across hundreds of stocks rather than running the parser one ticker at a time, that is live at the [MetricsHour screener](https://metricshour.com/screener/). The screener is built on this exact parser, so the numbers you get here are the numbers behind it.
 
-The free dataset behind the screener is published as [SEC EDGAR Geographic Revenue Breakdowns (FY2023-FY2026)](https://metricshour.com/research/datasets/geo-revenue/), covering 389 companies and 9,521 rows.
+The free dataset behind the screener is published as [SEC EDGAR Geographic Revenue Breakdowns (FY2023-FY2026)](https://metricshour.com/research/datasets/geo-revenue/), covering 389 companies and 9,521 rows. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete. MIT licensed. Source: SEC EDGAR.
 
 ## Install
 
