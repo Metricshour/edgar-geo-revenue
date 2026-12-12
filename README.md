@@ -158,7 +158,7 @@ with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](htt
 
 Extraction layer from [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).
 
-Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25118993](https://doi.org/10.5281/zenodo.25118993)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geo-revenues) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25118993](https://doi.org/10.5281/zenodo.25118993)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Licence
 
