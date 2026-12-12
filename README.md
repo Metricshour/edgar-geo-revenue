@@ -4,7 +4,7 @@
 [![PyPI](https://img.shields.io/pypi/v/edgar-geo-revenue.svg)](https://pypi.org/project/edgar-geo-revenue/)
 [![Docker Hub](https://img.shields.io/docker/v/metricshur/edgar-geo-revenue?label=docker&logo=docker)](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
-Extract **geographic revenue breakdowns** from SEC EDGAR 10-K filings. Give it a ticker, get
+Extract **geographic revenue breakdowns** from SEC EDGAR 10-K and 20-F filings. Give it a ticker, get
 back the revenue-by-country split the company actually disclosed.
 
 ```python
@@ -38,7 +38,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **389** US-listed companies (**9,521** rows, FY2023–FY2026).
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **389** US-listed companies (**9,521** rows, FY2023–FY2026). Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
 
 ## What it returns
 
@@ -162,4 +162,4 @@ Also available on: [Hugging Face](https://huggingface.co/datasets/Metricshour/se
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+MIT. Source: SEC EDGAR. — see [LICENSE](LICENSE).
