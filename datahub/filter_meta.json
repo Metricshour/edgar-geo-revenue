@@ -1,0 +1,19 @@
+{
+  "companies": 410,
+  "rows": 9917,
+  "directory_companies": 410,
+  "fy_min": 2023,
+  "fy_max": 2026,
+  "line_types": {
+    "revenue": 4927,
+    "long_lived_assets": 2190,
+    "segment": 2800
+  },
+  "revenue_rows": 4927,
+  "unpublished_excluded": 0,
+  "unpublished_sample": [],
+  "fy_ahead_tickers": [],
+  "fy_ahead_rows": 0,
+  "aapl_dir_year": 2026,
+  "aapl_accession_dir": "0000320193-26-000026"
+}
