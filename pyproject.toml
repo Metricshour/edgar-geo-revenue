@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edgar-geo-revenue"
-version = "0.2.5"
+version = "0.2.6"
 description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings. Dataset: 410 companies, 9,919 rows"
 readme = "README.md"
 requires-python = ">=3.10"

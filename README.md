@@ -86,6 +86,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 
 **0.2.5:** PyPI metadata refresh: README/project URLs cite **410 / 9,919** and canonical Kaggle `sec-edgar-10k-20f-geo-rows`. No parser behaviour change.
 
+**0.2.6:** PyPI metadata republish: summary **410 / 9,919**, Kaggle project URL `sec-edgar-10k-20f-geo-rows` (0.2.5 wheel still pointed at deleted `geo-lines` slug / 9,917 summary). No parser behaviour change.
+
 ## What it will not do
 
 - **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a
