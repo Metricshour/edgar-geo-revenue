@@ -26,7 +26,7 @@ This library encodes the selection and resolution rules that survived a producti
 **A partition that does not add up is rejected, not rescaled.** If resolved country percentages sum to 109%, the rows are overlapping subtotals rather than a partition, and returning them scaled to 100% would invent a split. The library refuses and logs why:
 
 ```
-_build_result: rejecting — segment pct sum 109.2% (max single 29.3%)
+_build_result: rejecting: segment pct sum 109.2% (max single 29.3%)
 ```
 
 **Sanity-check the magnitude against something independent.** Every wrong-table bug found in production (deposits mistaken for revenue, pension assets, an equity-method JV, PP&E) was off by 3x or more, never subtly wrong. Wide bounds catch all of them without false-positiving on ordinary growth.
@@ -35,13 +35,13 @@ _build_result: rejecting — segment pct sum 109.2% (max single 29.3%)
 
 Wrong geographic numbers are worse than missing ones. High-value reports:
 
-- **False positives** — wrong table (assets / deposits / pensions as revenue)
-- **Missed notes** — filer discloses geo revenue, tool returns `None`
-- **Label gaps** — place strings that should resolve and do not
-- **Bad rejects / accepts** — partition logic too strict or too loose
+- **False positives**: wrong table (assets / deposits / pensions as revenue)
+- **Missed notes**: filer discloses geo revenue, tool returns `None`
+- **Label gaps**: place strings that should resolve and do not
+- **Bad rejects / accepts**: partition logic too strict or too loose
 
 Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker plus expected vs actual, or a [PR](https://github.com/Metricshour/edgar-geo-revenue/pulls) with a regression case.
 
 ## The dataset behind the parser
 
-The parser powers the [MetricsHour screener](https://metricshour.com/screener/) and the free [geographic revenue dataset](https://metricshour.com/research/datasets/geo-revenue/) (389 companies, FY2023-FY2026, 9,521 rows), published on Zenodo, Figshare, Kaggle, Hugging Face, Mendeley Data and Harvard Dataverse.
+The parser powers the [MetricsHour screener](https://metricshour.com/screener/) and the free [geographic revenue dataset](https://metricshour.com/research/datasets/geo-revenue/) (389 companies, FY2023-FY2026, 9,521 rows), published on [Zenodo](https://doi.org/10.5281/zenodo.24744818), Figshare, [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2), Hugging Face, Mendeley Data and Harvard Dataverse.
