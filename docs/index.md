@@ -147,4 +147,4 @@ filing period, and what you expected vs what you got. A minimal failing example 
 
 ## Live data
 
-This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/). To screen 353 stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/).
+This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/). To screen 389 stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/).

@@ -38,7 +38,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **389** US-listed companies (**9,521** rows, FY2023–FY2026).
 
 ## What it returns
 
@@ -57,7 +57,7 @@ For coverage audits, use `fetch_geo_revenue_with_outcome` — it always returns 
 `coverage_low`, `labels_unresolved`, …) and a `source` (`xbrl_geo`,
 `xbrl_segment`, `html_summary`, `html_blind`).
 
-## How 0.2.0 finds the note
+## How 0.2.x finds the note
 
 Fetch order (first success wins):
 
@@ -68,11 +68,16 @@ Fetch order (first success wins):
    geographic / revenue-disaggregation reports, instead of walking R1…R200.
 3. **Blind HTML R-scan** — legacy fallback when the summary has no geo hit.
 
-Label fixes in the same release: broader revenue-row regex (for example GM’s
+Label fixes in 0.2.0: broader revenue-row regex (for example GM’s
 “Total net sales and revenue”), pipe-suffix stripping and a higher cell-length
 cap (TXN-style compound cells), expanded `SEG_MAP` (Foreign / Outside U.S. /
 territories / region vocabulary), and bare `Other` → residual `ROW` when it
 completes a partition.
+
+**0.2.1:** XBRL totals use the undimensioned consolidated revenue figure (never
+`sum(places)`, which rescaled partial extracts to 100%). Geography lines must
+cover ≥**95%** of that consolidated total or the result is rejected as
+`coverage_low`.
 
 ## What it will not do
 
@@ -80,8 +85,9 @@ completes a partition.
   region row. Apportioning it by GDP or fixed weights would fabricate figures the filer
   never disclosed.
 - **Guess the "Total" row.** The total comes from the filing's own revenue figure.
-- **Rescale a partition that does not add up.** If resolved percentages sum to 109%, the rows
-  are overlapping subtotals rather than a partition, so the library refuses and logs why:
+- **Rescale a partial extract to look complete.** The consolidated total comes from the
+  filing; place rows must cover ≥95% of it. Partitions that sum to 109% (overlapping
+  subtotals) are also refused:
 
 ```
 _build_result: rejecting — segment pct sum 109.2% (max single 29.3%)
