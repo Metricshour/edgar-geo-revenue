@@ -1,6 +1,6 @@
 ---
 title: "Deep-Dive: The Engineering Behind SEC EDGAR Geographic Revenue Extraction"
-description: "A comprehensive look at why extracting geographic revenue breakdowns from SEC 10-K filings is a deceptively hard data engineering problem."
+description: "A comprehensive look at why extracting geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings is a deceptively hard data engineering problem."
 image: "https://cdn.metricshour.com/social/pipeline_flowchart.png"
 layout: default
 ---
