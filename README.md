@@ -38,7 +38,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **410** US-listed companies (**9,605** rows, FY2023–FY2026). Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **410** US-listed companies (**9,605** rows, FY2023–FY2026): 393 file Form 10-K and 17 file Form 20-F. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
 
 ## What it returns
 
@@ -78,6 +78,9 @@ completes a partition.
 `sum(places)`, which rescaled partial extracts to 100%). Geography lines must
 cover ≥**95%** of that consolidated total or the result is rejected as
 `coverage_low`.
+
+**0.2.3:** metadata and dataset refresh to 410 companies and 9,605 rows
+(393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
 
 ## What it will not do
 
