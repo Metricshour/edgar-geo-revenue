@@ -1,7 +1,7 @@
 # SEC EDGAR Geographic Revenue Breakdowns (FY2023-FY2026)
 
 Geographic revenue breakdowns for **410 US-listed companies**, FY2023 to FY2026,
-parsed directly from SEC EDGAR 10-K and 20-F filings (XBRL). **9,917 data rows**,
+parsed directly from SEC EDGAR 10-K and 20-F filings (XBRL). **9,919 data rows**,
 each with the company, fiscal year, country or region, reported revenue and
 share of total revenue.
 
@@ -12,7 +12,7 @@ Built by [MetricsHour](https://metricshour.com/) with the open-source
 ## Files
 
 - `data/geo_revenue_lines_filtered.csv`: one row per company, fiscal year and
-  country or region (9,917 data rows: revenue, segment, and long-lived assets
+  country or region (9,919 data rows: revenue, segment, and long-lived assets
   where disclosed).
 - `data/geo_revenue_directory.csv`: one row per company: ticker, company name
   and latest published fiscal year (410 companies).

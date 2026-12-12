@@ -44,4 +44,4 @@ Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ti
 
 ## The dataset behind the parser
 
-The parser powers the free [geographic revenue dataset](https://metricshour.com/research/datasets/geo-revenue/) (410 companies, FY2023-FY2026, 9,917 rows), published on [Zenodo](https://doi.org/10.5281/zenodo.24744818), Figshare, [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-lines), Hugging Face, Mendeley Data and Harvard Dataverse.
+The parser powers the free [geographic revenue dataset](https://metricshour.com/research/datasets/geo-revenue/) (410 companies, FY2023-FY2026, 9,919 rows), published on [Zenodo](https://doi.org/10.5281/zenodo.24744818), Figshare, [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-lines), Hugging Face, Mendeley Data and Harvard Dataverse.

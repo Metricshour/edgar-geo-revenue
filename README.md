@@ -38,7 +38,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **410** US-listed companies (**9,917** rows, FY2023–FY2026): 393 file Form 10-K and 17 file Form 20-F. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **410** US-listed companies (**9,919** rows, FY2023–FY2026): 393 file Form 10-K and 17 file Form 20-F. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
 
 ## What it returns
 
@@ -81,10 +81,10 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 
 **0.2.3:** metadata refresh for 410 companies and 9,605 rows.
 
-**0.2.4:** metadata refresh for 410 companies; published dataset now **9,917** rows after comparative backfill
+**0.2.4:** metadata refresh for 410 companies; published dataset now **9,919** rows after comparative backfill
 (393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
 
-**0.2.5:** PyPI metadata refresh — README/project URLs cite **410 / 9,917** and canonical Kaggle `sec-edgar-10k-20f-geo-lines`. No parser behaviour change.
+**0.2.5:** PyPI metadata refresh — README/project URLs cite **410 / 9,919** and canonical Kaggle `sec-edgar-10k-20f-geo-lines`. No parser behaviour change.
 
 ## What it will not do
 
@@ -165,7 +165,7 @@ with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](htt
 
 Extraction layer from [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).
 
-Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-lines) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25125162](https://doi.org/10.5281/zenodo.25125162)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-lines) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Licence
 
