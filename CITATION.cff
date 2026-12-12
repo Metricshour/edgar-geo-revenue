@@ -7,4 +7,4 @@ authors:
 license: MIT
 repository-code: https://github.com/Metricshour/edgar-geo-revenue
 website: https://metricshour.com/
-abstract: Extract geographic revenue breakdowns from SEC EDGAR 10-K filings.
+abstract: Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings.
