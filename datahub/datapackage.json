@@ -9,7 +9,7 @@
       "title": "Onyedika Nwankwo"
     }
   ],
-  "description": "Geographic revenue breakdowns for 410 US-listed companies, FY2023 to FY2026, parsed directly from SEC EDGAR 10-K and 20-F filings (XBRL). 9,917 data rows, each with the company, fiscal year, country or region, reported revenue and share of total revenue. Built by MetricsHour with the open-source edgar-geo-revenue parser (0.2.4).",
+  "description": "Geographic revenue breakdowns for 410 US-listed companies, FY2023 to FY2026, parsed directly from SEC EDGAR 10-K and 20-F filings (XBRL). 9,917 data rows, each with the company, fiscal year, country or region, reported revenue and share of total revenue. Built by MetricsHour with the open-source edgar-geo-revenue parser (0.2.5).",
   "homepage": "https://metricshour.com/research/datasets/geo-revenue/",
   "id": "sec-edgar-geographic-revenue-breakdowns",
   "keywords": [
