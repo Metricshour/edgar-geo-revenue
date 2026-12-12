@@ -16,7 +16,7 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K filin
   "codeRepository": "https://github.com/Metricshour/edgar-geo-revenue",
   "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
   "installUrl": "https://pypi.org/project/edgar-geo-revenue/",
-  "softwareVersion": "0.2.0",
+  "softwareVersion": "0.2.1",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "OS Independent",
   "programmingLanguage": "Python",
@@ -76,8 +76,10 @@ result = egr.fetch_geo_revenue("MSFT")
 # outcome.reason, outcome.source, outcome.data
 ```
 
-As of **0.2.0** the fetch path tries XBRL instance facts first, then
+As of **0.2.x** the fetch path tries XBRL instance facts first, then
 FilingSummary-targeted HTML R-files, then the legacy blind R-file scan.
+**0.2.1** uses the undimensioned consolidated XBRL total and requires ≥95%
+geography coverage (no rescaling partial extracts to 100%).
 
 See [`examples/`](https://github.com/Metricshour/edgar-geo-revenue/tree/main/examples) for a multi-ticker walkthrough.
 
@@ -147,4 +149,4 @@ filing period, and what you expected vs what you got. A minimal failing example 
 
 ## Live data
 
-This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/). To screen 389 stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/).
+This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/) (**389** companies, **9,521** rows, FY2023–FY2026). To screen those stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/).
