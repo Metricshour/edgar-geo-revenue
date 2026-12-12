@@ -52,6 +52,28 @@ The rules here come from a production audit of **463 SEC filers**. Of those, **2
 
 `None` means no geographic disclosure was found. That is a normal outcome.
 
+For coverage audits, use `fetch_geo_revenue_with_outcome` — it always returns a
+`FetchOutcome` with a stable reason code (`ok`, `no_filing`, `no_geo_report`,
+`coverage_low`, `labels_unresolved`, …) and a `source` (`xbrl_geo`,
+`xbrl_segment`, `html_summary`, `html_blind`).
+
+## How 0.2.0 finds the note
+
+Fetch order (first success wins):
+
+1. **XBRL instance** — dimensional facts on `StatementGeographicalAxis` /
+   `GeographicDistributionAxis` (and place-like business-segment members as a
+   separate `xbrl_segment` source).
+2. **FilingSummary.xml** — fetch only R-files whose short names look like
+   geographic / revenue-disaggregation reports, instead of walking R1…R200.
+3. **Blind HTML R-scan** — legacy fallback when the summary has no geo hit.
+
+Label fixes in the same release: broader revenue-row regex (for example GM’s
+“Total net sales and revenue”), pipe-suffix stripping and a higher cell-length
+cap (TXN-style compound cells), expanded `SEG_MAP` (Foreign / Outside U.S. /
+territories / region vocabulary), and bare `Other` → residual `ROW` when it
+completes a partition.
+
 ## What it will not do
 
 - **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a

@@ -16,7 +16,7 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K filin
   "codeRepository": "https://github.com/Metricshour/edgar-geo-revenue",
   "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
   "installUrl": "https://pypi.org/project/edgar-geo-revenue/",
-  "softwareVersion": "0.1.3",
+  "softwareVersion": "0.2.0",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "OS Independent",
   "programmingLanguage": "Python",
@@ -71,7 +71,13 @@ egr.set_user_agent("YourApp your@email.com")
 # or: export EDGAR_GEO_USER_AGENT="YourApp your@email.com"
 
 result = egr.fetch_geo_revenue("MSFT")
+# For typed reject reasons (coverage audits):
+# outcome = egr.fetch_geo_revenue_with_outcome("MSFT")
+# outcome.reason, outcome.source, outcome.data
 ```
+
+As of **0.2.0** the fetch path tries XBRL instance facts first, then
+FilingSummary-targeted HTML R-files, then the legacy blind R-file scan.
 
 See [`examples/`](https://github.com/Metricshour/edgar-geo-revenue/tree/main/examples) for a multi-ticker walkthrough.
 

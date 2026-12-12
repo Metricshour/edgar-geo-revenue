@@ -10,6 +10,10 @@ The User-Agent can also come from the EDGAR_GEO_USER_AGENT environment variable.
 no default: SEC's fair-access policy rejects placeholder agents with HTTP 403, so calling
 without one raises UserAgentNotSet rather than returning an empty result that would be
 indistinguishable from a company genuinely disclosing no geographic breakdown.
+
+As of 0.2.0 the fetch path tries XBRL instance facts first, then FilingSummary-targeted
+HTML R-files, then the legacy blind R-file scan. Use ``fetch_geo_revenue_with_outcome``
+when you need a typed rejection reason for coverage audits.
 """
 
 from ._parser import (
@@ -29,11 +33,30 @@ from ._parser import (
     _resolve_cik as resolve_cik,
     _resolve_seg as resolve_segment_label,
 )
+from ._outcomes import (
+    ASSET_ONLY,
+    COVERAGE_LOW,
+    FetchOutcome,
+    LABELS_UNRESOLVED,
+    NO_CIK,
+    NO_FILING,
+    NO_GEO_REPORT,
+    OK,
+    PARSE_EMPTY,
+    REASON_CODES,
+    SEGMENT_ONLY,
+    SUM_OVER,
+    TIMEOUT,
+    UNIT_FAIL,
+    append_outcome_jsonl,
+    get_last_outcome,
+)
 
-__version__ = "0.1.3"
+__version__ = "0.2.0"
 
 __all__ = [
     "fetch_geo_revenue",
+    "fetch_geo_revenue_with_outcome",
     "resolve_cik",
     "fetch_cik_map",
     "latest_10k_accession",
@@ -46,6 +69,22 @@ __all__ = [
     "UserAgentNotSet",
     "SEG_MAP",
     "REGION_SPLITS",
+    "FetchOutcome",
+    "get_last_outcome",
+    "append_outcome_jsonl",
+    "REASON_CODES",
+    "OK",
+    "NO_CIK",
+    "NO_FILING",
+    "NO_GEO_REPORT",
+    "ASSET_ONLY",
+    "SEGMENT_ONLY",
+    "LABELS_UNRESOLVED",
+    "COVERAGE_LOW",
+    "SUM_OVER",
+    "UNIT_FAIL",
+    "TIMEOUT",
+    "PARSE_EMPTY",
     "__version__",
 ]
 
@@ -59,18 +98,36 @@ def fetch_geo_revenue(ticker: str, cik: str | None = None) -> dict | None:
     cik:    optional 10-digit zero-padded CIK, skipping ticker resolution.
 
     Returns None when the company disclosed no geographic breakdown, which is a
-    legitimate and common outcome rather than an error: in a 463-filer audit, a large
-    share of "no data" results were companies that genuinely do not disclose one.
-
-    The returned dict contains fiscal_year, total_revenue_usd, and per-place rows. A
-    company reporting only at region level ("Europe", "Asia Pacific") yields region rows
-    and NOT invented per-country numbers — see the note in the README on why.
+    legitimate and common outcome rather than an error. For a typed rejection
+    reason see ``fetch_geo_revenue_with_outcome``.
     """
+    return fetch_geo_revenue_with_outcome(ticker, cik=cik).data
+
+
+def fetch_geo_revenue_with_outcome(ticker: str, cik: str | None = None) -> FetchOutcome:
+    """Like ``fetch_geo_revenue`` but always returns a ``FetchOutcome`` with reason/source."""
     global _CIK_CACHE
+    symbol = (ticker or "").strip().upper()
     if cik is None:
         if not _CIK_CACHE:
             _CIK_CACHE = fetch_cik_map()
-        cik = resolve_cik(ticker, _CIK_CACHE)
+        cik = resolve_cik(symbol, _CIK_CACHE)
     if not cik:
-        return None
-    return _fetch_geo_revenue_by_cik(cik, ticker)
+        outcome = FetchOutcome(ticker=symbol, reason=NO_CIK, detail="ticker not in SEC company_tickers")
+        from ._outcomes import set_last_outcome
+        set_last_outcome(outcome)
+        return outcome
+    data = _fetch_geo_revenue_by_cik(cik, symbol)
+    outcome = get_last_outcome()
+    if outcome is None:
+        # Defensive: _fetch_geo_revenue should always set an outcome.
+        outcome = FetchOutcome(
+            ticker=symbol,
+            reason=OK if data else PARSE_EMPTY,
+            data=data,
+            cik=cik,
+            source=(data or {}).get("source") if data else None,
+        )
+        from ._outcomes import set_last_outcome
+        set_last_outcome(outcome)
+    return outcome

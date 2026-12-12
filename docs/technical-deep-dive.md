@@ -49,10 +49,12 @@ To handle these challenges, `edgar-geo-revenue` implements a robust, sequential,
 
 ### The Pipeline Steps:
 1. **CIK Resolution:** Translates ticker symbols to standard, 10-digit, zero-padded Central Index Keys (CIK) using the SEC's canonical ticker mapping.
-2. **Accession Retrieval:** Queries the SEC Submissions API to find the accession number of the latest 10-K filing.
-3. **HTML Scan Loop:** Sequentially scans the filing's sub-document range. It refuses to break early on a single missed page, ensuring the entire filing is fully evaluated.
-4. **Keyword & Content Filter:** Discovers geographic tables by identifying high-frequency geographic clusters (e.g. pairs like `"Americas" & "Greater China"` or `"Domestic" & "International"`) and screens out false positives (e.g. table headers mentioning "long-lived assets" or "pension plan contributions").
-5. **Partition Assertion:** Validates that the parsed rows sum to exactly 100% of the total revenue. Overlapping regions and multi-level subtotals are rejected rather than force-scaled.
+2. **Accession Retrieval:** Queries the SEC Submissions API to find the accession number of the latest 10-K / 20-F filing.
+3. **XBRL instance (primary, 0.2.0+):** Parse dimensional revenue facts on geographic axes; fall back to place-like business-segment members with a distinct source tag.
+4. **FilingSummary targeting:** Prefer R-files named in `FilingSummary.xml` as geographic / revenue-disaggregation reports (one request replaces a long blind walk).
+5. **HTML Scan Loop (fallback):** Sequentially scans the filing's sub-document range when summary targeting finds nothing. It refuses to break early on a single missed page.
+6. **Keyword & Content Filter:** Discovers geographic tables by identifying high-frequency geographic clusters (e.g. pairs like `"Americas" & "Greater China"` or `"Domestic" & "International"`) and screens out false positives (e.g. table headers mentioning "long-lived assets" or "pension plan contributions").
+7. **Partition Assertion:** Validates that the parsed rows sum near 100% of total revenue. Overlapping regions and multi-level subtotals are rejected rather than force-scaled. Failures are recorded as typed outcome codes for coverage audits.
 
 ---
 

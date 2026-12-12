@@ -149,17 +149,48 @@ SEG_MAP: dict[str, str] = {
     "international":           "INTL",
     "other international":     "INTL",
     "other int'l":             "INTL",
+    # Bare "other" / "all other" stay None in SEG_MAP; _resolve_seg promotes
+    # stand-alone residual labels to ROW (see _RESIDUAL_LABELS). Nested
+    # "U.S. | Other" must keep resolving to None.
     "other":                   None,
     "all other":               None,
+    "others":                  None,
     "corporate":               None,
     "other countries":         "INTL",   # MSFT / SAP style
     "all other countries":     "INTL",
     "non-u.s.":                "INTL",   # Microsoft alt label
     "non-us":                  "INTL",
+    "non us":                  "INTL",
+    "foreign":                 "INTL",
     "outside the united states": "INTL",
     "outside united states":   "INTL",
     "outside u.s.":            "INTL",
+    "outside the u.s.":        "INTL",
+    "outside us":              "INTL",
+    "u.s. and territories":    "US",
+    "united states and territories": "US",
     "worldwide":               None,
+    "western europe":          "EUROPE",
+    "eastern europe":          "EUROPE",
+    "greater europe":          "EUROPE",
+    "nordics":                 "EUROPE",
+    "benelux":                 "EUROPE",
+    "dach":                    "EUROPE",
+    "iberia":                  "EUROPE",
+    "oceania":                 "APAC",
+    "australasia":             "APAC",
+    "middle east":             "MEA",
+    "africa":                  "MEA",
+    "sub-saharan africa":      "MEA",
+    "caribbean":               "LATAM",
+    "central america":         "LATAM",
+    "andean":                  "LATAM",
+    "southern cone":           "LATAM",
+    "asia excluding japan":    "APAC",
+    "asia, excluding japan":   "APAC",
+    "rest of europe":          "EUROPE",
+    "puerto rico":             "PR",
+    "guam":                    "GU",
 
     # Individual countries
     "canada":                  "CA",
@@ -466,11 +497,36 @@ _ASSET_CAPTION_ASSET_TERM_RE = re.compile(
 # countries | Total") count as "has real revenue data" and reopen this exact bug.
 # This regex requires an explicit revenue/sales word, not just "Total" alone.
 _REVENUE_ROW_LABEL_RE = re.compile(
-    r'^net\s+sales?$|^net\s+revenues?$'
+    r'^net\s+sales?$'
+    r'|^net\s+revenues?$'
+    r'|^net\s+operating\s+revenues?$'
     r'|^total\s+(?:net\s+)?(?:revenues?|sales|operating\s+revenues?)$'
-    r'|^revenues?$|^total\s+revenues?\s+net\s+of\s+interest\s+expense$',
+    r'|^total\s+net\s+sales(?:\s+and\s+revenues?)?(?:\s*\(.*\))?$'
+    r'|^total\s+revenues?\s+and\s+other\s+income(?:\s*\(.*\))?$'
+    r'|^revenues?$'
+    r'|^total\s+revenues?\s+net\s+of\s+interest\s+expense$'
+    r'|^premiums?\s+earned$'
+    r'|^net\s+premiums?\s+earned$',
     re.I,
 )
+
+# Max cell length when counting geo labels in a table. Compound iXBRL/HTML cells
+# like "United States | Geographic Concentration Risk" exceed the old 40-char
+# cap and caused TXN's R38 table to look empty (audit 2026-12-12).
+_GEO_CELL_MAX_LEN = 120
+
+_PIPE_NOISE_RE = re.compile(
+    r"\|\s*(?:geographic\s+concentration\s+risk|concentration\s+risk"
+    r"|product\s+and\s+service\s+benchmark).*$",
+    re.I,
+)
+
+
+def _clean_geo_cell(cell: str) -> str:
+    """Strip footnote noise and concentration-risk pipe suffixes before resolve."""
+    cell = _PIPE_NOISE_RE.sub("", cell)
+    cell = re.sub(r"\s+", " ", cell).strip()
+    return cell
 
 
 def _preceding_caption_text(table, max_chars: int = 500) -> str:
@@ -563,8 +619,8 @@ def _r_file_has_geo(text: str) -> bool:
         geo_count = 0
         num_count = 0
         for td in table.find_all(["td", "th"]):
-            cell = td.get_text(" ", strip=True)
-            if len(cell) <= 40 and _resolve_seg(cell) is not None:
+            cell = _clean_geo_cell(td.get_text(" ", strip=True))
+            if len(cell) <= _GEO_CELL_MAX_LEN and _resolve_seg(cell) is not None:
                 if _normalize_seg(cell) not in skip_norms:
                     geo_count += 1
             # Accept integer-comma format (6,949) AND decimal format (613.6, 1,420.9)
@@ -711,6 +767,13 @@ _COMBINED_PLACE_SETS: dict[frozenset, str] = {
     frozenset({"NORTHAM", "LATAM"}):  "AMERICAS",
 }
 
+# A bare "Other" row inside a table already identified as geographic IS the filer's
+# residual bucket — the revenue it declined to attribute to any named place. SEG_MAP
+# maps these to None as ignore-markers, which left partitions incomplete (e.g. MRSH).
+# Storing the residual as ROW completes the partition without inventing a country.
+# Nested "U.S. | Other" means other products within the U.S., not a geography.
+_RESIDUAL_LABELS = {"other", "others", "all other"}
+
 
 def _resolve_seg(label: str) -> Optional[str]:
     """
@@ -724,6 +787,8 @@ def _resolve_seg(label: str) -> Optional[str]:
     _build_result's docstring). They exist only as a registry of "these labels
     mean a continent, not a country" for this classification.
     """
+    # Drop concentration-risk pipe noise before normalize/resolve (TXN-style cells).
+    label = _clean_geo_cell(label)
     norm = _normalize_seg(label)
     # Nested "Parent | Child" labels reach here unsplit from some strategies (observed on
     # real filings 2026-07-30: "U.S. | Other", "Europe | Other Manufacturing"). Only the
@@ -731,8 +796,11 @@ def _resolve_seg(label: str) -> Optional[str]:
     # splits this way. Resolving the whole string lets the parent win on key length and
     # files a child row under the parent's label ("U.S. & Canada | Canada" -> NORTHAM
     # instead of CA), so drop the parent here too.
-    if "|" in norm:
+    nested = "|" in norm
+    if nested:
         norm = norm.rsplit("|", 1)[-1].strip()
+    if not nested and norm in _RESIDUAL_LABELS:
+        return "ROW"
     if norm in SEG_MAP:
         return SEG_MAP[norm]
 
@@ -868,8 +936,8 @@ def _find_geo_table(html: str):
         geo_count = 0
         num_count = 0
         for td in table.find_all(["td", "th"]):
-            cell = td.get_text(" ", strip=True)
-            if len(cell) <= 40 and _resolve_seg(cell) is not None:
+            cell = _clean_geo_cell(td.get_text(" ", strip=True))
+            if len(cell) <= _GEO_CELL_MAX_LEN and _resolve_seg(cell) is not None:
                 if _normalize_seg(cell) not in skip_norms:
                     geo_count += 1
             # Accept integer-comma format (6,949) AND decimal format (613.6, 1,420.9)
@@ -960,7 +1028,17 @@ def _parse_vertical_fact_table(table, unit_multiplier: int) -> list[tuple]:
             continue
         if current_leaf is None:
             continue
-        if not _TOTAL_LABEL_RE.match(_normalize_seg(cells[0])):
+        # Value row: bare Total/Revenue labels, OR compound "Automotive net sales
+        # and revenue" (GM R116). Skip asset / concentration rows in the same group.
+        label_n = _normalize_seg(cells[0])
+        if re.search(r"long.?lived|assets?\b|concentration\s+risk|pp\s*&\s*e\b", label_n):
+            continue
+        is_value = bool(
+            _TOTAL_LABEL_RE.match(label_n)
+            or _REVENUE_ROW_LABEL_RE.match(label_n)
+            or re.search(r"(?:net\s+)?sales?\s+and\s+revenues?|(?:net\s+)?(?:operating\s+)?revenues?\b", label_n)
+        )
+        if not is_value:
             continue
         for cell in cells[1:]:
             m = re.search(r"\d{1,3}(?:,\d{3})*(?:\.\d+)?", cell)
@@ -1297,15 +1375,18 @@ def _build_result(pairs, total_rev: float, fiscal_year: int) -> Optional[dict]:
             country_vals[resolved] = val
 
     if not country_vals and not region_vals:
+        _note_build_reject("labels_unresolved")
         return None
     # Reject zero-revenue filings — avoids division-by-zero in pct calculation
     if total_rev <= 0:
+        _note_build_reject("unit_fail")
         return None
     seg_total = sum(country_vals.values()) + sum(region_vals.values())
     # Require at least 50% coverage — below this the breakdown is too incomplete to trust
     if seg_total < total_rev * 0.50:
         log.debug("_build_result: rejecting — seg_total $%.2fB < 50%% of total_rev $%.2fB",
                   seg_total / 1e9, total_rev / 1e9)
+        _note_build_reject("coverage_low")
         return None
     pct_coverage = round(seg_total / total_rev * 100, 1)
     segments = [
@@ -1325,6 +1406,7 @@ def _build_result(pairs, total_rev: float, fiscal_year: int) -> Optional[dict]:
     if total_rev > 1_000_000_000_000:
         log.warning("_build_result: total_rev $%.2fT exceeds $1T cap — rejecting (unit mismatch?)",
                     total_rev / 1e12)
+        _note_build_reject("unit_fail")
         return None
 
     # Country and region segments can describe the SAME revenue at two different
@@ -1355,6 +1437,7 @@ def _build_result(pairs, total_rev: float, fiscal_year: int) -> Optional[dict]:
         if seg_total < total_rev * 0.50:
             log.warning("_build_result: rejecting — only %.1f%% coverage left after dedup",
                         pct_coverage)
+            _note_build_reject("coverage_low")
             return None
 
     # Sanity check: no individual segment can exceed 100%, and the total can't
@@ -1367,6 +1450,7 @@ def _build_result(pairs, total_rev: float, fiscal_year: int) -> Optional[dict]:
     if _all_pct and (max(_all_pct) > 100.5 or sum(_all_pct) > 105):
         log.warning("_build_result: rejecting — segment pct sum %.1f%% (max single %.1f%%)",
                     sum(_all_pct), max(_all_pct))
+        _note_build_reject("sum_over")
         return None
     return {
         "fiscal_year": fiscal_year,
@@ -1379,26 +1463,134 @@ def _build_result(pairs, total_rev: float, fiscal_year: int) -> Optional[dict]:
 
 # ── Main per-ticker function ──────────────────────────────────────────────────
 
-def _fetch_geo_revenue(cik: str, ticker: str) -> Optional[dict]:
-    """Return parsed geographic revenue dict or None."""
-    result = _latest_10k_accession(cik)
-    time.sleep(0.2)
-    if not result:
-        return None
-    accn, period_fy = result
+# Last _build_result rejection reason for the current thread (item 3).
+_last_build_reject: Optional[str] = None
 
-    html = _find_geo_r_file(cik, accn)
-    if not html:
-        log.debug("%s: no geographic R-file found", ticker)
-        return None
 
+def _note_build_reject(reason: str) -> None:
+    global _last_build_reject
+    _last_build_reject = reason
+
+
+def _parse_html_candidate(html: str, period_fy: Optional[int]) -> Optional[dict]:
+    """Parse one R-file HTML blob into a geo result, or None."""
     table = _find_geo_table(html)
     if not table:
-        log.debug("%s: no geo table in R-file", ticker)
         return None
+    return _parse_geo_table(table, html, period_fy)
 
-    data = _parse_geo_table(table, html, period_fy)
-    if not data:
-        log.debug("%s: could not parse geo revenue from table", ticker)
-    return data
+
+def _find_geo_from_named_r_files(
+    cik: str, accn: str, r_names: list[str], period_fy: Optional[int],
+) -> Optional[dict]:
+    """Fetch named R-files (e.g. from FilingSummary) and return the best parse."""
+    base_cik = str(int(cik))
+    # (clean, seg_count, total_rev, data)
+    candidates: list[tuple[bool, int, float, dict]] = []
+    for name in r_names:
+        n = name.strip()
+        if not n.upper().startswith("R") or not n.lower().endswith(".htm"):
+            continue
+        url = f"https://www.sec.gov/Archives/edgar/data/{base_cik}/{accn}/{n}"
+        r = _get(url, timeout=15)
+        if r is None:
+            continue
+        if not _r_file_has_geo(r.text):
+            continue
+        data = _parse_html_candidate(r.text, period_fy)
+        if not data:
+            continue
+        segs = data.get("segments", []) + data.get("region_segments", [])
+        seg_count = len(segs)
+        pct_sum = sum(p for _, p in segs)
+        clean = seg_count >= 2 and 90.0 <= pct_sum <= 110.0
+        candidates.append((clean, seg_count, data["total_revenue_usd"], data))
+    if not candidates:
+        return None
+    clean_pool = [c for c in candidates if c[0]]
+    pool = clean_pool or candidates
+    best = max(pool, key=lambda x: (x[1], x[2]))
+    return best[3]
+
+
+def _fetch_geo_revenue(cik: str, ticker: str) -> Optional[dict]:
+    """Return parsed geographic revenue dict or None.
+
+    Path order (0.2.0): XBRL instance → FilingSummary-targeted R-files → blind R scan.
+    Sets thread-local FetchOutcome via _outcomes for rejection auditing.
+    """
+    from . import _outcomes as outcomes
+    from . import _filing_summary as filing_summary
+    from . import _xbrl as xbrl
+
+    global _last_build_reject
+    _last_build_reject = None
+
+    def _finish(
+        data: Optional[dict],
+        reason: str,
+        *,
+        source: Optional[str] = None,
+        accn: Optional[str] = None,
+        detail: Optional[str] = None,
+    ) -> Optional[dict]:
+        if data is not None:
+            reason = outcomes.OK
+            if source and "source" not in data:
+                data = {**data, "source": source}
+        outcomes.set_last_outcome(outcomes.FetchOutcome(
+            ticker=ticker,
+            reason=reason,
+            data=data,
+            source=source if data else None,
+            cik=cik,
+            accession=accn,
+            detail=detail,
+        ))
+        return data
+
+    filing = _latest_10k_accession(cik)
+    time.sleep(0.2)
+    if not filing:
+        return _finish(None, outcomes.NO_FILING, detail="no 10-K/20-F in filings.recent")
+    accn, period_fy = filing
+
+    # 1) XBRL primary
+    try:
+        xbrl_data, xbrl_source = xbrl.parse_geo_revenue(cik, accn, period_fy)
+    except Exception as exc:  # noqa: BLE001 — never let XBRL kill the HTML fallback
+        log.warning("%s: XBRL path error: %s", ticker, exc)
+        xbrl_data, xbrl_source = None, None
+    if xbrl_data:
+        return _finish(xbrl_data, outcomes.OK, source=xbrl_source or "xbrl_geo", accn=accn)
+
+    # 2) FilingSummary-targeted HTML
+    summary_hit = False
+    try:
+        r_names = filing_summary.geo_r_files(cik, accn)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("%s: FilingSummary path error: %s", ticker, exc)
+        r_names = []
+    if r_names:
+        summary_hit = True
+        data = _find_geo_from_named_r_files(cik, accn, r_names, period_fy)
+        if data:
+            return _finish(data, outcomes.OK, source="html_summary", accn=accn)
+
+    # 3) Blind R-file scan (legacy)
+    html = _find_geo_r_file(cik, accn)
+    if html:
+        data = _parse_html_candidate(html, period_fy)
+        if data:
+            return _finish(data, outcomes.OK, source="html_blind", accn=accn)
+        reject = _last_build_reject or outcomes.PARSE_EMPTY
+        return _finish(None, reject, accn=accn, detail="blind R-file found but parse failed")
+
+    if summary_hit:
+        reject = _last_build_reject or outcomes.PARSE_EMPTY
+        return _finish(
+            None, reject, accn=accn,
+            detail=f"FilingSummary named {len(r_names)} reports; none parsed",
+        )
+    return _finish(None, outcomes.NO_GEO_REPORT, accn=accn, detail="no geo R-file")
 
