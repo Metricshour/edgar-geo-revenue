@@ -1,5 +1,5 @@
 ---
-title: edgar-geo-revenue — SEC geographic revenue extractor
+title: edgar-geo-revenue: SEC geographic revenue extractor
 description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K and 20-F filings, resolved to ISO codes. Built on a 463-filer production audit.
 ---
 
@@ -29,14 +29,14 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K and 2
     "name": "MetricsHour",
     "url": "https://metricshour.com/"
   },
-  "keywords": "SEC EDGAR, geographic revenue, 10-K, XBRL, revenue by country, financial data extraction, Python"
+  "keywords": "SEC EDGAR, geographic revenue, 10-K, 20-F, XBRL, revenue by country, financial data extraction, Python"
 }
 </script>
 
 **A Python tool for geographic revenue from SEC EDGAR.**
 
 Give it a ticker. Get the revenue-by-country split the company actually disclosed in its
-10-K, resolved to ISO country codes. No API key, no account, no database. Two dependencies:
+10-K or 20-F, resolved to ISO country codes. No API key, no account, no database. Two dependencies:
 `requests` and `beautifulsoup4`.
 
 ```python
@@ -132,10 +132,10 @@ Set a real contact before use. The SEC requires it and blocks requests without o
 
 Wrong numbers are worse than missing ones. Useful reports:
 
-1. **False positives** — assets, deposits, or pensions tables mistaken for revenue
-2. **Missed notes** — filer discloses geo revenue, tool returns `None`
-3. **Label gaps** — a place string that should resolve to a known ISO/region and does not
-4. **Bad rejects** — a valid split thrown out, or an invalid one kept
+1. **False positives**: assets, deposits, or pensions tables mistaken for revenue
+2. **Missed notes**: filer discloses geo revenue, tool returns `None`
+3. **Label gaps**: a place string that should resolve to a known ISO/region and does not
+4. **Bad rejects**: a valid split thrown out, or an invalid one kept
 
 Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker,
 filing period, and what you expected vs what you got. A minimal failing example beats a vague report. PRs that add a regression case alongside the fix land fastest.
@@ -149,4 +149,4 @@ filing period, and what you expected vs what you got. A minimal failing example 
 
 ## Live data
 
-This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/) (**389** companies, **9,521** rows, FY2023–FY2026). To screen those stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/).
+This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/) (**389** companies, **9,521** rows, FY2023–FY2026). To screen those stocks by where they earn revenue, use the [MetricsHour screener](https://metricshour.com/screener/). Also on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2) and [Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818, latest version DOI [10.5281/zenodo.25118993](https://doi.org/10.5281/zenodo.25118993)).
