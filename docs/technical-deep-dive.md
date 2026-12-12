@@ -133,4 +133,4 @@ The library is fully open source under the MIT license. Explore the code, contri
 - **GitHub Repository:** [https://github.com/Metricshour/edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue)
 - **Documentation:** [https://metricshour.github.io/edgar-geo-revenue/](https://metricshour.github.io/edgar-geo-revenue/)
 - **PyPI Package:** [https://pypi.org/project/edgar-geo-revenue/](https://pypi.org/project/edgar-geo-revenue/)
-- **Dataset (410 companies, 9,919 rows):** [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-lines) · [Zenodo](https://doi.org/10.5281/zenodo.24744818)
+- **Dataset (410 companies, 9,919 rows):** [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) · [Zenodo](https://doi.org/10.5281/zenodo.24744818)

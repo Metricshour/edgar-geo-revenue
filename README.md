@@ -84,7 +84,7 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 **0.2.4:** metadata refresh for 410 companies; published dataset now **9,919** rows after comparative backfill
 (393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
 
-**0.2.5:** PyPI metadata refresh: README/project URLs cite **410 / 9,919** and canonical Kaggle `sec-edgar-10k-20f-geo-lines`. No parser behaviour change.
+**0.2.5:** PyPI metadata refresh: README/project URLs cite **410 / 9,919** and canonical Kaggle `sec-edgar-10k-20f-geo-rows`. No parser behaviour change.
 
 ## What it will not do
 
@@ -165,7 +165,7 @@ with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](htt
 
 Extraction layer from [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).
 
-Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-lines) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Licence
 
