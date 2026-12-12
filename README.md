@@ -46,13 +46,13 @@ The rules here come from a production audit of **463 SEC filers**. Of those, **2
 |---|---|
 | `fiscal_year` | Fiscal year the figures belong to, from the filing's own period metadata |
 | `total_revenue_usd` | Total revenue for that year, in USD |
-| `segments` | `[[ISO2, percent], …]` — resolved **country**-level rows |
-| `region_segments` | `[[REGION, percent], …]` — rows that are genuinely region-level |
+| `segments` | `[[ISO2, percent], …]`: resolved **country**-level rows |
+| `region_segments` | `[[REGION, percent], …]`: rows that are genuinely region-level |
 | `pct_coverage` | How much of total revenue the returned rows account for |
 
 `None` means no geographic disclosure was found. That is a normal outcome.
 
-For coverage audits, use `fetch_geo_revenue_with_outcome` — it always returns a
+For coverage audits, use `fetch_geo_revenue_with_outcome`: it always returns a
 `FetchOutcome` with a stable reason code (`ok`, `no_filing`, `no_geo_report`,
 `coverage_low`, `labels_unresolved`, …) and a `source` (`xbrl_geo`,
 `xbrl_segment`, `html_summary`, `html_blind`).
@@ -61,12 +61,12 @@ For coverage audits, use `fetch_geo_revenue_with_outcome` — it always returns 
 
 Fetch order (first success wins):
 
-1. **XBRL instance** — dimensional facts on `StatementGeographicalAxis` /
+1. **XBRL instance**: dimensional facts on `StatementGeographicalAxis` /
    `GeographicDistributionAxis` (and place-like business-segment members as a
    separate `xbrl_segment` source).
-2. **FilingSummary.xml** — fetch only R-files whose short names look like
+2. **FilingSummary.xml**: fetch only R-files whose short names look like
    geographic / revenue-disaggregation reports, instead of walking R1…R200.
-3. **Blind HTML R-scan** — legacy fallback when the summary has no geo hit.
+3. **Blind HTML R-scan**: legacy fallback when the summary has no geo hit.
 
 Label fixes in 0.2.0: broader revenue-row regex (for example GM’s
 “Total net sales and revenue”), pipe-suffix stripping and a higher cell-length
@@ -90,7 +90,7 @@ cover ≥**95%** of that consolidated total or the result is rejected as
   subtotals) are also refused:
 
 ```
-_build_result: rejecting — segment pct sum 109.2% (max single 29.3%)
+_build_result: rejecting: segment pct sum 109.2% (max single 29.3%)
 ```
 
 - **Stop the R-file scan on the first miss.** An early version broke out of the loop on the
@@ -133,7 +133,7 @@ Image: [hub.docker.com/r/metricshur/edgar-geo-revenue](https://hub.docker.com/r/
 
 Curated lists (add a row **only after** the listing PR merges):
 
-- [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — Market Data & Data Sources
+- [awesome-quant](https://github.com/wilsonfreitas/awesome-quant): Market Data & Data Sources
 
 ## SEC rate limits
 
@@ -145,10 +145,10 @@ get blocked. The library sleeps between filing fetches.
 
 Wrong geographic numbers are worse than missing ones. High-value reports:
 
-- **False positives** — wrong table (assets / deposits / pensions as revenue)
-- **Missed notes** — filer discloses geo revenue, tool returns `None`
-- **Label gaps** — place strings that should resolve and do not
-- **Bad rejects / accepts** — partition logic too strict or too loose
+- **False positives**: wrong table (assets / deposits / pensions as revenue)
+- **Missed notes**: filer discloses geo revenue, tool returns `None`
+- **Label gaps**: place strings that should resolve and do not
+- **Bad rejects / accepts**: partition logic too strict or too loose
 
 Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker +
 expected vs actual, or a [PR](https://github.com/Metricshour/edgar-geo-revenue/pulls)
@@ -158,8 +158,8 @@ with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](htt
 
 Extraction layer from [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/).
 
-Also available on: [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25118993](https://doi.org/10.5281/zenodo.25118993)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Licence
 
-MIT. Source: SEC EDGAR. — see [LICENSE](LICENSE).
+MIT. Source: SEC EDGAR.: see [LICENSE](LICENSE).
