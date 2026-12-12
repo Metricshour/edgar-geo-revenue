@@ -1577,14 +1577,16 @@ def _fetch_geo_revenue(cik: str, ticker: str) -> Optional[dict]:
         if data:
             return _finish(data, outcomes.OK, source="html_summary", accn=accn)
 
-    # 3) Blind R-file scan (legacy)
-    html = _find_geo_r_file(cik, accn)
-    if html:
-        data = _parse_html_candidate(html, period_fy)
-        if data:
-            return _finish(data, outcomes.OK, source="html_blind", accn=accn)
-        reject = _last_build_reject or outcomes.PARSE_EMPTY
-        return _finish(None, reject, accn=accn, detail="blind R-file found but parse failed")
+    # 3) Blind R-file scan (legacy). Set EDGAR_GEO_SKIP_BLIND=1 for bulk sweeps.
+    skip_blind = os.environ.get("EDGAR_GEO_SKIP_BLIND", "").strip().lower() in ("1", "true", "yes")
+    if not skip_blind:
+        html = _find_geo_r_file(cik, accn)
+        if html:
+            data = _parse_html_candidate(html, period_fy)
+            if data:
+                return _finish(data, outcomes.OK, source="html_blind", accn=accn)
+            reject = _last_build_reject or outcomes.PARSE_EMPTY
+            return _finish(None, reject, accn=accn, detail="blind R-file found but parse failed")
 
     if summary_hit:
         reject = _last_build_reject or outcomes.PARSE_EMPTY
