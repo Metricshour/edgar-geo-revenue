@@ -6,15 +6,15 @@
 |---|---|
 | `set_user_agent(agent)` | Set the SEC User-Agent (required before use) |
 | `UserAgentNotSet` | Exception raised when no User-Agent is set |
-| `__version__` | Package version (`"0.1.3"`) |
+| `__version__` | Package version (`"0.2.1"`) |
 
 ## Top level
 
 | Name | Meaning |
 |---|---|
-| `fetch_geo_revenue(ticker, cik=None)` | Latest 10-K geographic breakdown, or `None` |
+| `fetch_geo_revenue(ticker, cik=None)` | Latest 10-K or 20-F geographic breakdown, or `None` |
 | `resolve_cik(ticker, cik_map)` / `fetch_cik_map()` | Ticker to 10-digit CIK |
-| `latest_10k_accession(cik)` | Latest 10-K accession plus fiscal year |
+| `latest_10k_accession(cik)` | Latest 10-K or 20-F accession plus fiscal year |
 
 Pass a 10-digit zero-padded CIK to `fetch_geo_revenue` to skip ticker resolution.
 
