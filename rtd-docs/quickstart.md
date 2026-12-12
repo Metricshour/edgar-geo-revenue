@@ -77,12 +77,12 @@ Requests are throttled to about 9 per second across the whole library, covering 
 |---|---|
 | `fiscal_year` | Fiscal year the figures belong to, from the filing's own period metadata |
 | `total_revenue_usd` | Total revenue for that year, in USD |
-| `segments` | `[[ISO2, percent], …]` — resolved **country**-level rows |
-| `region_segments` | `[[REGION, percent], …]` — rows that are genuinely region-level |
+| `segments` | `[[ISO2, percent], …]`: resolved **country**-level rows |
+| `region_segments` | `[[REGION, percent], …]`: rows that are genuinely region-level |
 | `pct_coverage` | How much of total revenue the returned rows account for |
 
 `None` means no geographic disclosure was found. That is a normal outcome: plenty of filers genuinely do not disclose one.
 
 ## See the data without running the parser
 
-If you want the parsed dataset with screening across hundreds of stocks, that is live at the [MetricsHour screener](https://metricshour.com/screener/), built on this exact parser. The free dataset is published at [MetricsHour's geographic revenue dataset page](https://metricshour.com/research/datasets/geo-revenue/).
+If you want the parsed dataset with screening across hundreds of stocks, that is live at the [MetricsHour screener](https://metricshour.com/screener/), built on this exact parser. The free dataset (389 companies, 9,521 rows, from SEC EDGAR 10-K and 20-F filings) is published at [MetricsHour's geographic revenue dataset page](https://metricshour.com/research/datasets/geo-revenue/), on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2) and on [Zenodo](https://doi.org/10.5281/zenodo.24744818).
