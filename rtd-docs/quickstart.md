@@ -85,4 +85,4 @@ Requests are throttled to about 9 per second across the whole library, covering 
 
 ## See the data without running the parser
 
-The free dataset (410 companies, 9,605 rows, from SEC EDGAR 10-K and 20-F filings) is published at [MetricsHour's geographic revenue dataset page](https://metricshour.com/research/datasets/geo-revenue/), on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo) and on [Zenodo](https://doi.org/10.5281/zenodo.24744818).
+The free dataset (410 companies, 9,605 rows, from SEC EDGAR 10-K and 20-F filings) is published at [MetricsHour's geographic revenue dataset page](https://metricshour.com/research/datasets/geo-revenue/), on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-10k-20f-geo-breakdowns) and on [Zenodo](https://doi.org/10.5281/zenodo.24744818).
