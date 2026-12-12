@@ -60,8 +60,8 @@
       "title": "MetricsHour dataset page"
     },
     {
-      "path": "https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2",
-      "title": "Kaggle dataset (v2)"
+      "path": "https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows",
+      "title": "Kaggle dataset"
     },
     {
       "path": "https://doi.org/10.5281/zenodo.24744818",
