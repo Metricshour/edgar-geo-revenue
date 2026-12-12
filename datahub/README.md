@@ -25,7 +25,7 @@ Built by [MetricsHour](https://metricshour.com/) with the open-source
 - Kaggle: https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows
 - Hugging Face: https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns
 - Zenodo concept DOI: https://doi.org/10.5281/zenodo.24744818
-- Zenodo latest version DOI: https://doi.org/10.5281/zenodo.25125162
+- Zenodo latest version DOI: https://doi.org/10.5281/zenodo.25126033
 
 ## License
 
