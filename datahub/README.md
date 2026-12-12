@@ -25,7 +25,7 @@ Built by [MetricsHour](https://metricshour.com/) with the open-source
 - Figshare DOI: https://doi.org/10.6084/m9.figshare.35233993
 - Kaggle: https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2
 - Zenodo concept DOI: https://doi.org/10.5281/zenodo.24744818
-- Zenodo latest version DOI: https://doi.org/10.5281/zenodo.25118993
+- Zenodo latest version DOI: https://doi.org/10.5281/zenodo.25124101
 - Harvard Dataverse DOI: https://doi.org/10.7910/DVN/ZLC2MK
 - Mendeley Data DOI: https://doi.org/10.17632/pdy9sj53xj.1
 
