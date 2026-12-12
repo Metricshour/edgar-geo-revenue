@@ -1,0 +1,200 @@
+symbol,security,sector,cik
+APO,Apollo Global Management,Financials,1858681
+BRK.B,Berkshire Hathaway,Financials,1067983
+BIIB,Biogen,Health Care,875045
+BX,Blackstone Inc.,Financials,1393818
+CB,Chubb Limited,Financials,896159
+C,Citigroup,Financials,831001
+GLW,Corning Inc.,Information Technology,24741
+DAL,Delta Air Lines,Industrials,27904
+EMR,Emerson Electric,Industrials,32604
+XOM,ExxonMobil,Energy,2115436
+FLEX,Flex Ltd.,Information Technology,866374
+GRMN,Garmin,Consumer Discretionary,1121788
+GM,General Motors,Consumer Discretionary,1467858
+ISRG,Intuitive Surgical,Health Care,1035267
+MAR,Marriott International,Consumer Discretionary,1048286
+MCD,McDonald's,Consumer Discretionary,63908
+MCHP,Microchip Technology,Information Technology,827054
+PM,Philip Morris International,Consumer Staples,1413329
+SLB,Schlumberger,Energy,87347
+TXN,Texas Instruments,Information Technology,97476
+UAL,United Airlines Holdings,Industrials,100517
+AFL,Aflac,Financials,4977
+ARE,Alexandria Real Estate Equities,Real Estate,1035443
+LNT,Alliant Energy,Utilities,352541
+ALL,Allstate,Financials,899051
+MO,Altria,Consumer Staples,764180
+AEE,Ameren,Utilities,1002910
+AEP,American Electric Power,Utilities,4904
+AWK,American Water Works,Utilities,1410636
+AMP,Ameriprise Financial,Financials,820027
+APA,APA Corporation,Energy,1841666
+ACGL,Arch Capital Group,Financials,947484
+ARES,Ares Management,Financials,1176948
+ATO,Atmos Energy,Utilities,731802
+BE,Bloom Energy,Industrials,1664703
+BXP,"BXP, Inc.",Real Estate,1037540
+CPT,Camden Property Trust,Real Estate,906345
+COF,Capital One,Financials,927628
+CVNA,Carvana,Consumer Discretionary,1690820
+CASY,Casey's,Consumer Staples,726958
+CBOE,Cboe Global Markets,Financials,1374310
+COR,Cencora,Health Care,1140859
+CNC,Centene Corporation,Health Care,1071739
+CNP,CenterPoint Energy,Utilities,1130310
+SCHW,Charles Schwab Corporation,Financials,316709
+CHTR,Charter Communications,Communication Services,1091667
+CMG,Chipotle Mexican Grill,Consumer Discretionary,1058090
+CHD,Church & Dwight,Consumer Staples,313927
+CI,Cigna,Health Care,1739940
+CINF,Cincinnati Financial,Financials,20286
+CTAS,Cintas,Industrials,723254
+CFG,Citizens Financial Group,Financials,759944
+CME,CME Group,Financials,1156375
+CMS,CMS Energy,Utilities,811156
+CL,Colgate-Palmolive,Consumer Staples,21665
+FIX,Comfort Systems USA,Industrials,1035983
+ED,Consolidated Edison,Utilities,1047862
+CEG,Constellation Energy,Utilities,1868275
+CPRT,Copart,Industrials,900075
+CSGP,CoStar Group,Real Estate,1057352
+CCI,Crown Castle,Real Estate,1051470
+CSX,CSX Corporation,Industrials,277948
+CVS,CVS Health,Health Care,64803
+DRI,Darden Restaurants,Consumer Discretionary,940944
+DVA,DaVita,Health Care,927066
+DVN,Devon Energy,Energy,1090012
+FANG,Diamondback Energy,Energy,1539838
+DG,Dollar General,Consumer Staples,29534
+DLTR,Dollar Tree,Consumer Staples,935703
+D,Dominion Energy,Utilities,715957
+DPZ,Domino's,Consumer Discretionary,1286681
+DASH,DoorDash,Consumer Discretionary,1792789
+DHI,D. R. Horton,Consumer Discretionary,882184
+DTE,DTE Energy,Utilities,936340
+DUK,Duke Energy,Utilities,1326160
+EIX,Edison International,Utilities,827052
+ELV,Elevance Health,Health Care,1156039
+EME,Emcor,Industrials,105634
+ETR,Entergy,Utilities,65984
+EOG,EOG Resources,Energy,821189
+EQT,EQT Corporation,Energy,33213
+ERIE,Erie Indemnity,Financials,922621
+ESS,Essex Property Trust,Real Estate,920522
+EG,Everest Group,Financials,1095073
+EVRG,Evergy,Utilities,1711269
+ES,Eversource Energy,Utilities,72741
+EXC,Exelon,Utilities,1109357
+EXE,Expand Energy,Energy,895126
+EXR,Extra Space Storage,Real Estate,1289490
+FRT,Federal Realty Investment Trust,Real Estate,34903
+FITB,Fifth Third Bancorp,Financials,35527
+FE,FirstEnergy,Utilities,1031296
+FISV,Fiserv,Financials,798354
+FOXA,Fox Corporation (Class A),Communication Services,1754301
+FOX,Fox Corporation (Class B),Communication Services,1754301
+GNRC,Generac,Industrials,1474735
+GL,Globe Life,Financials,320335
+HIG,Hartford (The),Financials,874766
+HCA,HCA Healthcare,Health Care,860730
+DOC,Healthpeak Properties,Real Estate,765880
+HONA,Honeywell Aerospace,Industrials,2089271
+HUM,Humana,Health Care,49071
+HBAN,Huntington Bancshares,Financials,49196
+HII,Huntington Ingalls Industries,Industrials,1501585
+IBKR,Interactive Brokers,Financials,1381197
+ICE,Intercontinental Exchange,Financials,1571949
+INTU,Intuit,Information Technology,896878
+INVH,Invitation Homes,Real Estate,1687229
+JBHT,J.B. Hunt,Industrials,728535
+JKHY,Jack Henry & Associates,Financials,779152
+KEY,KeyCorp,Financials,91576
+KMB,Kimberly-Clark,Consumer Staples,55785
+KIM,Kimco Realty,Real Estate,879101
+KKR,KKR & Co.,Financials,1404912
+KR,Kroger,Consumer Staples,56873
+LHX,L3Harris,Industrials,202058
+LH,Labcorp,Health Care,920148
+LEN,Lennar,Consumer Discretionary,920760
+L,Loews Corporation,Financials,60086
+MTB,M&T Bank,Financials,36270
+MPC,Marathon Petroleum,Energy,1510295
+MLM,Martin Marietta Materials,Materials,916076
+MCK,McKesson,Health Care,927653
+MET,MetLife,Financials,1099219
+MTD,Mettler Toledo,Health Care,1037646
+MAA,Mid-America Apartment Communities,Real Estate,912595
+MOS,Mosaic Company (The),Materials,1285785
+NEE,NextEra Energy,Utilities,753308
+NKE,"Nike, Inc.",Consumer Discretionary,320187
+NI,NiSource,Utilities,1111711
+NSC,Norfolk Southern,Industrials,702165
+NRG,NRG Energy,Utilities,1013871
+NUE,Nucor,Materials,73309
+NVR,"NVR, Inc.",Consumer Discretionary,906163
+ORLY,O'Reilly Automotive,Consumer Discretionary,898173
+OXY,Occidental Petroleum,Energy,797468
+ODFL,Old Dominion,Industrials,878927
+OKE,Oneok,Energy,1039684
+PKG,Packaging Corporation of America,Materials,75677
+PAYX,Paychex,Industrials,723531
+PCG,PG&E Corporation,Utilities,1004980
+PNW,Pinnacle West Capital,Utilities,764622
+PNC,PNC Financial Services,Financials,713676
+PPL,PPL Corporation,Utilities,922224
+PFG,Principal Financial Group,Financials,1126328
+PGR,Progressive Corporation,Financials,80661
+PLD,Prologis,Real Estate,1045609
+PEG,Public Service Enterprise Group,Utilities,788784
+PSA,Public Storage,Real Estate,1393311
+PHM,PulteGroup,Consumer Discretionary,822416
+DGX,Quest Diagnostics,Health Care,1022079
+O,Realty Income,Real Estate,726728
+REG,Regency Centers,Real Estate,910606
+REGN,Regeneron Pharmaceuticals,Health Care,872589
+RF,Regions Financial Corporation,Financials,1281761
+RSG,Republic Services,Industrials,1060391
+HOOD,Robinhood Markets,Financials,1783879
+RKT,Rocket Companies,Financials,1805284
+ROST,Ross Stores,Consumer Discretionary,745732
+RCL,Royal Caribbean Group,Consumer Discretionary,884887
+SBAC,SBA Communications,Real Estate,1034054
+SRE,Sempra,Utilities,1032208
+SN,SharkNinja,Consumer Discretionary,1957132
+SHW,Sherwin-Williams,Materials,89800
+SPG,Simon Property Group,Real Estate,1063761
+SKYD,Skydance,Communication Services,2041610
+SO,Southern Company,Utilities,92122
+SYF,Synchrony Financial,Financials,1601712
+TMUS,T-Mobile US,Communication Services,1283699
+TROW,T. Rowe Price,Financials,1113169
+TRGP,Targa Resources,Energy,1389170
+TGT,Target Corporation,Consumer Staples,27419
+TPL,Texas Pacific Land Corporation,Energy,1811074
+TJX,TJX Companies,Consumer Discretionary,109198
+TSCO,Tractor Supply,Consumer Discretionary,916365
+TFC,Truist Financial,Financials,92230
+TYL,Tyler Technologies,Information Technology,860731
+TSN,Tyson Foods,Consumer Staples,100493
+USB,U.S. Bancorp,Financials,36104
+UDR,"UDR, Inc.",Real Estate,74208
+ULTA,Ulta Beauty,Consumer Discretionary,1403568
+UNP,Union Pacific Corporation,Industrials,100885
+UNH,UnitedHealth Group,Health Care,731766
+UHS,Universal Health Services,Health Care,352915
+VZ,Verizon,Communication Services,732712
+VTRS,Viatris,Health Care,1792044
+VICI,Vici Properties,Real Estate,1705696
+VST,Vistra Corp.,Utilities,1692819
+VMRK,Vivmark Residential,Real Estate,906107
+VMC,Vulcan Materials Company,Materials,1396009
+VYLR,Vylor,Consumer Staples,2128626
+WRB,W. R. Berkley Corporation,Financials,11544
+WEC,WEC Energy Group,Utilities,783325
+WFC,Wells Fargo,Financials,72971
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,719955
+WMB,Williams Companies,Energy,107263
+WYNN,Wynn Resorts,Consumer Discretionary,1174922
+XEL,Xcel Energy,Utilities,72903
+YUM,Yum! Brands,Consumer Discretionary,1041061
