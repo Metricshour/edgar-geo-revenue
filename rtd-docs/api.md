@@ -6,7 +6,7 @@
 |---|---|
 | `set_user_agent(agent)` | Set the SEC User-Agent (required before use) |
 | `UserAgentNotSet` | Exception raised when no User-Agent is set |
-| `__version__` | Package version (`"0.2.1"`) |
+| `__version__` | Package version (`"0.2.2"`) |
 
 ## Top level
 

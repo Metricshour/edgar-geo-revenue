@@ -1,4 +1,4 @@
-"""edgar-geo-revenue — geographic revenue breakdowns from SEC EDGAR 10-K filings.
+"""edgar-geo-revenue: geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings.
 
     >>> import edgar_geo_revenue as egr
     >>> egr.set_user_agent("Your Name your@email.com")   # required: SEC 403s without it
@@ -52,7 +52,7 @@ from ._outcomes import (
     get_last_outcome,
 )
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
 
 __all__ = [
     "fetch_geo_revenue",

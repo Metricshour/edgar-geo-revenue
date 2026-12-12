@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edgar-geo-revenue"
-version = "0.2.1"
-description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K filings"
+version = "0.2.2"
+description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "MetricsHour", email = "info@metricshour.com" }]
-keywords = ["sec", "edgar", "10-K", "geographic revenue", "xbrl", "fundamentals", "filings"]
+keywords = ["sec", "edgar", "10-K", "20-F", "geographic revenue", "xbrl", "fundamentals", "filings"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Financial and Insurance Industry",
@@ -24,6 +24,8 @@ dependencies = ["requests>=2.28", "beautifulsoup4>=4.11"]
 Homepage = "https://metricshour.com/"
 Repository = "https://github.com/Metricshour/edgar-geo-revenue"
 Documentation = "https://metricshour.github.io/edgar-geo-revenue/"
+"Kaggle dataset" = "https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2"
+"Zenodo dataset" = "https://doi.org/10.5281/zenodo.24744818"
 
 [tool.setuptools.packages.find]
 include = ["edgar_geo_revenue*"]

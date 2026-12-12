@@ -1,4 +1,4 @@
-"""Pure-Python extraction of geographic revenue disclosures from SEC EDGAR 10-K filings.
+"""Pure-Python extraction of geographic revenue disclosures from SEC EDGAR 10-K and 20-F filings.
 
 Extracted from the MetricsHour production pipeline. No database, no Celery, no state:
 give it a ticker, it returns the geographic revenue breakdown the company actually
