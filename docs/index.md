@@ -50,7 +50,7 @@ egr.fetch_geo_revenue("AAPL")
 ```
 
 **[Install & code →](https://github.com/Metricshour/edgar-geo-revenue)** ·
-**[PyPI](https://pypi.org/project/edgar-geo-revenue/)** ·
+**[edgar-geo-revenue on PyPI](https://pypi.org/project/edgar-geo-revenue/)** ·
 **[File an issue](https://github.com/Metricshour/edgar-geo-revenue/issues/new)** ·
 **[Open a PR](https://github.com/Metricshour/edgar-geo-revenue/pulls)**
 
@@ -137,16 +137,16 @@ Wrong numbers are worse than missing ones. Useful reports:
 3. **Label gaps**: a place string that should resolve to a known ISO/region and does not
 4. **Bad rejects**: a valid split thrown out, or an invalid one kept
 
-Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker,
+Open a [GitHub issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker,
 filing period, and what you expected vs what you got. A minimal failing example beats a vague report. PRs that add a regression case alongside the fix land fastest.
 
 **[Browse issues](https://github.com/Metricshour/edgar-geo-revenue/issues)** ·
 **[New issue](https://github.com/Metricshour/edgar-geo-revenue/issues/new)** ·
-**[Pull requests](https://github.com/Metricshour/edgar-geo-revenue/pulls)** ·
-**[Source](https://github.com/Metricshour/edgar-geo-revenue)**
+**[Open pull requests](https://github.com/Metricshour/edgar-geo-revenue/pulls)** ·
+**[Source code on GitHub](https://github.com/Metricshour/edgar-geo-revenue)**
 
 ---
 
 ## Live data
 
-This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/) (**410** companies, **9,919** rows, FY2023–FY2026). Also on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) and [Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI [10.5281/zenodo.24744818](https://doi.org/10.5281/zenodo.24744818), latest version DOI [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033)).
+This extractor is the layer behind [MetricsHour](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue data and methodology](https://metricshour.com/research/datasets/geo-revenue/) (**410** companies, **9,919** rows, FY2023–FY2026). Also on [SEC geo-revenue dataset on Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) and [archived geo-revenue dataset on Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI [10.5281/zenodo.24744818](https://doi.org/10.5281/zenodo.24744818), latest version DOI [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033)).
