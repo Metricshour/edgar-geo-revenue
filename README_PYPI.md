@@ -1,0 +1,177 @@
+<!-- PyPI long description. Keep in sync with README.md except the MetricsHour anchor in "Where this comes from", which is unique per mirror. -->
+# edgar-geo-revenue
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22279716.svg)](https://doi.org/10.5281/zenodo.22279716)
+[![PyPI](https://img.shields.io/pypi/v/edgar-geo-revenue.svg)](https://pypi.org/project/edgar-geo-revenue/)
+[![Docker Hub](https://img.shields.io/docker/v/metricshur/edgar-geo-revenue?label=docker&logo=docker)](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+
+Extract **geographic revenue breakdowns** from SEC EDGAR 10-K and 20-F filings. Give it a ticker, get
+back the revenue-by-country split the company actually disclosed.
+
+```python
+import edgar_geo_revenue as egr
+
+egr.set_user_agent("Your Name your@email.com")   # SEC requires a real contact
+
+egr.fetch_geo_revenue("AAPL")
+# {'fiscal_year': 2026,
+#  'total_revenue_usd': 478834000000,
+#  'segments': [('US', 35.03), ('CN', 17.2)],
+#  'region_segments': [('INTL', 47.76)],
+#  'pct_coverage': 100.0}
+```
+
+No database, no API key, no account. Two dependencies: `requests` and `beautifulsoup4`.
+
+## Why it is not a simple scrape
+
+Fetching the filing is the easy part. Four things break naive parsers:
+
+- **The XBRL geographic tags are incomplete.** Plenty of filers disclose a geographic split
+  in the rendered financial-statement pages while tagging little or nothing usable, so an
+  XBRL-only approach silently reports "no data" for companies that clearly disclosed one.
+- **The table is in an unpredictable R-file.** The rendered filing is split into `R1.htm`,
+  `R2.htm` … `R200.htm`, and the geographic note can be anywhere in that range.
+- **Label vocabulary is unbounded.** "United States", "U.S.", "US and Canada", "Europe, the
+  Middle East and Africa (EMEA)", "Non-US", "Greater China", "Rest of world", with or
+  without footnote markers, Oxford commas, ampersands, and parenthetical abbreviations.
+- **Neighbouring tables look almost identical.** Long-lived assets by geography, deposits by
+  geography, and pension assets by geography all sit near the revenue note and share its
+  row labels.
+
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **410** US-listed companies (**9,919** rows, FY2023–FY2026): 393 file Form 10-K and 17 file Form 20-F. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
+
+## What it returns
+
+| Field | Meaning |
+|---|---|
+| `fiscal_year` | Fiscal year the figures belong to, from the filing's own period metadata |
+| `total_revenue_usd` | Total revenue for that year, in USD |
+| `segments` | `[[ISO2, percent], …]`: resolved **country**-level rows |
+| `region_segments` | `[[REGION, percent], …]`: rows that are genuinely region-level |
+| `pct_coverage` | How much of total revenue the returned rows account for |
+
+`None` means no geographic disclosure was found. That is a normal outcome.
+
+For coverage audits, use `fetch_geo_revenue_with_outcome`: it always returns a
+`FetchOutcome` with a stable reason code (`ok`, `no_filing`, `no_geo_report`,
+`coverage_low`, `labels_unresolved`, …) and a `source` (`xbrl_geo`,
+`xbrl_segment`, `html_summary`, `html_blind`).
+
+## How 0.2.x finds the note
+
+Fetch order (first success wins):
+
+1. **XBRL instance**: dimensional facts on `StatementGeographicalAxis` /
+   `GeographicDistributionAxis` (and place-like business-segment members as a
+   separate `xbrl_segment` source).
+2. **FilingSummary.xml**: fetch only R-files whose short names look like
+   geographic / revenue-disaggregation reports, instead of walking R1…R200.
+3. **Blind HTML R-scan**: legacy fallback when the summary has no geo hit.
+
+Label fixes in 0.2.0: broader revenue-row regex (for example GM’s
+“Total net sales and revenue”), pipe-suffix stripping and a higher cell-length
+cap (TXN-style compound cells), expanded `SEG_MAP` (Foreign / Outside U.S. /
+territories / region vocabulary), and bare `Other` → residual `ROW` when it
+completes a partition.
+
+**0.2.1:** XBRL totals use the undimensioned consolidated revenue figure (never
+`sum(places)`, which rescaled partial extracts to 100%). Geography lines must
+cover ≥**95%** of that consolidated total or the result is rejected as
+`coverage_low`.
+
+**0.2.3:** metadata refresh for 410 companies and 9,605 rows.
+
+**0.2.4:** metadata refresh for 410 companies; published dataset now **9,919** rows after comparative backfill
+(393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
+
+**0.2.5:** PyPI metadata refresh: README/project URLs cite **410 / 9,919** and canonical Kaggle `sec-edgar-10k-20f-geo-rows`. No parser behaviour change.
+
+**0.2.6:** PyPI metadata republish: summary **410 / 9,919**, Kaggle project URL `sec-edgar-10k-20f-geo-rows` (0.2.5 wheel still pointed at deleted `geo-lines` slug / 9,917 summary). No parser behaviour change.
+
+**0.2.7:** PyPI metadata republish: unique MetricsHour.com anchor texts vs Kaggle/HF/Docker mirrors. No parser behaviour change.
+
+## What it will not do
+
+- **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a
+  region row. Apportioning it by GDP or fixed weights would fabricate figures the filer
+  never disclosed.
+- **Guess the "Total" row.** The total comes from the filing's own revenue figure.
+- **Rescale a partial extract to look complete.** The consolidated total comes from the
+  filing; place rows must cover ≥95% of it. Partitions that sum to 109% (overlapping
+  subtotals) are also refused:
+
+```
+_build_result: rejecting: segment pct sum 109.2% (max single 29.3%)
+```
+
+- **Stop the R-file scan on the first miss.** An early version broke out of the loop on the
+  first failed fetch, which cut the search short before reaching the geographic note in
+  longer filings.
+
+Combined place labels resolve on the **set** of places, not the label text. "Europe, the
+Middle East and Africa" resolves to `{EUROPE, MEA}` and is EMEA. "U.S. and Canada" resolves
+to `{US, CA}` and is North America.
+
+Every wrong-table bug found in production (deposits mistaken for revenue, pension assets, an
+equity-method JV, PP&E) was off by 3x or more, never subtly wrong, so the magnitude is
+sanity-checked against something independent.
+
+## Install
+
+**PyPI**
+
+```bash
+pip install edgar-geo-revenue
+```
+
+**From source**
+
+```bash
+git clone https://github.com/Metricshour/edgar-geo-revenue.git
+cd edgar-geo-revenue && pip install -e .
+```
+
+**Docker**
+
+```bash
+docker pull metricshur/edgar-geo-revenue
+docker run --rm -it metricshur/edgar-geo-revenue
+```
+
+Image: [hub.docker.com/r/metricshur/edgar-geo-revenue](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+
+## Listed on
+
+Curated lists (add a row **only after** the listing PR merges):
+
+- [awesome-quant](https://github.com/wilsonfreitas/awesome-quant): Market Data & Data Sources
+
+## SEC rate limits
+
+The SEC requires a `User-Agent` with a real contact address and rate-limits to roughly 10
+requests per second. Call `set_user_agent()` before use; requests without a genuine contact
+get blocked. The library sleeps between filing fetches.
+
+## Contribute
+
+Wrong geographic numbers are worse than missing ones. High-value reports:
+
+- **False positives**: wrong table (assets / deposits / pensions as revenue)
+- **Missed notes**: filer discloses geo revenue, tool returns `None`
+- **Label gaps**: place strings that should resolve and do not
+- **Bad rejects / accepts**: partition logic too strict or too loose
+
+Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker +
+expected vs actual, or a [PR](https://github.com/Metricshour/edgar-geo-revenue/pulls)
+with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](https://metricshour.github.io/edgar-geo-revenue/).
+
+## Where this comes from
+
+This parser is the extraction layer behind the [parsed 10-K and 20-F geographic revenue tables](https://metricshour.com/research/datasets/geo-revenue/) on MetricsHour, where the dataset is available as CSV downloads rather than running the parser yourself.
+
+Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+
+## Licence
+
+MIT. Source: SEC EDGAR.: see [LICENSE](LICENSE).
