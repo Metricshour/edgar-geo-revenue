@@ -11,7 +11,7 @@ Fetching the filing is the easy part. The problem is that "revenue by geography"
 - **Label vocabulary is unbounded.** "United States", "U.S.", "US and Canada", "Europe, the Middle East and Africa (EMEA)", "Non-US", "Greater China", "Rest of world", with or without footnote markers, Oxford commas, ampersands, and parenthetical abbreviations.
 - **Neighbouring tables look almost identical.** Long-lived assets by geography, deposits by geography, and pension assets by geography all sit near the revenue note and share its row labels.
 
-This library encodes the selection and resolution rules that survived a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. That audit is what powers the coverage on the [MetricsHour screener](https://metricshour.com/screener/), the same rules, the same rejections, applied to every stock in the dataset.
+This library encodes the selection and resolution rules that survived a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. That audit is what powers the coverage on the [MetricsHour production screener](https://metricshour.com/screener/), the same rules, the same rejections, applied to every stock in the dataset.
 
 ## What deliberately does not happen
 
