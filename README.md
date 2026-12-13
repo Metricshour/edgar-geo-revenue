@@ -90,6 +90,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 
 **0.2.7:** PyPI metadata republish: unique MetricsHour.com anchor texts vs Kaggle/HF/Docker mirrors. No parser behaviour change.
 
+**0.2.8:** PyPI metadata republish: GitHub and PyPI READMEs split so each mirror carries its own unique MetricsHour anchor text. No parser behaviour change.
+
 ## What it will not do
 
 - **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a
