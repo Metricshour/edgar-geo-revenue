@@ -15,7 +15,7 @@ This library encodes the selection and resolution rules that survived a producti
 
 ## What deliberately does not happen
 
-**A region-level disclosure is never split into per-country estimates.** If a filer reports "Europe: 30%", it is tempting to apportion that across European countries by GDP or by some fixed weighting. `REGION_SPLITS` exists in this codebase as a registry of which labels are regions, and its weights are never used to manufacture country rows. Doing so fabricates data that the filer never disclosed. Region rows are returned as region rows, which is why the [MetricsHour screener](https://metricshour.com/screener/) shows region-level exposure for some stocks instead of inventing a country split.
+**A region-level disclosure is never split into per-country estimates.** If a filer reports "Europe: 30%", it is tempting to apportion that across European countries by GDP or by some fixed weighting. `REGION_SPLITS` exists in this codebase as a registry of which labels are regions, and its weights are never used to manufacture country rows. Doing so fabricates data that the filer never disclosed. Region rows are returned as region rows, which is why the [revenue-country screener](https://metricshour.com/screener/) shows region-level exposure for some stocks instead of inventing a country split.
 
 **Combined place labels are keyed on the resolved set, not the label text.** "Europe, the Middle East and Africa" resolves to `{EUROPE, MEA}` and is EMEA. "U.S. and Canada" resolves to `{US, CA}` and is North America. Keying on the resolved set covers every punctuation variant at once, which an exact-string match cannot, and before this existed, those disclosures were dropped rather than stored.
 
@@ -40,8 +40,8 @@ Wrong geographic numbers are worse than missing ones. High-value reports:
 - **Label gaps**: place strings that should resolve and do not
 - **Bad rejects / accepts**: partition logic too strict or too loose
 
-Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker plus expected vs actual, or a [PR](https://github.com/Metricshour/edgar-geo-revenue/pulls) with a regression case.
+Open a [GitHub issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker plus expected vs actual, or a [pull request on GitHub](https://github.com/Metricshour/edgar-geo-revenue/pulls) with a regression case.
 
 ## The dataset behind the parser
 
-The parser powers the free [geographic revenue dataset](https://metricshour.com/research/datasets/geo-revenue/) (410 companies, FY2023-FY2026, 9,919 rows), published on [Zenodo](https://doi.org/10.5281/zenodo.24744818), Figshare, [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows), Hugging Face, Mendeley Data and Harvard Dataverse.
+The parser powers the free [dataset of company revenue by country](https://metricshour.com/research/datasets/geo-revenue/) (410 companies, FY2023-FY2026, 9,919 rows), published on [Zenodo dataset archive](https://doi.org/10.5281/zenodo.24744818), Figshare, [Kaggle dataset mirror](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows), Hugging Face, Mendeley Data and Harvard Dataverse.
