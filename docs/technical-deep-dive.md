@@ -130,7 +130,7 @@ print(result)
 
 The library is fully open source under the MIT license. Explore the code, contribute bug fixes or label mappings, or test it on your own tickers today!
 
-- **GitHub Repository:** [https://github.com/Metricshour/edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue)
-- **Documentation:** [https://metricshour.github.io/edgar-geo-revenue/](https://metricshour.github.io/edgar-geo-revenue/)
-- **PyPI Package:** [https://pypi.org/project/edgar-geo-revenue/](https://pypi.org/project/edgar-geo-revenue/)
-- **Dataset (410 companies, 9,919 rows):** [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/) · [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) · [Zenodo](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033))
+- **GitHub Repository:** [edgar-geo-revenue repository on GitHub](https://github.com/Metricshour/edgar-geo-revenue)
+- **Documentation:** [GitHub Pages parser documentation](https://metricshour.github.io/edgar-geo-revenue/)
+- **PyPI Package:** [install edgar-geo-revenue from PyPI](https://pypi.org/project/edgar-geo-revenue/)
+- **Dataset (410 companies, 9,919 rows):** [revenue-by-country dataset behind this parser](https://metricshour.com/research/datasets/geo-revenue/) · [Kaggle copy of the geo-revenue rows](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) · [Zenodo archive of the dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033))
