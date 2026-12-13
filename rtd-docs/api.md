@@ -48,4 +48,4 @@ Pass a 10-digit zero-padded CIK to `fetch_geo_revenue` to skip ticker resolution
 
 ## Source
 
-The full source, issue tracker and pull requests are at the [GitHub repository](https://github.com/Metricshour/edgar-geo-revenue). The parser is the extraction layer behind [MetricsHour](https://metricshour.com/) and its [screener](https://metricshour.com/screener/).
+The full source, issue tracker and pull requests are in the [parser source and issue tracker on GitHub](https://github.com/Metricshour/edgar-geo-revenue). The parser is the extraction layer behind [MetricsHour](https://metricshour.com/) and its [MetricsHour revenue-country screener](https://metricshour.com/screener/).
