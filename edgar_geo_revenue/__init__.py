@@ -52,7 +52,7 @@ from ._outcomes import (
     get_last_outcome,
 )
 
-__version__ = "0.2.6"
+__version__ = "0.2.7"
 
 __all__ = [
     "fetch_geo_revenue",
