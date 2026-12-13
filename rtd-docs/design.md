@@ -1,6 +1,6 @@
 # Design notes
 
-These are the expensive lessons from running this parser in production on [MetricsHour](https://metricshour.com/). Each one is a heuristic that looks reasonable, was tried, produced wrong numbers, and was removed.
+These are the expensive lessons from running this parser in production on the [MetricsHour live markets platform](https://metricshour.com/). Each one is a heuristic that looks reasonable, was tried, produced wrong numbers, and was removed.
 
 ## Why this is harder than it looks
 
@@ -15,7 +15,7 @@ This library encodes the selection and resolution rules that survived a producti
 
 ## What deliberately does not happen
 
-**A region-level disclosure is never split into per-country estimates.** If a filer reports "Europe: 30%", it is tempting to apportion that across European countries by GDP or by some fixed weighting. `REGION_SPLITS` exists in this codebase as a registry of which labels are regions, and its weights are never used to manufacture country rows. Doing so fabricates data that the filer never disclosed. Region rows are returned as region rows, which is why the [revenue-country screener](https://metricshour.com/screener/) shows region-level exposure for some stocks instead of inventing a country split.
+**A region-level disclosure is never split into per-country estimates.** If a filer reports "Europe: 30%", it is tempting to apportion that across European countries by GDP or by some fixed weighting. `REGION_SPLITS` exists in this codebase as a registry of which labels are regions, and its weights are never used to manufacture country rows. Doing so fabricates data that the filer never disclosed. Region rows are returned as region rows, which is why the revenue-country screener shows region-level exposure for some stocks instead of inventing a country split.
 
 **Combined place labels are keyed on the resolved set, not the label text.** "Europe, the Middle East and Africa" resolves to `{EUROPE, MEA}` and is EMEA. "U.S. and Canada" resolves to `{US, CA}` and is North America. Keying on the resolved set covers every punctuation variant at once, which an exact-string match cannot, and before this existed, those disclosures were dropped rather than stored.
 
