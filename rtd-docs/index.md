@@ -33,9 +33,6 @@ A [TypeScript port on npm](https://www.npmjs.com/package/edgar-geo-revenue) of t
 
 ## Links
 
-- [MetricsHour home for macro and trade data](https://metricshour.com/): the site this parser powers
-- [Screen stocks by revenue country](https://metricshour.com/screener/): screen 410 stocks by where they earn revenue
-- [MetricsHour geo-revenue dataset downloads](https://metricshour.com/research/datasets/geo-revenue/): the free FY2023-FY2026 dataset
 - [edgar-geo-revenue source repository](https://github.com/Metricshour/edgar-geo-revenue): source, issues and pull requests
 - [Python package on PyPI](https://pypi.org/project/edgar-geo-revenue/)
 - [edgar-geo-revenue Docker image](https://hub.docker.com/r/metricshur/edgar-geo-revenue)
