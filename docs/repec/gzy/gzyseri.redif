@@ -1,0 +1,9 @@
+Template-Type: ReDIF-Series 1.0
+Name: MetricsHour Working Papers
+Description: Working papers and dataset descriptions from MetricsHour on company geographic revenue, trade exposure and financial data extracted from public filings.
+Provider-Name: MetricsHour
+Provider-Homepage: https://metricshour.com/
+Maintainer-Name: Onyedika Nwankwo
+Maintainer-Email: data@metricshour.com
+Type: ReDIF-Paper
+Handle: RePEc:gzy:wpaper
