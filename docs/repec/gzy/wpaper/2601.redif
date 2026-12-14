@@ -1,0 +1,24 @@
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Onyedika Nwankwo
+Author-Name-First: Onyedika
+Author-Name-Last: Nwankwo
+Author-Email: data@metricshour.com
+Author-Workplace-Name: MetricsHour
+Title: SEC EDGAR Geographic Revenue Dataset: Revenue by Country for 410 Listed Companies
+Abstract: This paper describes the MetricsHour SEC EDGAR geographic revenue dataset, built from company filings with the U.S. Securities and Exchange Commission. The published snapshot covers 410 companies and 9,919 rows, comprising 4,929 revenue rows, 2,800 segment rows and 2,190 long-lived asset rows, from 393 companies filing Form 10-K and 17 companies filing Form 20-F. Each row records a company, filing period, geographic or segment label as filed, value and share of revenue where applicable. The dataset is released under the MIT licence with source attribution to SEC EDGAR. It supports research on multinational revenue exposure, tariffs, trade policy, China exposure and country risk.
+Creation-Date: 2026-12
+Revision-Date: 2026-12
+File-URL: https://metricshour.com/research/datasets/geo-revenue/
+File-Format: text/html
+File-Function: Dataset description, methodology and live access
+File-URL: https://github.com/Metricshour/edgar-geo-revenue
+File-Format: text/html
+File-Function: Open data and parser repository
+File-URL: https://doi.org/10.5281/zenodo.25126033
+File-Format: text/html
+File-Function: Archived dataset version on Zenodo
+Number: 2601
+Classification-JEL: C82, F23, G14, M41
+Keywords: geographic revenue, SEC EDGAR, Form 10-K, Form 20-F, multinational companies, trade exposure, China exposure, open data
+DOI: 10.5281/zenodo.25126033
+Handle: RePEc:gzy:wpaper:2601
