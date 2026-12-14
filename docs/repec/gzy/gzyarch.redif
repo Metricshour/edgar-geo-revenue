@@ -1,0 +1,6 @@
+Template-Type: ReDIF-Archive 1.0
+Handle: RePEc:gzy
+Name: MetricsHour
+Maintainer-Email: data@metricshour.com
+Description: MetricsHour archive for research papers and dataset descriptions on company geographic revenue, trade exposure and financial data extracted from public filings.
+URL: https://metricshour.github.io/edgar-geo-revenue/repec/gzy/
