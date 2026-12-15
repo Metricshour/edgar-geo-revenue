@@ -92,6 +92,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 
 **0.2.8:** PyPI metadata republish: GitHub and PyPI READMEs split so each mirror carries its own unique MetricsHour anchor text. No parser behaviour change.
 
+**0.2.9:** Read the Docs stable refresh: dataset counts now show 410 companies and 9,919 rows (393 Form 10-K filers, 17 Form 20-F filers), with a unique anchor for the latest Zenodo dataset DOI. No parser behaviour change.
+
 ## What it will not do
 
 - **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a
