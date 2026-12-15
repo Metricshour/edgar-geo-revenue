@@ -1,9 +1,9 @@
-<!-- PyPI long description. Keep in sync with README.md except the MetricsHour anchor in "Where this comes from", which is unique per mirror. -->
+<!-- PyPI long description. Keep in sync with README.md except the MetricsHour anchor in "Where this comes from", which is unique per mirror. All contextual anchors in this file are PyPI-specific. -->
 # edgar-geo-revenue
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22279716.svg)](https://doi.org/10.5281/zenodo.22279716)
-[![PyPI](https://img.shields.io/pypi/v/edgar-geo-revenue.svg)](https://pypi.org/project/edgar-geo-revenue/)
-[![Docker Hub](https://img.shields.io/docker/v/metricshur/edgar-geo-revenue?label=docker&logo=docker)](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+[![Software DOI badge on the Python package page](https://zenodo.org/badge/DOI/10.5281/zenodo.22279716.svg)](https://doi.org/10.5281/zenodo.22279716)
+[![PyPI release badge for edgar-geo-revenue](https://img.shields.io/pypi/v/edgar-geo-revenue.svg)](https://pypi.org/project/edgar-geo-revenue/)
+[![Container image badge linked from PyPI](https://img.shields.io/docker/v/metricshur/edgar-geo-revenue?label=docker&logo=docker)](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 Extract **geographic revenue breakdowns** from SEC EDGAR 10-K and 20-F filings. Give it a ticker, get
 back the revenue-by-country split the company actually disclosed.
@@ -93,7 +93,7 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 
 **0.2.8:** PyPI metadata republish: GitHub and PyPI READMEs split so each mirror carries its own unique MetricsHour anchor text. No parser behaviour change.
 
-**0.2.9:** Documentation refresh: dataset counts now show 410 companies and 9,919 rows (393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
+**0.2.9:** PyPI metadata republish: PyPI-only anchor texts distinct from the Docker, npm and Read the Docs mirrors, and the Zenodo dataset project URL points at the latest version, 10.5281/zenodo.25126033. Dataset unchanged at 410 companies and 9,919 rows (393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
 
 ## What it will not do
 
@@ -143,13 +143,13 @@ docker pull metricshur/edgar-geo-revenue
 docker run --rm -it metricshur/edgar-geo-revenue
 ```
 
-Image: [hub.docker.com/r/metricshur/edgar-geo-revenue](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+Image: [container image for the Python geo-revenue parser](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Listed on
 
 Curated lists (add a row **only after** the listing PR merges):
 
-- [awesome-quant](https://github.com/wilsonfreitas/awesome-quant): Market Data & Data Sources
+- [awesome-quant market data list entry](https://github.com/wilsonfreitas/awesome-quant): Market Data & Data Sources
 
 ## SEC rate limits
 
@@ -166,16 +166,16 @@ Wrong geographic numbers are worse than missing ones. High-value reports:
 - **Label gaps**: place strings that should resolve and do not
 - **Bad rejects / accepts**: partition logic too strict or too loose
 
-Open an [issue](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker +
-expected vs actual, or a [PR](https://github.com/Metricshour/edgar-geo-revenue/pulls)
-with a regression case. Docs site: [metricshour.github.io/edgar-geo-revenue](https://metricshour.github.io/edgar-geo-revenue/).
+Open a [parser bug report on GitHub](https://github.com/Metricshour/edgar-geo-revenue/issues) with ticker +
+expected vs actual, or a [parser pull request on GitHub](https://github.com/Metricshour/edgar-geo-revenue/pulls)
+with a regression case. Docs site: [parser documentation site linked from PyPI](https://metricshour.github.io/edgar-geo-revenue/).
 
 ## Where this comes from
 
 This parser is the extraction layer behind the [parsed 10-K and 20-F geographic revenue tables](https://metricshour.com/research/datasets/geo-revenue/) on MetricsHour, where the dataset is available as CSV downloads rather than running the parser yourself.
 
-Also available on: [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) · [Hugging Face](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [PyPI](https://pypi.org/project/edgar-geo-revenue/) · [npm](https://www.npmjs.com/package/edgar-geo-revenue) · [Zenodo dataset](https://doi.org/10.5281/zenodo.24744818) (latest version: [10.5281/zenodo.25126033](https://doi.org/10.5281/zenodo.25126033)) · [Zenodo software](https://doi.org/10.5281/zenodo.22279716) · [Docker Hub](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
+Also available on: [Kaggle copy of the 410-company geo rows](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) · [Hugging Face copy of the geographic revenue dataset](https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns) · [TypeScript edition of the geo-revenue parser](https://www.npmjs.com/package/edgar-geo-revenue) · [archived 410-company dataset, latest Zenodo version](https://doi.org/10.5281/zenodo.25126033) · [archived software record for this parser](https://doi.org/10.5281/zenodo.22279716) · [Docker edition of the geo-revenue parser](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
 ## Licence
 
-MIT. Source: SEC EDGAR.: see [LICENSE](LICENSE).
+MIT. Source: SEC EDGAR. See the [MIT licence text in the source repository](https://github.com/Metricshour/edgar-geo-revenue/blob/main/LICENSE).
