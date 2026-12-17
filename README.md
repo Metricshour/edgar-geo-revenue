@@ -38,7 +38,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **410** US-listed companies (**9,919** rows, FY2023–FY2026): 393 file Form 10-K and 17 file Form 20-F. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **421** US-listed companies (**10,106** rows, FY2023–FY2026): 395 file Form 10-K, 23 file Form 20-F, and 3 file Form 40-F. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
 
 ## What it returns
 
