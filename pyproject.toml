@@ -25,7 +25,7 @@ Homepage = "https://metricshour.com/"
 Repository = "https://github.com/Metricshour/edgar-geo-revenue"
 Documentation = "https://metricshour.github.io/edgar-geo-revenue/"
 "Kaggle dataset" = "https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows"
-"Zenodo dataset" = "https://doi.org/10.5281/zenodo.25126033"
+"Zenodo dataset" = "https://doi.org/10.5281/zenodo.25343628"
 "Zenodo software" = "https://doi.org/10.5281/zenodo.22279716"
 
 [tool.setuptools.packages.find]
