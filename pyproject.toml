@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edgar-geo-revenue"
-version = "0.2.9"
-description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings. Dataset: 410 companies, 9,919 rows"
+version = "0.2.10"
+description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings. Dataset: 421 companies, 10,106 rows"
 readme = "README_PYPI.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "MetricsHour", email = "info@metricshour.com" }]
-keywords = ["sec", "edgar", "10-K", "20-F", "geographic revenue", "xbrl", "fundamentals", "filings"]
+keywords = ["sec", "edgar", "10-K", "20-F", "40-F", "geographic revenue", "xbrl", "fundamentals", "filings"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Financial and Insurance Industry",

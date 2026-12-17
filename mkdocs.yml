@@ -2,7 +2,7 @@ site_name: edgar-geo-revenue
 site_url: https://edgar-geo-revenue.readthedocs.io/
 repo_url: https://github.com/Metricshour/edgar-geo-revenue
 repo_name: Metricshour/edgar-geo-revenue
-site_description: Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings. Dataset covers 410 companies and 9,919 rows. The extraction layer behind MetricsHour.
+site_description: Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings. Dataset covers 421 companies and 10,106 rows (395 Form 10-K, 23 Form 20-F, 3 Form 40-F). The extraction layer behind MetricsHour.
 site_author: MetricsHour
 
 # Docs live in rtd-docs/, not docs/: docs/ is the Jekyll GitHub Pages site

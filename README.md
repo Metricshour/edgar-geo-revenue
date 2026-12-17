@@ -94,6 +94,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 
 **0.2.9:** Read the Docs stable refresh: dataset counts now show 410 companies and 9,919 rows (393 Form 10-K filers, 17 Form 20-F filers), with a unique anchor for the latest Zenodo dataset DOI. No parser behaviour change.
 
+**0.2.10:** dataset refresh to 421 companies and 10,106 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,053 geographic revenue rows, 2,865 segment rows, 2,188 long-lived asset rows), with the bundled datahub CSVs regenerated from the live dataset. No parser behaviour change. MIT. Source: SEC EDGAR.
+
 ## What it will not do
 
 - **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a

@@ -9,13 +9,14 @@
       "title": "Onyedika Nwankwo"
     }
   ],
-  "description": "Geographic revenue breakdowns for 410 US-listed companies, FY2023 to FY2026, parsed directly from SEC EDGAR 10-K and 20-F filings (XBRL). 9,919 data rows, each with the company, fiscal year, country or region, reported revenue and share of total revenue. Built by MetricsHour with the open-source edgar-geo-revenue parser (0.2.7).",
+  "description": "Geographic revenue breakdowns for 421 US-listed companies, FY2023 to FY2026, parsed directly from SEC EDGAR 10-K, 20-F and 40-F filings (XBRL). 10,106 data rows (5,053 geographic revenue, 2,865 segment, 2,188 long-lived assets; 395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers), each with the company, fiscal year, country or region, reported revenue and share of total revenue. Built by MetricsHour with the open-source edgar-geo-revenue parser (0.2.10). MIT. Source: SEC EDGAR.",
   "homepage": "https://metricshour.com/research/datasets/geo-revenue/",
   "id": "sec-edgar-geographic-revenue-breakdowns",
   "keywords": [
     "SEC",
     "EDGAR",
     "10-K",
+    "40-F",
     "20-F",
     "XBRL",
     "geographic revenue",
@@ -32,7 +33,7 @@
   "name": "sec-edgar-geographic-revenue-breakdowns",
   "resources": [
     {
-      "description": "One row per company, fiscal year and country or region, with reported revenue and share of total revenue. 9,919 data rows (revenue, segment, long-lived assets), FY2023 to FY2026.",
+      "description": "One row per company, fiscal year and country or region, with reported revenue and share of total revenue. 10,106 data rows (5,053 revenue, 2,865 segment, 2,188 long-lived assets), FY2023 to FY2026.",
       "encoding": "utf-8",
       "format": "csv",
       "mediatype": "text/csv",
@@ -41,7 +42,7 @@
       "title": "Geographic revenue lines (filtered)"
     },
     {
-      "description": "One row per company in the dataset: ticker, company name and latest published fiscal year. 410 companies.",
+      "description": "One row per company in the dataset: ticker, company name and latest published fiscal year. 421 companies.",
       "encoding": "utf-8",
       "format": "csv",
       "mediatype": "text/csv",
@@ -69,5 +70,5 @@
     }
   ],
   "title": "SEC EDGAR Geographic Revenue Breakdowns (FY2023-FY2026)",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
