@@ -39,7 +39,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **421** US-listed companies (**10,106** rows, FY2023–FY2026): 395 file Form 10-K, 23 file Form 20-F, and 3 file Form 40-F. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **421** US-listed companies (**10,148** rows, FY2023–FY2026): 395 file Form 10-K, 23 file Form 20-F, and 3 file Form 40-F. Note: GLW is partial in the current dataset, with FY2025 rows only (region rows), so its history is incomplete.
 
 ## What it returns
 
@@ -96,6 +96,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 **0.2.9:** PyPI metadata republish: PyPI-only anchor texts distinct from the Docker, npm and Read the Docs mirrors, and the Zenodo dataset project URL points at the latest version, 10.5281/zenodo.25126033. Dataset unchanged at 410 companies and 9,919 rows (393 Form 10-K filers, 17 Form 20-F filers). No parser behaviour change.
 
 **0.2.10:** dataset refresh to 421 companies and 10,106 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,053 geographic revenue rows, 2,865 segment rows, 2,188 long-lived asset rows), with the bundled datahub CSVs regenerated from the live dataset. No parser behaviour change. MIT. Source: SEC EDGAR.
+
+**0.2.11:** dataset refresh to 421 companies and 10,148 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,082 geographic revenue rows, 2,881 segment rows, 2,185 long-lived asset rows), with the bundled datahub CSVs regenerated from the live dataset. Zenodo dataset citations now use the concept DOI 10.5281/zenodo.24744818. No parser behaviour change. MIT. Source: SEC EDGAR.
 
 ## What it will not do
 

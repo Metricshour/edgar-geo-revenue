@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edgar-geo-revenue"
-version = "0.2.10"
-description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings. Dataset: 421 companies, 10,106 rows"
+version = "0.2.11"
+description = "Extract geographic revenue breakdowns from SEC EDGAR 10-K, 20-F and 40-F filings. Dataset: 421 companies, 10,148 rows"
 readme = "README_PYPI.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -25,7 +25,7 @@ Homepage = "https://metricshour.com/"
 Repository = "https://github.com/Metricshour/edgar-geo-revenue"
 Documentation = "https://metricshour.github.io/edgar-geo-revenue/"
 "Kaggle dataset" = "https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows"
-"Zenodo dataset" = "https://doi.org/10.5281/zenodo.25343628"
+"Zenodo dataset" = "https://doi.org/10.5281/zenodo.24744818"
 "Zenodo software" = "https://doi.org/10.5281/zenodo.22279716"
 
 [tool.setuptools.packages.find]

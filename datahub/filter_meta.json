@@ -1,15 +1,15 @@
 {
   "companies": 421,
-  "rows": 10106,
+  "rows": 10148,
   "directory_companies": 421,
   "fy_min": 2023,
   "fy_max": 2026,
   "line_types": {
-    "revenue": 5053,
-    "long_lived_assets": 2188,
-    "segment": 2865
+    "revenue": 5082,
+    "long_lived_assets": 2185,
+    "segment": 2881
   },
-  "revenue_rows": 5053,
+  "revenue_rows": 5082,
   "unpublished_excluded": 0,
   "unpublished_sample": [],
   "fy_ahead_tickers": [],

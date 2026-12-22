@@ -5,7 +5,7 @@ Author-Name-Last: Nwankwo
 Author-Email: data@metricshour.com
 Author-Workplace-Name: MetricsHour
 Title: SEC EDGAR Geographic Revenue Dataset: Revenue by Country for 421 Listed Companies
-Abstract: This paper describes the MetricsHour SEC EDGAR geographic revenue dataset, built from company filings with the U.S. Securities and Exchange Commission. The published snapshot covers 421 companies and 10,106 rows, comprising 5,053 revenue rows, 2,865 segment rows and 2,188 long-lived asset rows, from 395 companies filing Form 10-K, 23 companies filing Form 20-F and 3 companies filing Form 40-F. Each row records a company, filing period, geographic or segment label as filed, value and share of revenue where applicable. The dataset is released under the MIT licence with source attribution to SEC EDGAR. It supports research on multinational revenue exposure, tariffs, trade policy, China exposure and country risk.
+Abstract: This paper describes the MetricsHour SEC EDGAR geographic revenue dataset, built from company filings with the U.S. Securities and Exchange Commission. The published snapshot covers 421 companies and 10,148 rows, comprising 5,082 revenue rows, 2,881 segment rows and 2,185 long-lived asset rows, from 395 companies filing Form 10-K, 23 companies filing Form 20-F and 3 companies filing Form 40-F. Each row records a company, filing period, geographic or segment label as filed, value and share of revenue where applicable. The dataset is released under the MIT licence with source attribution to SEC EDGAR. It supports research on multinational revenue exposure, tariffs, trade policy, China exposure and country risk.
 Creation-Date: 2026-12
 Revision-Date: 2026-12
 File-URL: https://metricshour.com/research/datasets/geo-revenue/
@@ -14,11 +14,11 @@ File-Function: Dataset description, methodology and live access
 File-URL: https://github.com/Metricshour/edgar-geo-revenue
 File-Format: text/html
 File-Function: Open data and parser repository
-File-URL: https://doi.org/10.5281/zenodo.25343628
+File-URL: https://doi.org/10.5281/zenodo.24744818
 File-Format: text/html
-File-Function: Archived dataset version on Zenodo
+File-Function: Archived dataset on Zenodo (concept DOI)
 Number: 2601
 Classification-JEL: C82, F23, G14, M41
 Keywords: geographic revenue, SEC EDGAR, Form 10-K, Form 20-F, multinational companies, trade exposure, China exposure, open data
-DOI: 10.5281/zenodo.25343628
+DOI: 10.5281/zenodo.24744818
 Handle: RePEc:gzy:wpaper:2601
