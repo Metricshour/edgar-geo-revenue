@@ -99,6 +99,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 
 **0.2.11:** dataset refresh to 421 companies and 10,148 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,082 geographic revenue rows, 2,881 segment rows, 2,185 long-lived asset rows), with the bundled datahub CSVs regenerated from the live dataset. Zenodo dataset citations now use the concept DOI 10.5281/zenodo.24744818. No parser behaviour change. MIT. Source: SEC EDGAR.
 
+**0.2.12:** corrected year-on-year percentage point values (`yoy_pp`) in the bundled datahub CSVs, regenerated from the live dataset last updated 2026-12-23. Counts unchanged at 421 companies and 10,148 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,082 geographic revenue rows, 2,881 segment rows, 2,185 long-lived asset rows). No parser behaviour change. MIT. Source: SEC EDGAR.
+
 ## What it will not do
 
 - **Split a region into country estimates.** If a filer reports "Europe: 30%", it stays a

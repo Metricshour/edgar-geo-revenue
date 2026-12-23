@@ -16,7 +16,7 @@ description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K and 2
   "codeRepository": "https://github.com/Metricshour/edgar-geo-revenue",
   "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
   "installUrl": "https://pypi.org/project/edgar-geo-revenue/",
-  "softwareVersion": "0.2.11",
+  "softwareVersion": "0.2.12",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "OS Independent",
   "programmingLanguage": "Python",
@@ -149,4 +149,4 @@ filing period, and what you expected vs what you got. A minimal failing example 
 
 ## Live data
 
-This extractor is the layer behind [MetricsHour trade and markets intelligence](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue data and methodology](https://metricshour.com/research/datasets/geo-revenue/) (**421** companies, **10,148** rows, FY2023–FY2026: 395 file Form 10-K, 23 file Form 20-F, and 3 file Form 40-F). Also on [SEC geo-revenue dataset on Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) and [archived geo-revenue dataset on Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818).
+This extractor is the layer behind [MetricsHour trade and markets intelligence](https://metricshour.com/). For the parsed dataset as CSV downloads rather than running the parser: [MetricsHour geographic revenue data and methodology](https://metricshour.com/research/datasets/geo-revenue/) (**421** companies, **10,148** rows, FY2023–FY2026: 395 file Form 10-K, 23 file Form 20-F, and 3 file Form 40-F; last updated 23 December 2026, with corrected year-on-year percentage point values). Also on [SEC geo-revenue dataset on Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) and [archived geo-revenue dataset on Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818).
