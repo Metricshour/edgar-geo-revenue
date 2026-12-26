@@ -38,7 +38,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **421** US-listed companies (**10,148** rows, FY2023–FY2026): 395 file Form 10-K, 23 file Form 20-F, and 3 file Form 40-F. Note: GLW is partial in the current dataset, with FY2025 rows only (region rows), so its history is incomplete.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **427** tickers (425 distinct CIKs) (**10,287** rows, FY2023–FY2026): 396 file Form 10-K, 27 file Form 20-F, and 4 file Form 40-F. Last updated 26 December 2026. MIT. Source: SEC EDGAR. Note: GLW is partial in the current dataset, with FY2025 rows only (region rows), so its history is incomplete.
 
 ## What it returns
 
@@ -99,6 +99,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 **0.2.11:** dataset refresh to 421 companies and 10,148 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,082 geographic revenue rows, 2,881 segment rows, 2,185 long-lived asset rows), with the bundled datahub CSVs regenerated from the live dataset. Zenodo dataset citations now use the concept DOI 10.5281/zenodo.24744818. No parser behaviour change. MIT. Source: SEC EDGAR.
 
 **0.2.12:** corrected year-on-year percentage point values (`yoy_pp`) in the bundled datahub CSVs, regenerated from the live dataset last updated 2026-12-23. Counts unchanged at 421 companies and 10,148 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,082 geographic revenue rows, 2,881 segment rows, 2,185 long-lived asset rows). No parser behaviour change. MIT. Source: SEC EDGAR.
+
+**0.2.13:** dataset refresh to 427 tickers (425 distinct CIKs) and 10,287 rows (396 Form 10-K filers, 27 Form 20-F filers, 4 Form 40-F filers; 5,172 geographic revenue rows, 2,912 segment rows, 2,203 long-lived asset rows), last updated 2026-12-26, with the bundled datahub CSVs regenerated from the live dataset. Added HSBC (CIK 0001089113), VALE (CIK 0000917851), BP (CIK 0000313807), VMC (CIK 0001396009), PBR (CIK 0001119639) and TRI (CIK 0001075124). ACGL and RGA remain held because their geographic disclosure covers premiums, not total revenue. ODFL remains excluded because its filing gives geographic bounds without exact amounts. Labels are as filed, residual buckets are kept as filed, BP United Kingdom is a memo subset of Non-US, and TRI subtotals are not double counted with leaf lines. China exposure ranking rises from 78 to 80 tickers with VALE and PBR added; Taiwan semiconductor (19) and Australia (15) are unchanged. No parser behaviour change. MIT. Source: SEC EDGAR.
 
 ## What it will not do
 
