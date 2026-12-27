@@ -38,7 +38,7 @@ Fetching the filing is the easy part. Four things break naive parsers:
   geography, and pension assets by geography all sit near the revenue note and share its
   row labels.
 
-The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **583** tickers (581 distinct CIKs) (**23,835** rows, FY2016–FY2026): 546 file Form 10-K, 31 file Form 20-F, and 6 file Form 40-F. Last updated 26 December 2026. MIT. Source: SEC EDGAR.
+The rules here come from a production audit of **463 SEC filers**. Of those, **262 had a usable geographic disclosure**; a large share of the remainder genuinely do not disclose one, which is a legitimate result rather than a parser failure. The published MetricsHour dataset now covers **583** tickers (581 distinct CIKs) (**27,166** rows, FY2016–FY2026): 546 file Form 10-K, 31 file Form 20-F, and 6 file Form 40-F. Last updated 27 December 2026. MIT. Source: SEC EDGAR.
 
 ## What it returns
 
@@ -99,6 +99,8 @@ cover ≥**95%** of that consolidated total or the result is rejected as
 **0.2.11:** dataset refresh to 421 companies and 10,148 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,082 geographic revenue rows, 2,881 segment rows, 2,185 long-lived asset rows), with the bundled datahub CSVs regenerated from the live dataset. Zenodo dataset citations now use the concept DOI 10.5281/zenodo.24744818. No parser behaviour change. MIT. Source: SEC EDGAR.
 
 **0.2.12:** corrected year-on-year percentage point values (`yoy_pp`) in the bundled datahub CSVs, regenerated from the live dataset last updated 2026-12-23. Counts unchanged at 421 companies and 10,148 rows (395 Form 10-K filers, 23 Form 20-F filers, 3 Form 40-F filers; 5,082 geographic revenue rows, 2,881 segment rows, 2,185 long-lived asset rows). No parser behaviour change. MIT. Source: SEC EDGAR.
+
+**0.2.15:** dataset refresh, history depth finish from 23,835 to 27,166 lines (20,062 geographic revenue rows, 4,005 segment rows, 3,099 long-lived asset rows), median depth 9 to 10 years per ticker, 363 tickers at 10 years and 1 ticker at 11 years, 4,901 company-years, fiscal years 2016 to 2026. Greater China ISO code corrections applied, labels as filed, no roster change: 583 tickers (581 distinct CIKs), 546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers, last updated 2026-12-27. No parser behaviour change. MIT. Source: SEC EDGAR.
 
 **0.2.14:** dataset refresh, coverage expands from 427 tickers (425 distinct CIKs) and 10,287 rows to 583 tickers (581 distinct CIKs) and 23,835 rows (546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers; 16,738 geographic revenue rows, 4,002 segment rows, 3,095 long-lived asset rows), last updated 2026-12-26. History is backfilled to FY2016: fiscal years 2016 to 2026, median depth 9 years per ticker, 274 tickers at 10 years, 4,041 company-years. Labels are as filed and residual buckets are kept as filed. Held and not covered: FTS, RGLD, GSAT, DKS, DRS, AWI, AXSM, BAM, CQP, BMRN, TEVA, SSNC, TGTX, RYTM, MGA, MOD, FLS and SITM pending review, ACGL and RGA (premium geography, not total revenue), and ODFL excluded (geographic bounds without exact amounts). China exposure ranking rises from 80 to 106 tickers, Taiwan semiconductor from 19 to 27, Australia from 15 to 19. No parser behaviour change. MIT. Source: SEC EDGAR.
 

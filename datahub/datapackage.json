@@ -9,7 +9,7 @@
       "title": "Onyedika Nwankwo"
     }
   ],
-  "description": "Geographic revenue breakdowns for 583 tickers (581 distinct CIKs), FY2016 to FY2026, parsed directly from SEC EDGAR 10-K, 20-F and 40-F filings (XBRL). 23,835 data rows (16,738 geographic revenue, 4,002 segment, 3,095 long-lived assets; 546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers), each with the company, fiscal year, country or region, reported revenue and share of total revenue. Built by MetricsHour with the open-source edgar-geo-revenue parser (0.2.14). Last updated 2026-12-26. MIT. Source: SEC EDGAR.",
+  "description": "Geographic revenue breakdowns for 583 tickers (581 distinct CIKs), FY2016 to FY2026, parsed directly from SEC EDGAR 10-K, 20-F and 40-F filings (XBRL). 27,166 data rows (20,062 geographic revenue, 4,005 segment, 3,099 long-lived assets; 546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers), each with the company, fiscal year, country or region, reported revenue and share of total revenue. Built by MetricsHour with the open-source edgar-geo-revenue parser (0.2.15). Last updated 2026-12-27. MIT. Source: SEC EDGAR.",
   "homepage": "https://metricshour.com/research/datasets/geo-revenue/",
   "id": "sec-edgar-geographic-revenue-breakdowns",
   "keywords": [
@@ -33,7 +33,7 @@
   "name": "sec-edgar-geographic-revenue-breakdowns",
   "resources": [
     {
-      "description": "One row per company, fiscal year and country or region, with reported revenue and share of total revenue. 23,835 data rows (16,738 revenue, 4,002 segment, 3,095 long-lived assets), FY2016 to FY2026.",
+      "description": "One row per company, fiscal year and country or region, with reported revenue and share of total revenue. 27,166 data rows (20,062 revenue, 4,005 segment, 3,099 long-lived assets), FY2016 to FY2026.",
       "encoding": "utf-8",
       "format": "csv",
       "mediatype": "text/csv",
@@ -70,5 +70,5 @@
     }
   ],
   "title": "SEC EDGAR Geographic Revenue Breakdowns (FY2016-FY2026)",
-  "version": "1.6.0"
+  "version": "1.7.0"
 }
