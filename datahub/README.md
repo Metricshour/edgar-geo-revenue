@@ -7,7 +7,7 @@ filers, 31 Form 20-F filers, 6 Form 40-F filers),
 each with the company, fiscal year, country or region, reported revenue and
 share of total revenue.
 
-Built by [MetricsHour](https://metricshour.com/) with the open-source
+Built by the [MetricsHour SEC filing data team](https://metricshour.com/) with the open-source
 [edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue) parser
 (0.2.15). Last updated 2026-12-27.
 
@@ -23,7 +23,7 @@ Built by [MetricsHour](https://metricshour.com/) with the open-source
 
 ## Links
 
-- Dataset page: https://metricshour.com/research/datasets/geo-revenue/
+- Dataset page: [company sales by country, MetricsHour dataset page](https://metricshour.com/research/datasets/geo-revenue/)
 - Kaggle: https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows
 - Hugging Face: https://huggingface.co/datasets/Metricshour/sec-edgar-geographic-revenue-breakdowns
 - Zenodo concept DOI: https://doi.org/10.5281/zenodo.24744818
