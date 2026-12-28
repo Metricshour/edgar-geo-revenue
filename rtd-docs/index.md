@@ -21,7 +21,7 @@ No database, no API key, no account. Two dependencies: `requests` and `beautiful
 
 This is the extraction layer from [MetricsHour financial data platform](https://metricshour.com/), the financial-intelligence site that parses SEC 10-K and 20-F filings for geographic revenue, bilateral trade and macro data. If you want the parsed dataset with screening across hundreds of stocks rather than running the parser one ticker at a time, that is live at the [MetricsHour screener](https://metricshour.com/screener/). The screener is built on this exact parser, so the numbers you get here are the numbers behind it.
 
-The free dataset behind the screener is published as [company geographic revenue breakdowns from SEC filings](https://metricshour.com/research/datasets/geo-revenue/), covering 583 tickers (581 distinct CIKs) and 29,253 rows (546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers), last updated 28 December 2026. Also on [Kaggle mirror of the geo-revenue dataset](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) and [Zenodo record for the geo-revenue dataset](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818). MIT licensed. Source: SEC EDGAR.
+The free dataset behind the screener is published as [company geographic revenue breakdowns from SEC filings](https://metricshour.com/research/datasets/geo-revenue/), covering 583 tickers (581 distinct CIKs) and 29,422 rows (546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers), last updated 28 December 2026. Also on [Kaggle mirror of the geo-revenue dataset](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows) and [Zenodo record for the geo-revenue dataset](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818). MIT licensed. Source: SEC EDGAR.
 
 ## Install
 
@@ -36,7 +36,7 @@ A [TypeScript port on npm](https://www.npmjs.com/package/edgar-geo-revenue) of t
 - [edgar-geo-revenue source repository](https://github.com/Metricshour/edgar-geo-revenue): source, issues and pull requests
 - [Python package on PyPI](https://pypi.org/project/edgar-geo-revenue/)
 - [edgar-geo-revenue Docker image](https://hub.docker.com/r/metricshur/edgar-geo-revenue)
-- [SEC EDGAR geo rows on Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows): 583 tickers (581 distinct CIKs), 29,253 rows
+- [SEC EDGAR geo rows on Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows): 583 tickers (581 distinct CIKs), 29,422 rows
 - [Zenodo concept record for the dataset](https://doi.org/10.5281/zenodo.24744818): concept DOI 10.5281/zenodo.24744818
 
 ## Licence
