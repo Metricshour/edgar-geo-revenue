@@ -1,20 +1,20 @@
 # SEC EDGAR Geographic Revenue Breakdowns (FY2016-FY2026)
 
 Geographic revenue breakdowns for **583 tickers (581 distinct CIKs)**, FY2016 to FY2026,
-parsed directly from SEC EDGAR 10-K, 20-F and 40-F filings (XBRL). **29,422 data rows**
-(20,062 geographic revenue, 6,261 segment, 3,099 long-lived assets; 546 Form 10-K
+parsed directly from SEC EDGAR 10-K, 20-F and 40-F filings (XBRL). **29,473 data rows**
+(20,062 geographic revenue, 6,312 segment, 3,099 long-lived assets; 546 Form 10-K
 filers, 31 Form 20-F filers, 6 Form 40-F filers),
 each with the company, fiscal year, country or region, reported revenue and
 share of total revenue.
 
 Built by the [MetricsHour SEC filing data team](https://metricshour.com/) with the open-source
 [edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue) parser
-(0.2.17). Last updated 2026-12-28.
+(0.2.18). Last updated 2026-12-28.
 
 ## Files
 
 - `data/geo_revenue_lines_filtered.csv`: one row per company, fiscal year and
-  country or region (29,422 data rows: revenue, segment, and long-lived assets
+  country or region (29,473 data rows: revenue, segment, and long-lived assets
   where disclosed).
 - `data/geo_revenue_directory.csv`: one row per company: ticker, company name
   and latest published fiscal year (583 tickers (581 distinct CIKs)).

@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: edgar-geo-revenue
-version: 0.2.17
+version: 0.2.18
 date-released: 2026-12-28
 authors:
   - name: MetricsHour
 license: MIT
 repository-code: https://github.com/Metricshour/edgar-geo-revenue
 website: https://metricshour.com/
-abstract: Extract geographic revenue breakdowns from SEC EDGAR 10-K, 20-F and 40-F filings. Dataset covers 583 tickers (581 distinct CIKs) and 29,422 rows (546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers). Last updated 2026-12-28.
+abstract: Extract geographic revenue breakdowns from SEC EDGAR 10-K, 20-F and 40-F filings. Dataset covers 583 tickers (581 distinct CIKs) and 29,473 rows (546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers). Last updated 2026-12-28.
