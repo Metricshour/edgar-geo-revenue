@@ -1,6 +1,6 @@
 # edgar-geo-revenue
 
-Extract **geographic revenue breakdowns** from SEC EDGAR 10-K and 20-F filings. Give it a ticker, get back the revenue-by-country split the company actually disclosed.
+Library documentation: install the package, call it with a ticker, and get back the revenue-by-country split the company actually disclosed in its SEC EDGAR 10-K, 20-F or 40-F filing.
 
 ```python
 import edgar_geo_revenue as egr
