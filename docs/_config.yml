@@ -1,5 +1,5 @@
 title: edgar-geo-revenue
-description: Python tool that extracts revenue-by-country from SEC EDGAR 10-K and 20-F filings. Contribute edge cases and label fixes.
+description: Project home for the open-source extractor that resolves revenue-by-country from SEC EDGAR 10-K, 20-F and 40-F filings to ISO codes, covering 583 tickers and 29,473 rows.
 theme: jekyll-theme-primer
 
 # Explicit url/baseurl so the sitemap and canonical tags emit absolute, correct URLs.
