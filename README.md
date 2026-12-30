@@ -4,8 +4,8 @@
 [![PyPI](https://img.shields.io/pypi/v/edgar-geo-revenue.svg)](https://pypi.org/project/edgar-geo-revenue/)
 [![Docker Hub](https://img.shields.io/docker/v/metricshur/edgar-geo-revenue?label=docker&logo=docker)](https://hub.docker.com/r/metricshur/edgar-geo-revenue/)
 
-Extract **geographic revenue breakdowns** from SEC EDGAR 10-K and 20-F filings. Give it a ticker, get
-back the revenue-by-country split the company actually disclosed.
+Source code for the open-source parser that extracts **geographic revenue breakdowns** from SEC EDGAR 10-K, 20-F and 40-F filings. Give it a ticker, get
+back the revenue-by-country split the company actually disclosed. Issues and edge-case filings are welcome here.
 
 ```python
 import edgar_geo_revenue as egr
