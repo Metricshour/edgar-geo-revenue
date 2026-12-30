@@ -1,6 +1,6 @@
 ---
 title: edgar-geo-revenue: SEC geographic revenue extractor
-description: Project home for the open-source extractor that resolves revenue-by-country from SEC EDGAR 10-K, 20-F and 40-F filings to ISO codes, covering 583 tickers and 29,473 rows.
+description: Python tool that pulls revenue-by-country from SEC EDGAR 10-K and 20-F filings, resolved to ISO codes. Built on a 463-filer production audit.
 ---
 
 <!-- Schema.org SoftwareSourceCode + SoftwareApplication for rich results.
@@ -11,7 +11,7 @@ description: Project home for the open-source extractor that resolves revenue-by
   "@type": ["SoftwareSourceCode", "SoftwareApplication"],
   "name": "edgar-geo-revenue",
   "alternateName": "EDGAR geographic revenue extractor",
-  "description": "Python tool that extracts geographic revenue breakdowns from SEC EDGAR 10-K and 20-F filings and resolves them to ISO country codes. Encodes table-selection and label-resolution rules from a production audit of 463 SEC filers.",
+  "description": "Project home for the open-source extractor that resolves geographic revenue breakdowns from SEC EDGAR 10-K, 20-F and 40-F filings to ISO country codes. Encodes table-selection and label-resolution rules from a production audit of 463 SEC filers.",
   "url": "https://metricshour.github.io/edgar-geo-revenue/",
   "codeRepository": "https://github.com/Metricshour/edgar-geo-revenue",
   "downloadUrl": "https://pypi.org/project/edgar-geo-revenue/",
